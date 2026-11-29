@@ -101,11 +101,24 @@
 \date{\today}
 \maketitle
 
+{
+    \huge{Note on the Use of Artificial Intelligence}
+}
+
+Artificial intelligence tools have been used in the preparation of this book, primarily to assist with writing, editing, and improving the presentation of the material. The reader should be aware that the wording of parts of the text has been generated or refined with the assistance of AI.
+
+However, the mathematical ideas, approaches, organization, and intended arguments presented in this book are my own. AI has served as a writing and editing assistant, not as the source of the mathematical content.
+
+I take responsibility for the mathematical content of this work, including its definitions, proofs, and claims.
+
 \tableofcontents
 
 \mainmatter
 \pagestyle{headings}
 \setcounter{chapter}{-1}
+
+
+
 
 \chapter{Atomes}
 \section{Basic tools}
@@ -2767,7 +2780,7 @@ say ``$ X $ is relation''. if it is confusing so forget it.\twemoji{1f600}
 \end{theorem}
 
 \begin{definition}  [Image]
-    
+
     \[ R[A] := \{y \mid \exists x \in A \quad xRy \} \]
     you can olso see by definition of ``inverse of a Relation'' and ``image'' this
     equation holds.
@@ -3110,13 +3123,13 @@ say ``$ X $ is relation''. if it is confusing so forget it.\twemoji{1f600}
 \end{theorem}
 
 \begin{definition} [Function from set to set]
-      we call a function \textbf{f} from \textbf{A} to \textbf{B}
+    we call a function \textbf{f} from \textbf{A} to \textbf{B}
     when it's domain is  \textbf{A} and it's range is subset of \textbf{B} i.e.
     \[ (f:A \rightarrow B) : Func(f) \land Dom(f)=A \land Range(f) \subseteq B \]
 \end{definition}
 
 \begin{definition} [Set of functions from set to set]
-     we denote set of all ``$f:A \rightarrow B$'' with ``$B^A$''  i.e.
+    we denote set of all ``$f:A \rightarrow B$'' with ``$B^A$''  i.e.
     \[ B^A : \{ f \mid f :A \rightarrow B \} \]
 \end{definition}
 
@@ -3162,7 +3175,7 @@ say ``$ X $ is relation''. if it is confusing so forget it.\twemoji{1f600}
 \end{theorem}
 
 \begin{definition}  [Surjective function]
-     we call a function \textbf{f} from \textbf{A} to \textbf{B}
+    we call a function \textbf{f} from \textbf{A} to \textbf{B}
     when it's domain is  \textbf{A} and it's range is equal to \textbf{B} i.e.
     \[ (f:A \xrightarrow[surj]{} B) :  (f:A \rightarrow B)  \land Range(f) = B \]
     or i.e.
@@ -3170,7 +3183,7 @@ say ``$ X $ is relation''. if it is confusing so forget it.\twemoji{1f600}
 \end{definition}
 
 \begin{definition}  [Bijection function]
-      we call a function \textbf{f} from \textbf{A} to \textbf{B}
+    we call a function \textbf{f} from \textbf{A} to \textbf{B}
     when it's domain is  \textbf{A} and it's range is equal to \textbf{B} i.e.
     \[ (f:A \xrightarrow[surj]{inj} B) :  (f:A \xrightarrow{inj} B)  \land (f:A \xrightarrow[surj]{} B) \]
 \end{definition}
@@ -3178,13 +3191,13 @@ say ``$ X $ is relation''. if it is confusing so forget it.\twemoji{1f600}
 \section{Family of sets}
 
 \begin{Attention} [Indexes]
-     are objects (like numbers) allows us to give a unique "tag" to every object.
+    are objects (like numbers) allows us to give a unique "tag" to every object.
     we use $i,j,k,...$ for variable indexes.
 
 \end{Attention}
 
 \begin{definition} [Family of sets]
-      assume $A: I \to  \mathcal{F}$ is a function from a nonempty set of
+    assume $A: I \to  \mathcal{F}$ is a function from a nonempty set of
     indices $I$ to a family of sets $\mathcal{F}$, then we call $(Range[A])$ an indexed family of sets.
     we can write $A_i$ instead of $A(i)$ and we can write $( A_i )_{i \in I}$ instead
     of ``$A$''  and $\{ A_i \}_{i \in I}$ instead
@@ -3195,7 +3208,7 @@ say ``$ X $ is relation''. if it is confusing so forget it.\twemoji{1f600}
 \end{definition}
 
 \begin{definition} [Intersrction and union of an family of sets]
-    
+
     \[  \bigcap_{i \in I} A_i := \bigcap \{ A_i \}_{i \in I}  \]
     \[ \bigcup_{i \in I} A_i := \bigcup \{ A_i \}_{i \in I}  \]
 \end{definition}
@@ -3537,7 +3550,7 @@ say ``$ X $ is relation''. if it is confusing so forget it.\twemoji{1f600}
 
 \section{Structures and morphisms}
 
-\begin{definition} [Structure] 
+\begin{definition} [Structure]
     ``$\mathfrak{M} $'' is a tuple defined like this.
     \[\mathfrak{M}  := (M , f_{0}, f_{1},..., f_{n},R_{0}, R_{1} ,...,R_{m}, c_{0}, c_{1},..., c_{k}) \]
     ``$M$'' is a \textbf{nonempty} set shows our universe ``$\forall i \in \{ 0 , ... , n \} \quad f_i : M^{n'} \to M$'' are functions and ``
@@ -3584,7 +3597,7 @@ bijection and ``$Hom(k,\mathfrak{M},\mathfrak{M})$''. we call ``$k$''
 \section{Equivalences and Partitions}
 
 \begin{definition} [Equivalence relation]
-     assume  a structure ``$\mathfrak{A} := (A , \sim ) $''(``$\sim $'' is a relation).
+    assume  a structure ``$\mathfrak{A} := (A , \sim ) $''(``$\sim $'' is a relation).
     we say ``$\sim $''
     is a ``Equivalence relation'' in  ``$\mathfrak{A}$'' if it's  reflexive,symmetric, and transitive.
     \[ (reflexive) :  \forall x \in A \quad x \sim x \]
@@ -3597,7 +3610,7 @@ bijection and ``$Hom(k,\mathfrak{M},\mathfrak{M})$''. we call ``$k$''
 \end{lemma}
 
 \begin{definition} [Equivalence class of ``$x$'']
-     Let ``$\sim$'' be an equivalence relation on ``$\mathfrak{A}$''. For every ``$x \in A$''
+    Let ``$\sim$'' be an equivalence relation on ``$\mathfrak{A}$''. For every ``$x \in A$''
 
     \[ [x]_{\sim} := \{y \in A \mid y \sim x \} \]
 
@@ -3713,7 +3726,7 @@ bijection and ``$Hom(k,\mathfrak{M},\mathfrak{M})$''. we call ``$k$''
 \end{lemma}
 
 \begin{definition} [Partition]
-     is a ``set of sets''  like ``$P$'' of a set like  ``$A$''  with this conditions.
+    is a ``set of sets''  like ``$P$'' of a set like  ``$A$''  with this conditions.
     \begin{enumerate}
         \setlength{\itemsep}{0pt} % No extra space between items
         \item  $\forall X \in P \quad X \not= \emptyset$
@@ -3724,7 +3737,7 @@ bijection and ``$Hom(k,\mathfrak{M},\mathfrak{M})$''. we call ``$k$''
 \end{definition}
 
 \begin{definition} [Set of Equivalence classes]
-    
+
 
     \[ A/\sim := \{ [x]_{\sim} \mid x \in  A \} \]
 
@@ -3852,7 +3865,7 @@ bijection and ``$Hom(k,\mathfrak{M},\mathfrak{M})$''. we call ``$k$''
 
 \section{Orderings}
 \begin{definition}[(partial) Order relation]
-     assume  a structure ``$\mathfrak{A} := (A , \preceq  ) $''(``$\preceq $'' is a relation).
+    assume  a structure ``$\mathfrak{A} := (A , \preceq  ) $''(``$\preceq $'' is a relation).
     we say ``$\preceq  $''
     is a ``(partial) Order relation'' in  ``$\mathfrak{A}$'' if it's  reflexive,antisymmetric, and transitive.
     \[ (reflexive) :  \forall x \in A \quad x \preceq x \]
@@ -3861,7 +3874,7 @@ bijection and ``$Hom(k,\mathfrak{M},\mathfrak{M})$''. we call ``$k$''
 \end{definition}
 
 \begin{definition}[(partial) Strict order relation]
-     assume  a structure ``$\mathfrak{A} := (A , <  ) $''(``$< $'' is a relation).
+    assume  a structure ``$\mathfrak{A} := (A , <  ) $''(``$< $'' is a relation).
     we say ``$<  $''
     is a ``(partial) Strict order relation'' in  ``$\mathfrak{A}$'' if it's  irreflexive, and transitive.
     \[ (irreflexive) :  \forall x \in A \quad x \nprec  x \]
@@ -4013,7 +4026,7 @@ now we will show you relation between ``(partial) Order relation'' and
 \end{definition}
 
 \begin{definition}[(Total-Linear) Strict order relation]
-     assume  a structure ``$\mathfrak{A} := (A , <  ) $''(``$< $'' is a Strict order relation).
+    assume  a structure ``$\mathfrak{A} := (A , <  ) $''(``$< $'' is a Strict order relation).
     we say ``$<  $''
     is a ``(Total-Linear) Strict order relation'' in  ``$\mathfrak{A}$'' if every two elements are comparable.
 
@@ -4098,7 +4111,7 @@ now we will show you relation between ``(partial) Order relation'' and
 
 
 \begin{definition}[(partial) $\sim$-Order relation]
-     assume  a structure ``$\mathfrak{A} := (A , \lesssim  , \sim  ) $''(``$\lesssim  $'' is a relation).
+    assume  a structure ``$\mathfrak{A} := (A , \lesssim  , \sim  ) $''(``$\lesssim  $'' is a relation).
     we say ``$\lesssim   $''
     is a ``(partial) $\sim$-Order relation'' in  ``$\mathfrak{A}$'' if it's  reflexive, $\sim$-antisymmetric, and transitive.
     \[ (reflexive) :  \forall x \in A \quad x \lesssim  x \]
@@ -5376,7 +5389,7 @@ of all infinite sequences of $a \in A$.
         \by{Union of a compatible family of functions}{17}
     \end{fitchproof}
 
-   note: induction is on $ P(k) : k \leq m \to t_0(k) = t_1(k) $ in lines 9-16.
+    note: induction is on $ P(k) : k \leq m \to t_0(k) = t_1(k) $ in lines 9-16.
 
 
 
@@ -5947,7 +5960,7 @@ we call ``$\mathfrak{N}$'' a model of ``Peano arithmetic''.
     \end{fitchproof}
 
     \begin{fitchproof}[arrayenv=tabular]
-        
+
         \open
         \have {14} {  y   \in N }   \by{$acp $}{}
         \have {14} {   y 0 + 0 = S(y) \cdot 0  }                 \by{Ax. }{}
@@ -5962,7 +5975,7 @@ we call ``$\mathfrak{N}$'' a model of ``Peano arithmetic''.
         \have {14} {   S( (S(y) \cdot x)+ y) =  (S(y) \cdot x)+ S(y) = S(y) \cdot S(x) }
         \close
         \close
-        
+
         \have {14} {\forall x  \in N \quad y x + x = S(y) \cdot x  }     \by{Induntion axiom}{}
         \close
         \have {14} {\forall x , y \in N \quad y x + x = S(y) \cdot x  }     \by{$ \to I , \forall I$}{}
@@ -5973,7 +5986,7 @@ we call ``$\mathfrak{N}$'' a model of ``Peano arithmetic''.
 
         \have {14} {  x  \cdot  0 = 0  }                 \by{Ax. 5}{}
         \have {14} {  x  \cdot  0  = 0 \cdot  x }                 \by{ Lemma }{}
-        
+
         \open
         \have {14} { x , y   \in N }   \by{$acp $}{}
         \open
@@ -6209,7 +6222,7 @@ we denote ``Multiplication'' with ``$x \cdot y$'' and ``$x y$'' too.
 
 \section{Real numbers ``$\mathbb{R}$''}
 
-before we we get to lesson define function ``$|\cdot| : 
+before we we get to lesson define function ``$|\cdot| :
     \mathbb{Q} \to \mathbb{Q}$'' like this.
 \[  |x| :=
     \left\{
@@ -6630,10 +6643,16 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
 
 
 
+\begin{definition}
+    [Embedding] if there is a  function $f:A \xrightarrow[]{inj} B $.
+    in  situation above we say ``$A$'' is less than or equipotent ``$B$''.   we denote it with ``$A \lesssim_{inj}  B$'' or ``$A \lesssim  B$'' i.e.
+    \[ A \lesssim_{inj}  B : \exists f  (f:A \xrightarrow[]{inj} B) \]
+    and simirarlly
+    \[ A  <_{inj}  B : A \lesssim_{inj}  B  \land A \ncong B \]
+\end{definition}
 
 
-
-\begin{theorem}[Schroeder-Bernstein] 
+\begin{theorem}[Schroeder-Bernstein]
     If $ X \lesssim Y$ and $Y\lesssim X$, then $X \cong Y$.
 \end{theorem}
 
@@ -6647,18 +6666,18 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
         \have {3} {\exists f:X \xrightarrow{inj}  Y} \by{Definition of $\lesssim$}{1}
         \have {4} {\exists g:Y \xrightarrow{inj} X} \by{Definition of $\lesssim$}{2}
         \open
-            \have {5} {f:X \xrightarrow{inj} Y}
-            \open
-                \have {6} {g:Y  \xrightarrow{inj} X}
-                \have {7} {A:=X} \by{Definition}{}
-                \have {8} {B:=g[Y]} \by{Definition}{}
-                \have {9} {A_1:=g[f[A]]} \by{Definition}{}
-                \have {10} {A_1\subseteq B\subseteq A} \by{Image of an injection}{5,6,7-9}
-                \have {11} {A\cong A_1} \by{The map $g\circ f$ is a bijection from $A$ onto $A_1$}{5,6,7,9}
-                \have {12} {B\cong Y} \by{The restriction of $g$ to $Y$ is a bijection onto $B$}{6,8}
-                \have {13} {A\cong B} \by{Lemma \ref{leamma-for-proving-Schroeder-Bernstein}}{10,11}
-                \have {14} {X\cong Y} \by{Transitivity of $\cong$}{7,12,13}
-            \close
+        \have {5} {f:X \xrightarrow{inj} Y}
+        \open
+        \have {6} {g:Y  \xrightarrow{inj} X}
+        \have {7} {A:=X} \by{Definition}{}
+        \have {8} {B:=g[Y]} \by{Definition}{}
+        \have {9} {A_1:=g[f[A]]} \by{Definition}{}
+        \have {10} {A_1\subseteq B\subseteq A} \by{Image of an injection}{5,6,7-9}
+        \have {11} {A\cong A_1} \by{The map $g\circ f$ is a bijection from $A$ onto $A_1$}{5,6,7,9}
+        \have {12} {B\cong Y} \by{The restriction of $g$ to $Y$ is a bijection onto $B$}{6,8}
+        \have {13} {A\cong B} \by{Lemma \ref{leamma-for-proving-Schroeder-Bernstein}}{10,11}
+        \have {14} {X\cong Y} \by{Transitivity of $\cong$}{7,12,13}
+        \close
         \close
         \have {15} {X\cong Y} \by{Existential elimination}{3-14,4-14}
     \end{fitchproof}
@@ -6696,56 +6715,59 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
     \[
         h(x):=
         \begin{cases}
-            f(x) & \text{if }x\in C,\\
-            x & \text{if }x\in D.
+            f(x) & \text{if }x\in C, \\
+            x    & \text{if }x\in D.
         \end{cases}
     \]
 
 
-\begin{center}
-\begin{tikzpicture}[scale=1]
+    \begin{center}
+        \begin{tikzpicture}[scale=1]
 
-    % Outer black square
-    \fill[blue] (-3.2,-3.2) rectangle (3.2,3.2);
+            % Outer black square
+            \fill[blue] (-3.2,-3.2) rectangle (3.2,3.2);
 
-    % First white circle
-    \fill[white] (0,0) circle (2.65);
+            % First white circle
+            \fill[white] (0,0) circle (2.65);
 
-    % Second blue square
-    \fill[blue] (-1.85,-1.85) rectangle (1.85,1.85);
+            % Second blue square
+            \fill[blue] (-1.85,-1.85) rectangle (1.85,1.85);
 
-    % Second white circle
-    \fill[white] (0,0) circle (1.55);
+            % Second white circle
+            \fill[white] (0,0) circle (1.55);
 
-    % Third blue square
-    \fill[blue] (-0.98,-0.98) rectangle (0.98,0.98);
+            % Third blue square
+            \fill[blue] (-0.98,-0.98) rectangle (0.98,0.98);
 
-    % Third white circle
-    \fill[white] (0,0) circle (0.82);
+            % Third white circle
+            \fill[white] (0,0) circle (0.82);
 
-    % Fourth blue square
-    \fill[blue] (-0.43,-0.43) rectangle (0.43,0.43);
+            % Fourth blue square
+            \fill[blue] (-0.43,-0.43) rectangle (0.43,0.43);
 
-    % Fourth white circle
-    \fill[white] (0,0) circle (0.25);
+            % Fourth white circle
+            \fill[white] (0,0) circle (0.25);
 
-    % Central blue square
-    \fill[blue] (-0.13,-0.13) rectangle (0.13,0.13);
+            % Central blue square
+            \fill[blue] (-0.13,-0.13) rectangle (0.13,0.13);
 
-    % Labels
-    \node at (0,-2.25) {\large $B_0$};
-    \node at (0,-1.28) {\large $B_1$};
-    \node[text=white] at (-2.85,-1.8) {$A$};
+            % Labels
+            \node at (0,-2.25) {\large $B_0$};
+            \node at (0,-1.28) {\large $B_1$};
+            \node[text=white] at (-2.25,-2.5) {$A = A_0$};
+            \node[text=white] at (-1.5,-1.55) {$A_1$};
+            \node[text=white] at (-.75,-.75) {$A_2$};
 
-\end{tikzpicture}
-\end{center}
+
+        \end{tikzpicture}
+    \end{center}
 
 
-\textbf{Claim 0:}
-\[
-    \forall n\in\mathbb N,\quad
-    A_{s(n)}\subseteq B_n\subseteq A_n
-\]
+    \textbf{Claim 0:}
+    \[
+        \forall n\in\mathbb N,\quad
+        A_{s(n)}\subseteq B_n\subseteq A_n
+    \]
 
 
     By induction on $n$.
@@ -6753,29 +6775,29 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
     \begin{fitchproof}[arrayenv=tabular]
 
         \have {1} {A_1\subseteq B_0\subseteq A_0}
-            \by{Assumption}{}
+        \by{Assumption}{}
 
         \open
-            \have {2} {n\in\mathbb N}
-            \have {3} {A_{s(n)}\subseteq B_n}
-            \have {4} {B_n\subseteq A_n}
+        \have {2} {n\in\mathbb N}
+        \have {3} {A_{s(n)}\subseteq B_n}
+        \have {4} {B_n\subseteq A_n}
 
-            \have {5} {f[A_{s(n)}]\subseteq f[B_n]}
-                \by{$Image$ preserves inclusion}{3}
+        \have {5} {f[A_{s(n)}]\subseteq f[B_n]}
+        \by{$Image$ preserves inclusion}{3}
 
-            \have {6} {f[B_n]\subseteq f[A_n]}
-                \by{$Image$ preserves inclusion}{4}
+        \have {6} {f[B_n]\subseteq f[A_n]}
+        \by{$Image$ preserves inclusion}{4}
 
-            \have {7} {A_{s(s(n))}\subseteq B_{s(n)}}
-                \by{Definition}{5}
+        \have {7} {A_{s(s(n))}\subseteq B_{s(n)}}
+        \by{Definition}{5}
 
-            \have {8} {B_{s(n)}\subseteq A_{s(n)}}
-                \by{Definition}{6}
+        \have {8} {B_{s(n)}\subseteq A_{s(n)}}
+        \by{Definition}{6}
 
-            \have {9} {
-                A_{s(s(n))}\subseteq B_{s(n)}
-                \subseteq A_{s(n)}
-            } \by{$\subseteq$ transitivity}{7,8}
+        \have {9} {
+            A_{s(s(n))}\subseteq B_{s(n)}
+            \subseteq A_{s(n)}
+        } \by{$\subseteq$ transitivity}{7,8}
         \close
 
         \have {10} {
@@ -6786,63 +6808,63 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
     \end{fitchproof}
 
 
-\textbf{Claim 1:}
-\[
-    \forall i,j\in\mathbb N,\quad
-    i\neq j\to C_i\cap C_j=\emptyset.
-\]
+    \textbf{Claim 1:}
+    \[
+        \forall i,j\in\mathbb N,\quad
+        i\neq j\to C_i\cap C_j=\emptyset.
+    \]
 
 
-\begin{fitchproof}[arrayenv=tabular]
-    \open
+    \begin{fitchproof}[arrayenv=tabular]
+        \open
         \have {1} {i,j\in\mathbb N}
         \open
         \have {2} {i<j}
         \open
-            \have {3} {x\in C_i\cap C_j}
-            \have {4} {x\in C_i} \by{$\cap E$}{3}
-            \have {5} {x\in C_j} \by{$\cap E$}{3}
-            \have {6} {x\in A_i-B_i} \by{Definition}{4}
-            \have {7} {x\in A_j-B_j} \by{Definition}{5}
-            \have {8} {x\notin B_i} \by{Definition}{6}
-            \have {9} {x\in A_j} \by{Definition}{7}
-            \have {10} {A_j\subseteq B_i} \by{Claim 0}{2}
-            \have {11} {x\in B_i} \by{$\subseteq E$}{9,10}
-            \have {12} {\bot} \by{$\neg E$}{8,11}
+        \have {3} {x\in C_i\cap C_j}
+        \have {4} {x\in C_i} \by{$\cap E$}{3}
+        \have {5} {x\in C_j} \by{$\cap E$}{3}
+        \have {6} {x\in A_i-B_i} \by{Definition}{4}
+        \have {7} {x\in A_j-B_j} \by{Definition}{5}
+        \have {8} {x\notin B_i} \by{Definition}{6}
+        \have {9} {x\in A_j} \by{Definition}{7}
+        \have {10} {A_j\subseteq B_i} \by{Claim 0}{2}
+        \have {11} {x\in B_i} \by{$\subseteq E$}{9,10}
+        \have {12} {\bot} \by{$\neg E$}{8,11}
         \close
         \close
         \have {13} {C_i\cap C_j=\emptyset}
-            \by{$\neg I$}{3-12}
-    \close
-\end{fitchproof}
+        \by{$\neg I$}{3-12}
+        \close
+    \end{fitchproof}
 
 
-\textbf{Claim 2:}
+    % \textbf{Claim 2:}
 
-\[
-    \forall n\in\mathbb N,\quad f[C_n]=C_{s(n)}.
-\]
+    % \[
+    %     \forall n\in\mathbb N,\quad f[C_n]=C_{s(n)}.
+    % \]
 
-    Since $f$ is injective, we have
+    % Since $f$ is injective, we have
+    % \[
+    %     f[A_n - B_n]=f[A_n] - f[B_n].
+    % \]
+    % Therefore,
+    % \[
+    % \begin{aligned}
+    %     f[C_n]
+    %     &=f[A_n - B_n]\\
+    %     &=f[A_n] - f[B_n]\\
+    %     &=A_{s(n)} - B_{s(n)}\\
+    %     &=C_{s(n)}.
+    % \end{aligned}
+    % \]
+
+
+    \textbf{Claim 2:}
     \[
-        f[A_n - B_n]=f[A_n] - f[B_n].
+        \forall n\in\mathbb N,\quad f[C_n]=C_{s(n)}.
     \]
-    Therefore,
-    \[
-    \begin{aligned}
-        f[C_n]
-        &=f[A_n - B_n]\\
-        &=f[A_n] - f[B_n]\\
-        &=A_{s(n)} - B_{s(n)}\\
-        &=C_{s(n)}.
-    \end{aligned}
-    \]
-
-
-\textbf{Claim 2:}
-\[
-    \forall n\in\mathbb N,\quad f[C_n]=C_{s(n)}.
-\]
 
     \begin{fitchproof}[arrayenv=tabular]
         \have {1} {C_n=A_n-B_n} \by{Definition}{}
@@ -6854,33 +6876,33 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
 
 
 
-\textbf{Claim 3:}
-\[
-    f[C]=C - C_0.
-\]
+    % \textbf{Claim 3:}
+    % \[
+    %     f[C]=C - C_0.
+    % \]
 
-    By definition of $C$ and Claim 2, we have
-    \[
-    \begin{aligned}
-        f[C]
-        &=f\left[\bigcup_{n\in\mathbb N}C_n\right]\\
-        &=\bigcup_{n\in\mathbb N}f[C_n]\\
-        &=\bigcup_{n\in\mathbb N}C_{s(n)}\\
-        &=\bigcup_{n\geq 1}C_n.
-    \end{aligned}
-    \]
-    By Claim 1, the sets $C_n$ are pairwise disjoint. Hence
-    \[
-        \bigcup_{n\geq 1}C_n
-        =\left(\bigcup_{n\in\mathbb N}C_n\right) - C_0
-        =C - C_0.
-    \]
-    Therefore, $f[C]=C - C_0$.
+    %     By definition of $C$ and Claim 2, we have
+    %     \[
+    %     \begin{aligned}
+    %         f[C]
+    %         &=f\left[\bigcup_{n\in\mathbb N}C_n\right]\\
+    %         &=\bigcup_{n\in\mathbb N}f[C_n]\\
+    %         &=\bigcup_{n\in\mathbb N}C_{s(n)}\\
+    %         &=\bigcup_{n\geq 1}C_n.
+    %     \end{aligned}
+    %     \]
+    %     By Claim 1, the sets $C_n$ are pairwise disjoint. Hence
+    %     \[
+    %         \bigcup_{n\geq 1}C_n
+    %         =\left(\bigcup_{n\in\mathbb N}C_n\right) - C_0
+    %         =C - C_0.
+    %     \]
+    %     Therefore, $f[C]=C - C_0$.
 
-\textbf{Claim 3:}
-\[
-    f[C]=C-C_0.
-\]
+    \textbf{Claim 3:}
+    \[
+        f[C]=C-C_0.
+    \]
 
 
     \begin{fitchproof}[arrayenv=tabular]
@@ -6894,25 +6916,25 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
     \end{fitchproof}
 
 
-\textbf{Claim 4:}
-\[
-    A - C_0=B.
-\]
-
-    By definition,
+    \textbf{Claim 4:}
     \[
-        C_0=A_0 - B_0=A - B.
+        A - C_0=B.
     \]
-    Therefore,
-    \[
-        A - C_0
-        =A -(A - B)
-        =B,
-    \]
-    since $B\subseteq A$.
+
+    % By definition,
+    % \[
+    %     C_0=A_0 - B_0=A - B.
+    % \]
+    % Therefore,
+    % \[
+    %     A - C_0
+    %     =A -(A - B)
+    %     =B,
+    % \]
+    % since $B\subseteq A$.
 
 
-  
+
     \begin{fitchproof}[arrayenv=tabular]
         \have {1} {C_0=A_0-B_0=A-B} \by{Definition}{}
         \have {2} {B\subseteq A} \by{Assumption}{}
@@ -6924,28 +6946,28 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
 
 
 
-\textbf{Claim 5:}
-\[
-    h[A]=B,
-\]
+    % \textbf{Claim 5:}
+    % \[
+    %     h[A]=B,
+    % \]
 
 
-    Since $A=C\cup D$ and $C\cap D=\emptyset$, we have
+    %     Since $A=C\cup D$ and $C\cap D=\emptyset$, we have
+    %     \[
+    %     \begin{aligned}
+    %         h[A]
+    %         &=f[C]\cup D\\
+    %         &=(C - C_0)\cup(A - C)\\
+    %         &=A - C_0\\
+    %         &=B.
+    %     \end{aligned}
+    %     \]
+    %     The second equality follows from Claim 3, and the last equality follows from Claim 4.
+
+    \textbf{Claim 5:}
     \[
-    \begin{aligned}
-        h[A]
-        &=f[C]\cup D\\
-        &=(C - C_0)\cup(A - C)\\
-        &=A - C_0\\
-        &=B.
-    \end{aligned}
+        h[A]=B.
     \]
-    The second equality follows from Claim 3, and the last equality follows from Claim 4.
-
-\textbf{Claim 5:}
-\[
-    h[A]=B.
-\]
 
 
     \begin{fitchproof}[arrayenv=tabular]
@@ -6959,72 +6981,72 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
     \end{fitchproof}
 
 
-\textbf{Claim 6:}
-\[
-    h \text{ is injective}.
-\]
+    % \textbf{Claim 6:}
+    % \[
+    %     h \text{ is injective}.
+    % \]
 
-    Let $x,y\in A$ and suppose that $h(x)=h(y)$.
-    We consider the following cases.
+    %     Let $x,y\in A$ and suppose that $h(x)=h(y)$.
+    %     We consider the following cases.
 
-    If $x,y\in C$, then $f(x)=f(y)$.
-    Since $f$ is injective, $x=y$.
+    %     If $x,y\in C$, then $f(x)=f(y)$.
+    %     Since $f$ is injective, $x=y$.
 
-    If $x,y\in D$, then $h(x)=x$ and $h(y)=y$.
-    Hence $x=y$.
+    %     If $x,y\in D$, then $h(x)=x$ and $h(y)=y$.
+    %     Hence $x=y$.
 
-    Suppose that $x\in C$ and $y\in D$. Then
+    %     Suppose that $x\in C$ and $y\in D$. Then
+    %     \[
+    %         h(x)=f(x)\in f[C]=C - C_0\subseteq C,
+    %     \]
+    %     whereas $h(y)=y\in D$. Since $C\cap D=\emptyset$,
+    %     we obtain $h(x)\neq h(y)$, a contradiction.
+
+    %     The case $x\in D$ and $y\in C$ is symmetric.
+    %     Therefore, $x=y$, and $h$ is injective.
+
+    \textbf{Claim 6:}
     \[
-        h(x)=f(x)\in f[C]=C - C_0\subseteq C,
+        h \text{ is injective}.
     \]
-    whereas $h(y)=y\in D$. Since $C\cap D=\emptyset$,
-    we obtain $h(x)\neq h(y)$, a contradiction.
 
-    The case $x\in D$ and $y\in C$ is symmetric.
-    Therefore, $x=y$, and $h$ is injective.
-
-\textbf{Claim 6:}
-\[
-    h \text{ is injective}.
-\]
-
-\begin{proof}
-    \begin{fitchproof}[arrayenv=tabular]
-        \open
+    \begin{proof}
+        \begin{fitchproof}[arrayenv=tabular]
+            \open
             \have {1} {x,y\in A}
             \have {2} {h(x)=h(y)}
             \have {3} {x\in C\lor x\in D} \by{Definition of $D$}{1}
             \have {4} {y\in C\lor y\in D} \by{Definition of $D$}{1}
-                \have {5} {x\in C}
+            \have {5} {x\in C}
 
-                    \have {6} {y\in C}
-                    \have {7} {f(x)=f(y)} \by{Definition of $h$}{2,5,6}
-                    \have {8} {x=y} \by{Injectivity of $f$}{7}
+            \have {6} {y\in C}
+            \have {7} {f(x)=f(y)} \by{Definition of $h$}{2,5,6}
+            \have {8} {x=y} \by{Injectivity of $f$}{7}
 
-                    \have {9} {y\in D}
-                    \have {10} {h(x)\in C,\quad h(y)\in D} \by{Definition of $h$ and Claim 3}{5,9}
-                    \have {11} {\bot} \by{$C\cap D=\emptyset$ and 2}{10}
-                \close
-                \have {12} {x\in D}
-
-                    \have {13} {y\in C}
-                    \have {14} {h(x)\in D,\quad h(y)\in C} \by{Definition of $h$ and Claim 3}{12,13}
-                    \have {15} {\bot} \by{$C\cap D=\emptyset$ and 2}{14}
-
-                    \have {16} {y\in D}
-                    \have {17} {x=y} \by{Definition of $h$ and 2}{12,16}
-                \close
+            \have {9} {y\in D}
+            \have {10} {h(x)\in C,\quad h(y)\in D} \by{Definition of $h$ and Claim 3}{5,9}
+            \have {11} {\bot} \by{$C\cap D=\emptyset$ and 2}{10}
             \close
-        \close
-        \have {18} {\forall x,y\in A,\ h(x)=h(y)\to x=y}
-            \by{Cases}{3-17}
-    \end{fitchproof}
-\end{proof}
+            \have {12} {x\in D}
 
-\textbf{Claim 7:}
-\[
-    h:A\to B \text{ is a bijection}.
-\]
+            \have {13} {y\in C}
+            \have {14} {h(x)\in D,\quad h(y)\in C} \by{Definition of $h$ and Claim 3}{12,13}
+            \have {15} {\bot} \by{$C\cap D=\emptyset$ and 2}{14}
+
+            \have {16} {y\in D}
+            \have {17} {x=y} \by{Definition of $h$ and 2}{12,16}
+            \close
+            \close
+            \close
+            \have {18} {\forall x,y\in A,\ h(x)=h(y)\to x=y}
+            \by{Cases}{3-17}
+        \end{fitchproof}
+    \end{proof}
+
+    \textbf{Claim 7:}
+    \[
+        h:A\to B \text{ is a bijection}.
+    \]
 
 
     \begin{fitchproof}[arrayenv=tabular]
@@ -7037,486 +7059,16 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
 \end{proof}
 
 
-\begin{definition}
-    [Embedding] if there is a  function $f:A \xrightarrow[]{inj} B $.
-    in  situation above we say ``$A$'' is less than or equipotent ``$B$''.   we denote it with ``$A \lesssim_{inj}  B$'' or ``$A \lesssim  B$'' i.e.
-    \[ A \lesssim_{inj}  B : \exists f  (f:A \xrightarrow[]{inj} B) \]
-    and simirarlly
-    \[ A  <_{inj}  B : A \lesssim_{inj}  B  \land A \ncong B \]
-\end{definition}
 
 
 
-\begin{proof}
 
-    We start the proof with defining a sequence of Circles and Rectangles 
-    that are subsets of $B$ we denote circles with $C_n$ and Rectangles 
-    with $R_n$.
-
-\[
-    C_0 := B
-\]
-\[
-    C_{s(n)} := f \circ g [C_n]
-\]
-
-\[
-    R_0 := f[A]
-\]
-\[
-    R_{s(n)} := f \circ g [R_n]
-\]
-
-Subtraction of them is $A_n$ (purple) and $B_n$ (white). We show them with purple and white color.
-
-\[
-    A_n := C_n - R_n
-\]
-\[
-    B_n := R_n - C_{s(n)}
-\]
-
-
-
-
-\begin{center}
-
-    \begin{tikzpicture}[x=0.75pt,y=0.75pt,yscale=-1,xscale=1]
-        %uncomment if require: \path (0,300); %set diagram left start at 0, and has height of 300
-
-        %Shape: Ellipse [id:dp574967985623664] 
-        \draw   (199.61,146.59) .. controls (199.61,101.78) and (223.03,65.46) .. (251.91,65.46) .. controls (280.8,65.46) and (304.22,101.78) .. (304.22,146.59) .. controls (304.22,191.39) and (280.8,227.71) .. (251.91,227.71) .. controls (223.03,227.71) and (199.61,191.39) .. (199.61,146.59) -- cycle ;
-        %Shape: Ellipse [id:dp24489093597175748] 
-        \draw  [fill={rgb, 255:red, 200; green, 0; blue, 255 }  ,fill opacity=1 ] (338.39,144.33) .. controls (338.39,93.83) and (361.81,52.89) .. (390.7,52.89) .. controls (419.58,52.89) and (443,93.83) .. (443,144.33) .. controls (443,194.83) and (419.58,235.76) .. (390.7,235.76) .. controls (361.81,235.76) and (338.39,194.83) .. (338.39,144.33) -- cycle ;
-        %Shape: Rectangle [id:dp8327849118932591] 
-        \draw   (196.62,53.2) -- (308.45,53.2) -- (308.45,236) -- (196.62,236) -- cycle ;
-        %Shape: Rectangle [id:dp040390641169423036] 
-        \draw  [fill={rgb, 255:red, 255; green, 255; blue, 255 }  ,fill opacity=1 ] (354.48,85.96) -- (427.26,85.96) -- (427.26,205.8) -- (354.48,205.8) -- cycle ;
-        %Straight Lines [id:da1396387883759902] 
-        \draw    (311.87,114.71) -- (337,115.37) ;
-        \draw [shift={(339,115.42)}, rotate = 181.49] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
-        %Straight Lines [id:da8508047891957193] 
-        \draw    (340.04,185.49) -- (313.35,185.42) ;
-        \draw [shift={(311.35,185.41)}, rotate = 360.15999999999997] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
-
-        % Text Node
-        \draw (321.18,91.54) node [anchor=north west][inner sep=0.75pt]   [align=left] {$\displaystyle f$};
-        % Text Node
-        \draw (323.53,161.29) node [anchor=north west][inner sep=0.75pt]   [align=left] {$\displaystyle g$};
-        % Text Node
-        \draw (176.84,52.89) node [anchor=north west][inner sep=0.75pt]   [align=left] {$\displaystyle A$};
-        % Text Node
-        \draw (348.24,53.08) node [anchor=north west][inner sep=0.75pt]   [align=left] {$\displaystyle B$};
-        % Text Node
-        \draw (197.82,66.95) node [anchor=north west][inner sep=0.75pt]  [font=\footnotesize] [align=left] {$\displaystyle g[ B]$};
-        % Text Node
-        \draw (358.48,70.09) node [anchor=north west][inner sep=0.75pt]  [font=\footnotesize] [align=left] {$\displaystyle f[ A]$};
-
-    \end{tikzpicture}
-
-    \begin{tikzpicture}[x=0.75pt,y=0.75pt,yscale=-1,xscale=1]
-        %uncomment if require: \path (0,300); %set diagram left start at 0, and has height of 300
-
-        %Shape: Ellipse [id:dp0027798291652789686] 
-        \draw   (170.5,135.39) .. controls (170.5,116.09) and (179.23,100.44) .. (190,100.44) .. controls (200.77,100.44) and (209.5,116.09) .. (209.5,135.39) .. controls (209.5,154.69) and (200.77,170.33) .. (190,170.33) .. controls (179.23,170.33) and (170.5,154.69) .. (170.5,135.39) -- cycle ;
-        %Shape: Rectangle [id:dp5334380176461437] 
-        \draw   (161,90.83) -- (219.17,90.83) -- (219.17,179.83) -- (161,179.83) -- cycle ;
-        %Shape: Ellipse [id:dp3235528885618102] 
-        \draw   (144.17,135.58) .. controls (144.17,101.76) and (164.76,74.33) .. (190.17,74.33) .. controls (215.57,74.33) and (236.17,101.76) .. (236.17,135.58) .. controls (236.17,169.41) and (215.57,196.83) .. (190.17,196.83) .. controls (164.76,196.83) and (144.17,169.41) .. (144.17,135.58) -- cycle ;
-        %Shape: Rectangle [id:dp19269953423924546] 
-        \draw   (131.17,60.83) -- (251.17,60.83) -- (251.17,210.33) -- (131.17,210.33) -- cycle ;
-        %Shape: Ellipse [id:dp574967985623664] 
-        \draw   (95.17,135.42) .. controls (95.17,72.04) and (140.05,20.67) .. (195.42,20.67) .. controls (250.78,20.67) and (295.67,72.04) .. (295.67,135.42) .. controls (295.67,198.79) and (250.78,250.17) .. (195.42,250.17) .. controls (140.05,250.17) and (95.17,198.79) .. (95.17,135.42) -- cycle ;
-        %Shape: Ellipse [id:dp24489093597175748] 
-        \draw  [fill={rgb, 255:red, 200; green, 0; blue, 255 }  ,fill opacity=1 ] (361.17,132.22) .. controls (361.17,60.79) and (406.05,2.89) .. (461.42,2.89) .. controls (516.78,2.89) and (561.67,60.79) .. (561.67,132.22) .. controls (561.67,203.65) and (516.78,261.56) .. (461.42,261.56) .. controls (406.05,261.56) and (361.17,203.65) .. (361.17,132.22) -- cycle ;
-        %Shape: Rectangle [id:dp8327849118932591] 
-        \draw   (89.44,3.33) -- (303.78,3.33) -- (303.78,261.89) -- (89.44,261.89) -- cycle ;
-        %Shape: Rectangle [id:dp040390641169423036] 
-        \draw  [fill={rgb, 255:red, 255; green, 255; blue, 255 }  ,fill opacity=1 ] (392,49.67) -- (531.5,49.67) -- (531.5,219.17) -- (392,219.17) -- cycle ;
-        %Shape: Ellipse [id:dp2158354309446524] 
-        \draw  [fill={rgb, 255:red, 200; green, 0; blue, 255 }  ,fill opacity=1 ] (396,135.42) .. controls (396,94.13) and (425.33,60.67) .. (461.5,60.67) .. controls (497.67,60.67) and (527,94.13) .. (527,135.42) .. controls (527,176.7) and (497.67,210.17) .. (461.5,210.17) .. controls (425.33,210.17) and (396,176.7) .. (396,135.42) -- cycle ;
-        %Shape: Rectangle [id:dp37261216738684166] 
-        \draw  [fill={rgb, 255:red, 255; green, 255; blue, 255 }  ,fill opacity=1 ] (421.17,80.5) -- (501.17,80.5) -- (501.17,191) -- (421.17,191) -- cycle ;
-        %Shape: Ellipse [id:dp7146110077564878] 
-        \draw  [fill={rgb, 255:red, 200; green, 0; blue, 255 }  ,fill opacity=1 ] (426.83,137.33) .. controls (426.83,111.65) and (442.28,90.83) .. (461.33,90.83) .. controls (480.39,90.83) and (495.83,111.65) .. (495.83,137.33) .. controls (495.83,163.01) and (480.39,183.83) .. (461.33,183.83) .. controls (442.28,183.83) and (426.83,163.01) .. (426.83,137.33) -- cycle ;
-        %Shape: Rectangle [id:dp18723982539069084] 
-        \draw  [fill={rgb, 255:red, 255; green, 255; blue, 255 }  ,fill opacity=1 ] (441.5,103.33) -- (481.17,103.33) -- (481.17,173.33) -- (441.5,173.33) -- cycle ;
-        %Straight Lines [id:da1396387883759902] 
-        \draw    (310.33,90.33) -- (360.33,91.29) ;
-        \draw [shift={(362.33,91.33)}, rotate = 181.1] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
-        %Straight Lines [id:da8508047891957193] 
-        \draw    (364.33,190.44) -- (311.33,190.34) ;
-        \draw [shift={(309.33,190.33)}, rotate = 360.12] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
-
-        % Text Node
-        \draw (453.89,128.67) node [anchor=north west][inner sep=0.75pt]   [align=left] {$\displaystyle \vdots $};
-        % Text Node
-        \draw (182.56,127.67) node [anchor=north west][inner sep=0.75pt]   [align=left] {$\displaystyle \vdots $};
-        % Text Node
-        \draw (330.67,66) node [anchor=north west][inner sep=0.75pt]   [align=left] {$\displaystyle f$};
-        % Text Node
-        \draw (331.33,164.67) node [anchor=north west][inner sep=0.75pt]   [align=left] {$\displaystyle g$};
-        % Text Node
-        \draw (72,11.33) node [anchor=north west][inner sep=0.75pt]   [align=left] {$\displaystyle A$};
-        % Text Node
-        \draw (386,10.67) node [anchor=north west][inner sep=0.75pt]   [align=left] {$\displaystyle B$};
-        % Text Node
-        \draw (106.67,31.33) node [anchor=north west][inner sep=0.75pt]  [font=\footnotesize] [align=left] {$\displaystyle g[ B]$};
-        % Text Node
-        \draw (408.67,32) node [anchor=north west][inner sep=0.75pt]  [font=\footnotesize] [align=left] {$\displaystyle f[ A]$};
-        % Text Node
-        \draw (142.67,46) node [anchor=north west][inner sep=0.75pt]  [font=\scriptsize] [align=left] {$\displaystyle g[ f[ A]]$};
-        % Text Node
-        \draw (401.33,54) node [anchor=north west][inner sep=0.75pt]  [font=\scriptsize] [align=left] {$\displaystyle f[ g[ B]]$};
-        % Text Node
-        \draw (138,69.33) node [anchor=north west][inner sep=0.75pt]  [font=\tiny] [align=left] {$\displaystyle g[ f[ g[ B]]]$};
-        % Text Node
-        \draw (440.67,69.33) node [anchor=north west][inner sep=0.75pt]  [font=\tiny] [align=left] {$\displaystyle f[ g[ f[ A]]]$};
-        % Text Node
-        \draw (455.33,228.67) node [anchor=north west][inner sep=0.75pt]   [align=left] {$\displaystyle A_{0}$};
-        % Text Node
-        \draw (452,192.67) node [anchor=north west][inner sep=0.75pt]  [font=\small] [align=left] {$\displaystyle A_{1}$};
-        % Text Node
-        \draw (454,172.67) node [anchor=north west][inner sep=0.75pt]  [font=\scriptsize] [align=left] {$\displaystyle A_{2}$};
-        % Text Node
-        \draw (502.67,199.33) node [anchor=north west][inner sep=0.75pt]   [align=left] {$\displaystyle B_{0}$};
-        % Text Node
-        \draw (483.17,176.33) node [anchor=north west][inner sep=0.75pt]  [font=\footnotesize] [align=left] {$\displaystyle B_{1}$};
-
-    \end{tikzpicture}
-
-\end{center}
-
-
-\textbf{Claim 0: $ \forall n\in\mathbb N,\ R_{s(n)}\subseteq R_n $}
-
-
-\begin{fitchproof}[arrayenv=tabular]
-    \have {1} {R_0=f[A]} \by{def.}{}
-    \have {2} {g[f[A]]\subseteq A} \by{$g:B\to A$}{}
-    \have {3} {f[g[f[A]]]\subseteq f[A]} \by{Image preserves inclusion}{}
-    \have {4} {R_{s(0)}\subseteq R_0} \by{def.}{1,3}
-    \open
-    \have {5} {n\in\mathbb N}
-    \open
-        \have {6} {R_{s(n)}\subseteq R_n} \by{acp}{}
-        \have {7} {f[g[R_{s(n)}]]\subseteq f[g[R_n]]}
-            \by{Image preserves inclusion}{6}
-        \have {8} {R_{s(s(n))}\subseteq R_{s(n)}}
-            \by{def.}{7}
-    \close
-    \close
-    \have {9} {\forall n\in\mathbb N,\ R_{s(n)}\subseteq R_n}
-        \by{$Induction$}{4,5-8}
-\end{fitchproof}
-
-
-\textbf{Claim 1: $ \forall i ,j \in \mathbb{N}  \ i \leq j \to R_j \subseteq R_i $}
-
-
-\begin{fitchproof}[arrayenv=tabular]
-    \open
-        \have {1} {i\in\mathbb N}
-        \have {2} {0\in\mathbb N}
-        \open
-            \have {3} {i\leq 0}
-            \have {4} {i=0} \by{$\mathbb N$ order}{3}
-            \have {5} {R_0\subseteq R_i} \by{$=$}{4}
-        \close
-        \have {6} {i\leq 0\to R_0\subseteq R_i}
-            \by{$\to I$}{3-5}
-        \open
-            \have {7} {j\in\mathbb N}
-            \open
-            \have {8} {i\leq j\to R_j\subseteq R_i} \by{acp}{}
-            \open
-                \have {9} {i\leq s(j)}
-                \have {10} {i\leq j\lor i=s(j)}
-                    \by{$\mathbb N$ order}{9}
-                \open
-                    \have {11} {i\leq j} \by{acp}{}
-                    \have {12} {R_j\subseteq R_i}
-                        \by{$\to E$}{8,11}
-                    \have {13} {R_{s(j)}\subseteq R_j}
-                        \by{Claim 0.1}{}
-                    \have {14} {R_{s(j)}\subseteq R_i}
-                        \by{Transitivity of $\subseteq$}{12,13}
-                \close
-                \open
-                    \have {15} {i=s(j)} \by{acp}{}
-                    \have {16} {R_{s(j)}\subseteq R_i}
-                        \by{$=$}{15}
-                \close
-                \have {17} {R_{s(j)}\subseteq R_i}
-                    \by{$\lor E$}{10,11-14,15-16}
-            \close
-            \have {18} {i\leq s(j)\to R_{s(j)}\subseteq R_i}
-                \by{$\to I$}{9-17}
-        \close
-        \close
-        \have {19} {\forall j\in\mathbb N,\ i\leq j\to R_j\subseteq R_i}
-            \by{$Induction$}{6,7-18}
-    \close
-    \have {20} {\forall i,j\in\mathbb N,\ i\leq j\to R_j\subseteq R_i}
-        \by{$\forall I$}{1-19}
-\end{fitchproof}
-
-\textbf{Claim 2: $ \bigcup_{i \in \mathbb{N}} A_i \cap  \bigcup_{i \in \mathbb{N}} B_i = \emptyset$}
-
-
-\begin{fitchproof}[arrayenv=tabular]
-
-
-    \have {14}
-    { \exists x\;
-        \left(
-        x\in\bigcup_{i\in\mathbb N}A_i
-        \cap
-        \bigcup_{j\in\mathbb N}B_j
-        \right) }
-
-    \open
-    \have {14}
-    { x\in\bigcup_{i\in\mathbb N}A_i }
-    \have {14}
-    { x\in\bigcup_{j\in\mathbb N}B_j }
-
-    \have {14}
-    { \exists i\in\mathbb N\quad x\in A_i }\by{$\cup E$}{}
-
-    \have {14}
-    { \exists j\in\mathbb N\quad x\in B_j }\by{$\cup E$}{}
-
-    \open
-    \have {14}
-    { x\in A_i }\by{$acp$}{}
-
-    \have {14}
-    { x\in C_i } \by{$def.$}{}
-
-    \have {14}
-    { x\notin R_i }\by{$def.$}{}
-
-    \open
-    \have {14}
-    { x\in B_j } \by{$acp$}{}
-
-    \have {14}
-    { x\in R_j }\by{$def.$}{}
-
-    \have {14}
-    { x\notin C_{s(j)} }\by{$def.$}{}
-
-    \have {14}
-    { i\leq j\;\lor\;j<i }\by{$LEM$}{}
-
-    \open
-    \have {14}
-    { i\leq j }\by{$acp$}{}
-
-    \have {14}
-    { R_j\subseteq R_i }\by{$nesting$}{}
-
-    \have {14}
-    { x\in R_i }\by{$\subseteq E$}{}
-
-    \have {14}
-    { \bot }\by{$\neg E$}{}
-
-    \close
-
-    \open
-    \have {14}
-    { j<i }\by{$acp$}{}
-
-    \have {14}
-    { C_i\subseteq C_{s(j)} }\by{$nesting$}{}
-
-    \have {14}
-    { x\in C_{s(j)} }\by{$\subseteq E$}{}
-
-    \have {14}
-    { \bot }\by{$\neg E$}{}
-
-    \close
-
-    \have {14}
-    { \bot }\by{$\vee E$}{}
-
-    \close
-    \close
-
-    \have {14}
-    { \bot }\by{$\vee E$}{}
-
-    \close
-
-    \have {14}
-    { \neg\exists x\;
-        \left(
-        x\in\bigcup_{i\in\mathbb N}A_i
-        \cap
-        \bigcup_{j\in\mathbb N}B_j
-        \right) }\by{$\neg I$}{}
-
-
-\end{fitchproof}
-
-
-
-
-\[
-    h(y) :=
-    \begin{cases}
-        f \circ g(y)) &
-        y \in \bigcup_{i \in \mathbb N} A_i
-        \\
-        y             &
-        y \in \bigcup_{i \in \mathbb N} B_i
-    \end{cases}
-\]
-
-\textbf{Claim 3: $ Func(h)$}
-
-
-\begin{fitchproof}[arrayenv=tabular]
-
-    \open
-    \have {2} {(y,y_0)\in h}
-    \have {3} {(y,y_1)\in h}
-    \have {4} {y\in\bigcup_{i\in\mathbb N}A_i \veebar y\in\bigcup_{i\in\mathbb N}B_i}
-    \by{$def.\ h$}{}
-    \open
-    \have {4} {y\in\bigcup_{i\in\mathbb N}A_i }
-    \by{$def.\ h$}{}
-    \have {5} {y_0=f(g(y))=y_1}
-    \by{$def.\ h$}{2,4}
-    \close
-    \open
-    \have {4} { y\in\bigcup_{i\in\mathbb N}B_i}
-    \have {6} {y_1 = y = y_1}
-    \by{$def.\ h$}{3,4}
-    \close
-    \have {7} {y_0=y_1}
-    \by{$\lor E$}{5,6}
-    \close
-\end{fitchproof}
-
-
-\textbf{Claim 4: $ \bigcup_{i \in \mathbb{N}} A_i \cup  \bigcup_{i \in \mathbb{N}} B_i = B$}
-
-
-
-\begin{fitchproof}[arrayenv=tabular]
-
-    \have {1} {y\in B}
-    \have {2} {C_0=B} \by{def.}{}
-    \have {3} {y\in C_0} \by{$\subseteq E$}{1,2}
-
-    \have {4} {
-        \exists n\in\mathbb N\quad y\notin C_{s(n)}
-        \lor
-        \forall n\in\mathbb N\quad y\in C_{s(n)}
-    } \by{LEM}{}
-
-    \open
-        \have {5} {
-            \exists n\in\mathbb N\quad y\notin C_{s(n)}
-        } \by{ACP}{}
-
-        \open
-            \have {6} {y\notin C_{s(n)}} \by{ACP}{}
-            \have {7} {y\in C_n} \by{nesting}{3,6}
-            \have {8} {y\in R_n\lor y\notin R_n} \by{LEM}{}
-
-            \open
-                \have {9} {y\notin R_n} \by{ACP}{}
-                \have {10} {y\in A_n} \by{def.}{7,9}
-                \have {11} {y\in\bigcup_i A_i} \by{$\cup I$}{10}
-            \close
-
-            \open
-                \have {12} {y\in R_n} \by{ACP}{}
-                \have {13} {R_{s(n)}\subseteq C_{s(n)}} \by{nesting}{}
-                \have {14} {y\notin C_{s(n)}} \by{}{6}
-                \have {15} {y\notin R_{s(n)}} \by{$\subseteq E$}{13,14}
-                \have {16} {y\in B_n} \by{def.}{12,15}
-                \have {17} {y\in\bigcup_i B_i} \by{$\cup I$}{16}
-            \close
-        \close
-    \close
-
-    \open
-        \have {18} {
-            \forall n\in\mathbb N\quad y\in C_{s(n)}
-        } \by{ACP}{}
-        \have {19} {
-            y\in\bigcap_{n\in\mathbb N}C_n
-        } \by{def.}{18}
-    \close
-
-\end{fitchproof}
-
-
-
-
-\textbf{Claim 5: $ injective(h)$}
-
-
-
-
-
-
-
-\textbf{Claim 6: $ h : B \xrightarrow[surj]{inj} f[A]$}
-
-
-
-\begin{fitchproof}[arrayenv=tabular]
-
-    \open
-    \have {1} {y\in f[A]}
-    \have {2} {y\in R_0} \by{def.}{}
-    \have {3} {y\in\bigcup_i A_i\lor
-        y\in\bigcup_i B_i} \by{Claim 4}{}
-
-    \open
-        \have {4} {y\in\bigcup_i A_i} \by{ACP}{}
-        \have {5} { (g^{-1} (f^{-1}(y)) , y)\in h} \by{def.}{}
-        \have {5} {  y  \in Range(h) } \by{def.}{}
-        \close
-        
-        \open
-        \have {6} {y\in\bigcup_i B_i} \by{ACP}{}
-        \have {7} {(y,y)\in h} \by{def.}{}
-        \have {5} {  y  \in Range(h) } \by{def.}{}
-        \close
-        \have {5} {  y  \in Range(h) } \by{}{}
-    \close
-    
-\end{fitchproof}
-
-
-\textbf{Claim 7: $A \cong B$}
-\begin{fitchproof}[arrayenv=tabular]
-    % \open
-    \have {14} {  h : B \xrightarrow[surj]{inj} f[A] }
-    \have {14} {  B \cong f[A] }
-    \have {14} {  A \cong f[A] }
-    \have {14} {  A \cong B }
-    % \close
-\end{fitchproof}
-
-
-\end{proof}
-
-
-\begin{lemma} ``$\lesssim$'' is a order relation in ``$(V , \cong , \lesssim)$''\\
+\begin{lemma} ``$\lesssim$'' is a $\cong$-order relation in ``$(V , \cong , \lesssim)$''\\
     Proof Is Left As An Exercise To The Reader.\twemoji{1f600}
 \end{lemma}
 
 similarly we define ``$[A] \leq [B] : \forall X \in [A] , Y \in [B] \quad X
-\lesssim Y$''
+    \lesssim Y$''
 so ``$ V / \cong $'' is a partition for ``$V$'' and every partition equals to a
 $[A]_{\cong}$ we denote it by $[A]$.
 
@@ -7524,7 +7076,7 @@ $[A]_{\cong}$ we denote it by $[A]$.
 
 
 \begin{lemma} $A \lesssim  B \therefore / \therefore [A] \leq  [B] $\\
- 
+
 \end{lemma}
 
 \begin{fitchproof}[arrayenv=tabular]
