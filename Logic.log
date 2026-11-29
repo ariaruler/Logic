@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.8.18)  28 NOV 2026 19:06
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.8.18)  29 NOV 2026 09:37
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -802,27 +802,27 @@ Package: fitch 2023-12-17 v1.0 Macros for Fitch-style natural deduction
  (Logic.aux)
 \openout1 = `Logic.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 91.
-LaTeX Font Info:    ... okay on input line 91.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 91.
-LaTeX Font Info:    ... okay on input line 91.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 91.
-LaTeX Font Info:    ... okay on input line 91.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 91.
-LaTeX Font Info:    ... okay on input line 91.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 91.
-LaTeX Font Info:    ... okay on input line 91.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 91.
-LaTeX Font Info:    ... okay on input line 91.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 91.
-LaTeX Font Info:    ... okay on input line 91.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 91.
-LaTeX Font Info:    ... okay on input line 91.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 91.
-LaTeX Font Info:    ... okay on input line 91.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 91.
-LaTeX Font Info:    ... okay on input line 91.
-Package hyperref Info: Link coloring OFF on input line 91.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+Package hyperref Info: Link coloring OFF on input line 95.
  (Logic.out) (Logic.out)
 \@outlinefile=\write5
 \openout5 = `Logic.out'.
@@ -840,56 +840,56 @@ Package fontspec Info:
 
 \symlegacymaths=\mathgroup7
 LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
-(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 91.
-LaTeX Font Info:    Redeclaring math accent \acute on input line 91.
-LaTeX Font Info:    Redeclaring math accent \grave on input line 91.
-LaTeX Font Info:    Redeclaring math accent \ddot on input line 91.
-LaTeX Font Info:    Redeclaring math accent \tilde on input line 91.
-LaTeX Font Info:    Redeclaring math accent \bar on input line 91.
-LaTeX Font Info:    Redeclaring math accent \breve on input line 91.
-LaTeX Font Info:    Redeclaring math accent \check on input line 91.
-LaTeX Font Info:    Redeclaring math accent \hat on input line 91.
-LaTeX Font Info:    Redeclaring math accent \dot on input line 91.
-LaTeX Font Info:    Redeclaring math accent \mathring on input line 91.
-LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 91.
-LaTeX Font Info:    Redeclaring math symbol \Delta on input line 91.
-LaTeX Font Info:    Redeclaring math symbol \Theta on input line 91.
-LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 91.
-LaTeX Font Info:    Redeclaring math symbol \Xi on input line 91.
-LaTeX Font Info:    Redeclaring math symbol \Pi on input line 91.
-LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 91.
-LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 91.
-LaTeX Font Info:    Redeclaring math symbol \Phi on input line 91.
-LaTeX Font Info:    Redeclaring math symbol \Psi on input line 91.
-LaTeX Font Info:    Redeclaring math symbol \Omega on input line 91.
-LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 91.
-LaTeX Font Info:    Redeclaring symbol font `operators' on input line 91.
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 95.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 95.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 95.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 95.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 95.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 95.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 95.
+LaTeX Font Info:    Redeclaring math accent \check on input line 95.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 95.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 95.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 95.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 95.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 95.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 95.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 95.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 95.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 95.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 95.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 95.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 95.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 95.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 95.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 95.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 95.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 91.
+(Font)              `operators' in the math version `normal' on input line 95.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 91.
+(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 95.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 91.
+(Font)              `operators' in the math version `bold' on input line 95.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmr/bx/n --> TU/lmr/m/n on input line 91.
+(Font)                  OT1/cmr/bx/n --> TU/lmr/m/n on input line 95.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 91.
+(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 95.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/cmr/m/it --> TU/lmr/m/it on input line 91.
+(Font)                  OT1/cmr/m/it --> TU/lmr/m/it on input line 95.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 91.
+(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 95.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 91.
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 95.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 91.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 95.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 91.
+(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 95.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmr/bx/it --> TU/lmr/b/it on input line 91.
+(Font)                  OT1/cmr/bx/it --> TU/lmr/b/it on input line 95.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 91.
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 95.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 91.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 95.
 
 Couldn't patch \deferred@thm@head!
 *geometry* driver: auto-detecting
@@ -927,15 +927,15 @@ Couldn't patch \deferred@thm@head!
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Font Info:    Trying to load font information for U+msa on input line 99.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 103.
 (C:\Users\TS\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 99.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 103.
  (C:\Users\TS\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-LaTeX Font Info:    Trying to load font information for U+stmry on input line 99.
+LaTeX Font Info:    Trying to load font information for U+stmry on input line 103.
  (C:\Users\TS\AppData\Local\Programs\MiKTeX\tex/latex/stmaryrd\ustmry.fd) [1
 
 
@@ -960,52 +960,52 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 ]
 Chapter 1.
 [5]
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 345--364
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 349--368
 [][] 
  []
 
 
-Overfull \hbox (10.17357pt too wide) in paragraph at lines 374--399
+Overfull \hbox (10.17357pt too wide) in paragraph at lines 378--403
 [][] 
  []
 
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 400--427
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 404--431
 [][] 
  []
 
 
-Overfull \hbox (10.17357pt too wide) in paragraph at lines 441--460
+Overfull \hbox (10.17357pt too wide) in paragraph at lines 445--464
 [][] 
  []
 
 [6]
-Overfull \hbox (4.91396pt too wide) in paragraph at lines 463--471
+Overfull \hbox (4.91396pt too wide) in paragraph at lines 467--475
 [][] 
  []
 
 
-Overfull \hbox (5.48515pt too wide) in paragraph at lines 473--485
+Overfull \hbox (5.48515pt too wide) in paragraph at lines 477--489
 [][] 
  []
 
 
-Overfull \hbox (9.35837pt too wide) in paragraph at lines 487--500
+Overfull \hbox (9.35837pt too wide) in paragraph at lines 491--504
 [][] 
  []
 
 
-Overfull \hbox (22.57358pt too wide) in paragraph at lines 461--504
+Overfull \hbox (22.57358pt too wide) in paragraph at lines 465--508
 [][] 
  []
 
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 505--543
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 509--547
 [][] 
  []
 
 
-Overfull \hbox (10.17357pt too wide) in paragraph at lines 555--597
+Overfull \hbox (10.17357pt too wide) in paragraph at lines 559--601
 [][] 
  []
 
@@ -1013,17 +1013,17 @@ Overfull \hbox (10.17357pt too wide) in paragraph at lines 555--597
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [7]
-Overfull \hbox (10.17357pt too wide) in paragraph at lines 598--643
+Overfull \hbox (10.17357pt too wide) in paragraph at lines 602--647
 [][] 
  []
 
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 652--676
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 656--680
 [][] 
  []
 
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 687--702
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 691--706
 [][] 
  []
 
@@ -1031,47 +1031,47 @@ Overfull \hbox (10.97356pt too wide) in paragraph at lines 687--702
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [8]
-Overfull \hbox (10.17357pt too wide) in paragraph at lines 703--722
+Overfull \hbox (10.17357pt too wide) in paragraph at lines 707--726
 [][] 
  []
 
 
-Overfull \hbox (10.17357pt too wide) in paragraph at lines 739--770
+Overfull \hbox (10.17357pt too wide) in paragraph at lines 743--774
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 800--804
+Underfull \hbox (badness 10000) in paragraph at lines 804--808
 []
  []
 
 
-Overfull \hbox (0.74188pt too wide) in paragraph at lines 800--804
+Overfull \hbox (0.74188pt too wide) in paragraph at lines 804--808
 [] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 808--812
+Underfull \hbox (badness 10000) in paragraph at lines 812--816
 []
  []
 
 
-Overfull \hbox (0.74188pt too wide) in paragraph at lines 808--812
+Overfull \hbox (0.74188pt too wide) in paragraph at lines 812--816
 [] 
  []
 
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 780--819
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 784--823
 [][] 
  []
 
 
-Overfull \hbox (2.76022pt too wide) in paragraph at lines 821--836
+Overfull \hbox (2.76022pt too wide) in paragraph at lines 825--840
 [][] 
  []
 
 
-Overfull \hbox (10.17357pt too wide) in paragraph at lines 820--848
+Overfull \hbox (10.17357pt too wide) in paragraph at lines 824--852
 [][] 
  []
 
@@ -1083,37 +1083,37 @@ Chapter 2.
 [11
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 980--983
+Underfull \hbox (badness 10000) in paragraph at lines 984--987
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 983--987
+Underfull \hbox (badness 10000) in paragraph at lines 987--991
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 998--1000
+Underfull \hbox (badness 10000) in paragraph at lines 1002--1004
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1003--1005
+Underfull \hbox (badness 10000) in paragraph at lines 1007--1009
 
  []
 
 [12]
-Underfull \hbox (badness 10000) in paragraph at lines 1049--1052
+Underfull \hbox (badness 10000) in paragraph at lines 1053--1056
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1056--1059
+Underfull \hbox (badness 10000) in paragraph at lines 1060--1063
 
  []
 
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 1081--1166
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 1085--1170
 [][] 
  []
 
@@ -1121,49 +1121,49 @@ Overfull \hbox (10.97356pt too wide) in paragraph at lines 1081--1166
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [13]
-Overfull \hbox (9.77357pt too wide) in paragraph at lines 1171--1187
+Overfull \hbox (9.77357pt too wide) in paragraph at lines 1175--1191
 [][] 
  []
 
 
-Overfull \hbox (9.77357pt too wide) in paragraph at lines 1190--1223
+Overfull \hbox (9.77357pt too wide) in paragraph at lines 1194--1227
 [][] 
  []
 
 [14]
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 1229--1256
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 1233--1260
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1261--1263
+Underfull \hbox (badness 10000) in paragraph at lines 1265--1267
 
  []
 
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Overfull \hbox (10.17357pt too wide) in paragraph at lines 1281--1310
+Overfull \hbox (10.17357pt too wide) in paragraph at lines 1285--1314
 [][] 
  []
 
 
-Overfull \hbox (10.17357pt too wide) in paragraph at lines 1311--1361
+Overfull \hbox (10.17357pt too wide) in paragraph at lines 1315--1365
 [][] 
  []
 
 
-Overfull \hbox (10.17357pt too wide) in paragraph at lines 1362--1402
+Overfull \hbox (10.17357pt too wide) in paragraph at lines 1366--1406
 [][] 
  []
 
 [15]
-Overfull \hbox (8.57243pt too wide) in paragraph at lines 1419--1442
+Overfull \hbox (8.57243pt too wide) in paragraph at lines 1423--1446
 [][] 
  []
 
 
-Overfull \hbox (10.17357pt too wide) in paragraph at lines 1403--1446
+Overfull \hbox (10.17357pt too wide) in paragraph at lines 1407--1450
 [][] 
  []
 
@@ -1172,42 +1172,42 @@ Overfull \hbox (10.17357pt too wide) in paragraph at lines 1403--1446
 ]
 Chapter 3.
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 1552--1573
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 1556--1577
 [][] 
  []
 
 
-Overfull \hbox (9.77357pt too wide) in paragraph at lines 1574--1596
+Overfull \hbox (9.77357pt too wide) in paragraph at lines 1578--1600
 [][] 
  []
 
 [19]
-Underfull \hbox (badness 10000) in paragraph at lines 1615--1617
+Underfull \hbox (badness 10000) in paragraph at lines 1619--1621
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1649--1653
+Underfull \hbox (badness 10000) in paragraph at lines 1653--1657
 []
  []
 
 
-Overfull \hbox (4.58907pt too wide) in paragraph at lines 1649--1653
+Overfull \hbox (4.58907pt too wide) in paragraph at lines 1653--1657
 [] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1657--1661
+Underfull \hbox (badness 10000) in paragraph at lines 1661--1665
 []
  []
 
 
-Overfull \hbox (4.00227pt too wide) in paragraph at lines 1657--1661
+Overfull \hbox (4.00227pt too wide) in paragraph at lines 1661--1665
 [] 
  []
 
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 1630--1667
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 1634--1671
 [][] 
  []
 
@@ -1215,12 +1215,12 @@ Overfull \hbox (10.97356pt too wide) in paragraph at lines 1630--1667
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [20] [21]
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 1782--1821
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 1786--1825
 [][] 
  []
 
 
-Overfull \hbox (9.77357pt too wide) in paragraph at lines 1822--1852
+Overfull \hbox (9.77357pt too wide) in paragraph at lines 1826--1856
 [][] 
  []
 
@@ -1231,54 +1231,54 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 1866--1896
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 1870--1900
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1866--1896
+Underfull \hbox (badness 10000) in paragraph at lines 1870--1900
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1866--1896
+Underfull \hbox (badness 10000) in paragraph at lines 1870--1900
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1927--1930
+Underfull \hbox (badness 10000) in paragraph at lines 1931--1934
 []
  []
 
 
-Overfull \hbox (9.86688pt too wide) in paragraph at lines 1927--1930
+Overfull \hbox (9.86688pt too wide) in paragraph at lines 1931--1934
 [] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1934--1937
+Underfull \hbox (badness 10000) in paragraph at lines 1938--1941
 []
  []
 
 
-Overfull \hbox (9.86688pt too wide) in paragraph at lines 1934--1937
+Overfull \hbox (9.86688pt too wide) in paragraph at lines 1938--1941
 [] 
  []
 
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 1915--1976
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 1919--1980
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1915--1976
+Underfull \hbox (badness 10000) in paragraph at lines 1919--1980
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1915--1976
+Underfull \hbox (badness 10000) in paragraph at lines 1919--1980
 
  []
 
@@ -1286,17 +1286,17 @@ Underfull \hbox (badness 10000) in paragraph at lines 1915--1976
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 2000--2043
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 2004--2047
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2000--2043
+Underfull \hbox (badness 10000) in paragraph at lines 2004--2047
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2000--2043
+Underfull \hbox (badness 10000) in paragraph at lines 2004--2047
 
  []
 
@@ -1307,54 +1307,54 @@ Underfull \vbox (badness 6094) has occurred while \output is active []
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 2067--2094
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 2071--2098
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2067--2094
+Underfull \hbox (badness 10000) in paragraph at lines 2071--2098
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2067--2094
+Underfull \hbox (badness 10000) in paragraph at lines 2071--2098
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2124--2127
+Underfull \hbox (badness 10000) in paragraph at lines 2128--2131
 []
  []
 
 
-Overfull \hbox (12.08911pt too wide) in paragraph at lines 2124--2127
+Overfull \hbox (12.08911pt too wide) in paragraph at lines 2128--2131
 [] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2131--2134
+Underfull \hbox (badness 10000) in paragraph at lines 2135--2138
 []
  []
 
 
-Overfull \hbox (12.08911pt too wide) in paragraph at lines 2131--2134
+Overfull \hbox (12.08911pt too wide) in paragraph at lines 2135--2138
 [] 
  []
 
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 2113--2145
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 2117--2149
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2113--2145
+Underfull \hbox (badness 10000) in paragraph at lines 2117--2149
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2113--2145
+Underfull \hbox (badness 10000) in paragraph at lines 2117--2149
 
  []
 
@@ -1362,29 +1362,29 @@ Underfull \hbox (badness 10000) in paragraph at lines 2113--2145
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Underfull \hbox (badness 10000) in paragraph at lines 2148--2152
+Underfull \hbox (badness 10000) in paragraph at lines 2152--2156
 
  []
 
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 2165--2184
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 2169--2188
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2165--2184
+Underfull \hbox (badness 10000) in paragraph at lines 2169--2188
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2165--2184
+Underfull \hbox (badness 10000) in paragraph at lines 2169--2188
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2231--2236
+Underfull \hbox (badness 10000) in paragraph at lines 2235--2240
 
  []
 
@@ -1392,7 +1392,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 2231--2236
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Underfull \hbox (badness 10000) in paragraph at lines 2385--2390
+Underfull \hbox (badness 10000) in paragraph at lines 2389--2394
 
  []
 
@@ -1403,24 +1403,24 @@ Chapter 4.
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Underfull \hbox (badness 10000) in paragraph at lines 2451--2455
+Underfull \hbox (badness 10000) in paragraph at lines 2455--2459
 
  []
 
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 2532--2559
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 2536--2563
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2532--2559
+Underfull \hbox (badness 10000) in paragraph at lines 2536--2563
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2532--2559
+Underfull \hbox (badness 10000) in paragraph at lines 2536--2563
 
  []
 
@@ -1428,17 +1428,17 @@ Underfull \hbox (badness 10000) in paragraph at lines 2532--2559
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 2564--2583
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 2568--2587
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2564--2583
+Underfull \hbox (badness 10000) in paragraph at lines 2568--2587
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2564--2583
+Underfull \hbox (badness 10000) in paragraph at lines 2568--2587
 
  []
 
@@ -1453,51 +1453,51 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 2629--2653
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 2633--2657
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2629--2653
+Underfull \hbox (badness 10000) in paragraph at lines 2633--2657
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2629--2653
+Underfull \hbox (badness 10000) in paragraph at lines 2633--2657
 
  []
 
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 2658--2682
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 2662--2686
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2658--2682
+Underfull \hbox (badness 10000) in paragraph at lines 2662--2686
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2658--2682
+Underfull \hbox (badness 10000) in paragraph at lines 2662--2686
 
  []
 
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 2697--2722
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 2701--2726
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2697--2722
+Underfull \hbox (badness 10000) in paragraph at lines 2701--2726
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2697--2722
+Underfull \hbox (badness 10000) in paragraph at lines 2701--2726
 
  []
 
@@ -1505,34 +1505,34 @@ Underfull \hbox (badness 10000) in paragraph at lines 2697--2722
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 2736--2763
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 2740--2767
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2736--2763
+Underfull \hbox (badness 10000) in paragraph at lines 2740--2767
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2736--2763
+Underfull \hbox (badness 10000) in paragraph at lines 2740--2767
 
  []
 
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 2778--2823
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 2782--2827
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2778--2823
+Underfull \hbox (badness 10000) in paragraph at lines 2782--2827
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2778--2823
+Underfull \hbox (badness 10000) in paragraph at lines 2782--2827
 
  []
 
@@ -1543,42 +1543,42 @@ Underfull \vbox (badness 5832) has occurred while \output is active []
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 2836--2863
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 2840--2867
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2836--2863
+Underfull \hbox (badness 10000) in paragraph at lines 2840--2867
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2836--2863
+Underfull \hbox (badness 10000) in paragraph at lines 2840--2867
 
  []
 
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 2882--2903
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 2886--2907
 [][] 
  []
 
 [35]
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 2956--3043
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 2960--3047
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2956--3043
+Underfull \hbox (badness 10000) in paragraph at lines 2960--3047
 
  []
 
 [36]
-Overfull \hbox (9.77357pt too wide) in paragraph at lines 3044--3073
+Overfull \hbox (9.77357pt too wide) in paragraph at lines 3048--3077
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3089--3091
+Underfull \hbox (badness 10000) in paragraph at lines 3093--3095
 
  []
 
@@ -1589,17 +1589,17 @@ File: all-twemojis.pdf Graphic file (type pdf)
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 3131--3158
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 3135--3162
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3131--3158
+Underfull \hbox (badness 10000) in paragraph at lines 3135--3162
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3131--3158
+Underfull \hbox (badness 10000) in paragraph at lines 3135--3162
 
  []
 
@@ -1610,17 +1610,17 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 3292--3337
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 3296--3341
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3292--3337
+Underfull \hbox (badness 10000) in paragraph at lines 3296--3341
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3292--3337
+Underfull \hbox (badness 10000) in paragraph at lines 3296--3341
 
  []
 
@@ -1631,16 +1631,16 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 ]
 Chapter 5.
-LaTeX Font Info:    Trying to load font information for U+euf on input line 3537.
+LaTeX Font Info:    Trying to load font information for U+euf on input line 3541.
 (C:\Users\TS\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\ueuf.fd
 File: ueuf.fd 2013/01/14 v3.01 Euler Fraktur
 )
-Overfull \hbox (125.82088pt too wide) in paragraph at lines 3548--3552
+Overfull \hbox (125.82088pt too wide) in paragraph at lines 3552--3556
 [][]\TU/lmr/bx/n/10 definition 5.1.2 \TU/lmr/m/n/10 (Homorphism)\TU/lmr/bx/n/10 . []\TU/lmr/m/it/10 if “$\U/euf/m/n/10 M \OT1/cmr/m/n/10 := (\OML/cmm/m/it/10 M; \OMS/cmsy/m/n/10 f\OML/cmm/m/it/10 f[]\OMS/cmsy/m/n/10 g[]\OML/cmm/m/it/10 ; \OMS/cmsy/m/n/10 f\OML/cmm/m/it/10 R[]\OMS/cmsy/m/n/10 g[]\OML/cmm/m/it/10 ; \OMS/cmsy/m/n/10 f\OML/cmm/m/it/10 c[]\OMS/cmsy/m/n/10 g[]\OT1/cmr/m/n/10 )$\TU/lmr/m/it/10 ” and “$\U/euf/m/n/10 N \OT1/cmr/m/n/10 := (\OML/cmm/m/it/10 N; \OMS/cmsy/m/n/10 f\OML/cmm/m/it/10 f[]\OMS/cmsy/m/n/10 g[]\OML/cmm/m/it/10 ; \OMS/cmsy/m/n/10 f\OML/cmm/m/it/10 R[]\OMS/cmsy/m/n/10 g[]\OML/cmm/m/it/10 ; \OMS/cmsy/m/n/10 f\OML/cmm/m/it/10 c[]\OMS/cmsy/m/n/10 g[]\OT1/cmr/m/n/10 )$\TU/lmr/m/it/10 ”
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3563--3579
+Underfull \hbox (badness 10000) in paragraph at lines 3567--3583
 
  []
 
@@ -1650,22 +1650,22 @@ File: all-twemojis.pdf Graphic file (type pdf)
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Overfull \hbox (10.97356pt too wide) in paragraph at lines 3607--3627
+Overfull \hbox (10.97356pt too wide) in paragraph at lines 3611--3631
 [][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3607--3627
+Underfull \hbox (badness 10000) in paragraph at lines 3611--3631
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3607--3627
+Underfull \hbox (badness 10000) in paragraph at lines 3611--3631
 
  []
 
 
-Overfull \hbox (9.77357pt too wide) in paragraph at lines 3638--3672
+Overfull \hbox (9.77357pt too wide) in paragraph at lines 3642--3676
 [] 
  []
 
@@ -1673,7 +1673,7 @@ Overfull \hbox (9.77357pt too wide) in paragraph at lines 3638--3672
 Underfull \vbox (badness 7740) has occurred while \output is active []
 
  [46]
-Overfull \hbox (9.77357pt too wide) in paragraph at lines 3673--3708
+Overfull \hbox (9.77357pt too wide) in paragraph at lines 3677--3712
 [] 
  []
 
@@ -1696,7 +1696,7 @@ File: all-twemojis.pdf Graphic file (type pdf)
 [57
 
 ] [58]
-Overfull \hbox (34.04735pt too wide) in paragraph at lines 4526--4533
+Overfull \hbox (34.04735pt too wide) in paragraph at lines 4530--4537
 [][] 
  []
 
@@ -1710,14 +1710,14 @@ Chapter 7.
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 [67]
-Underfull \hbox (badness 10000) in paragraph at lines 5131--5133
+Underfull \hbox (badness 10000) in paragraph at lines 5135--5137
 
  []
 
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Package fitch Warning: Undefined line reference: def on input line 5145.
+Package fitch Warning: Undefined line reference: def on input line 5149.
 
 
 Underfull \vbox (badness 6364) has occurred while \output is active []
@@ -1729,7 +1729,7 @@ File: all-twemojis.pdf Graphic file (type pdf)
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [69] [70]
-Overfull \hbox (40.41344pt too wide) in paragraph at lines 5326--5373
+Overfull \hbox (40.41344pt too wide) in paragraph at lines 5330--5377
 [][] 
  []
 
@@ -1738,25 +1738,25 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [71]
 
-Package fitch Warning: Undefined line reference: 30 on input line 5418.
+Package fitch Warning: Undefined line reference: 30 on input line 5422.
 
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [72]
 
-Package fitch Warning: Undefined line reference: 39 on input line 5447.
+Package fitch Warning: Undefined line reference: 39 on input line 5451.
 
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [73] [74] [75]
-Overfull \hbox (17.42592pt too wide) in paragraph at lines 5695--5759
+Overfull \hbox (17.42592pt too wide) in paragraph at lines 5699--5763
 [][] 
  []
 
 [76]
-Overfull \hbox (101.75435pt too wide) in paragraph at lines 5839--5858
+Overfull \hbox (101.75435pt too wide) in paragraph at lines 5843--5862
 [][] 
  []
 
@@ -1766,7 +1766,7 @@ File: all-twemojis.pdf Graphic file (type pdf)
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Overfull \hbox (47.0854pt too wide) in paragraph at lines 5945--5966
+Overfull \hbox (47.0854pt too wide) in paragraph at lines 5949--5970
 [][] 
  []
 
@@ -1784,11 +1784,11 @@ File: all-twemojis.pdf Graphic file (type pdf)
 Chapter 8.
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6024.
+(hyperref)                removing `math shift' on input line 6028.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6024.
+(hyperref)                removing `math shift' on input line 6028.
 
 [81]
 File: all-twemojis.pdf Graphic file (type pdf)
@@ -1800,11 +1800,11 @@ File: all-twemojis.pdf Graphic file (type pdf)
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6111.
+(hyperref)                removing `math shift' on input line 6115.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6111.
+(hyperref)                removing `math shift' on input line 6115.
 
 [82]
 File: all-twemojis.pdf Graphic file (type pdf)
@@ -1816,11 +1816,11 @@ File: all-twemojis.pdf Graphic file (type pdf)
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6206.
+(hyperref)                removing `math shift' on input line 6210.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6206.
+(hyperref)                removing `math shift' on input line 6210.
 
 [83]
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -1835,11 +1835,11 @@ File: all-twemojis.pdf Graphic file (type pdf)
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6387.
+(hyperref)                removing `math shift' on input line 6391.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6387.
+(hyperref)                removing `math shift' on input line 6391.
 
 [86] [87] [88]
 Chapter 9.
@@ -1849,18 +1849,27 @@ Underfull \vbox (badness 1107) has occurred while \output is active []
  [89
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 6638--6639
+Underfull \hbox (badness 10000) in paragraph at lines 6642--6643
 
  []
 
-[90] [91] [92] [93] [94] [95]
+[90]
+Underfull \vbox (badness 1895) has occurred while \output is active []
+
+ [91]
+Underfull \vbox (badness 1152) has occurred while \output is active []
+
+ [92] [93]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [96] [97] [98]
+ [94] [95] [96]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [97] [98] [99]
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Underfull \hbox (badness 10000) in paragraph at lines 7481--7482
+Underfull \hbox (badness 10000) in paragraph at lines 7526--7527
 
  []
 
@@ -1869,75 +1878,75 @@ File: all-twemojis.pdf Graphic file (type pdf)
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [99]
-Underfull \hbox (badness 10000) in paragraph at lines 7582--7584
+ [100]
+Underfull \hbox (badness 10000) in paragraph at lines 7627--7629
 
  []
 
-[100]
+[101]
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Underfull \hbox (badness 10000) in paragraph at lines 7595--7596
+Underfull \hbox (badness 10000) in paragraph at lines 7640--7641
 
  []
 
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [101] [102] [103]
+ [102] [103] [104]
 Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [104]
-Underfull \vbox (badness 2368) has occurred while \output is active []
 
  [105]
+Underfull \vbox (badness 2368) has occurred while \output is active []
+
+ [106]
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
- [106] [107] [108]
-Underfull \hbox (badness 10000) in paragraph at lines 8253--8254
+ [107] [108] [109]
+Underfull \hbox (badness 10000) in paragraph at lines 8298--8299
 
  []
 
-[109]
+[110]
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
- [110]
+ [111]
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
- [111] [112
-
-]
+ [112]
 Chapter 10.
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Underfull \hbox (badness 10000) in paragraph at lines 8425--8427
+Underfull \hbox (badness 10000) in paragraph at lines 8470--8472
 
  []
 
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Underfull \hbox (badness 10000) in paragraph at lines 8436--8438
+Underfull \hbox (badness 10000) in paragraph at lines 8481--8483
 
  []
 
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
-[113] [114]
+[113
+
+] [114]
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
  [115] [116] [117] [118] [119] [120] [121]
 
-Package fitch Warning: Undefined line reference: T on input line 9147.
+Package fitch Warning: Undefined line reference: T on input line 9192.
 
 
-Package fitch Warning: Undefined line reference: F on input line 9185.
+Package fitch Warning: Undefined line reference: F on input line 9230.
 
 [122] [123]
 File: all-twemojis.pdf Graphic file (type pdf)
@@ -1965,24 +1974,24 @@ Chapter 12.
 Chapter 13.
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 9390.
+(hyperref)                removing `math shift' on input line 9435.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 9390.
+(hyperref)                removing `math shift' on input line 9435.
 
 
-Overfull \hbox (34.7848pt too wide) in paragraph at lines 9390--9390
+Overfull \hbox (34.7848pt too wide) in paragraph at lines 9435--9435
 \TU/lmr/bx/n/24.88 numbers($\U/msb/m/n/24.88 Z\OT1/cmr/m/n/24.88 (\OML/cmm/m/it/24.88 Ord\OT1/cmr/m/n/24.88 )\OML/cmm/m/it/24.88 ; \U/msb/m/n/24.88 Q\OT1/cmr/m/n/24.88 (\OML/cmm/m/it/24.88 Ord\OT1/cmr/m/n/24.88 )\OML/cmm/m/it/24.88 ; \U/msb/m/n/24.88 R\OT1/cmr/m/n/24.88 (\OML/cmm/m/it/24.88 Ord\OT1/cmr/m/n/24.88 )\OML/cmm/m/it/24.88 ; \U/msb/m/n/24.88 C\OT1/cmr/m/n/24.88 (\OML/cmm/m/it/24.88 Ord\OT1/cmr/m/n/24.88 )$\TU/lmr/bx/n/24.88 )  
  []
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 9392.
+(hyperref)                removing `math shift' on input line 9437.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 9392.
+(hyperref)                removing `math shift' on input line 9437.
 
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
@@ -2000,11 +2009,11 @@ File: all-twemojis.pdf Graphic file (type pdf)
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 9489.
+(hyperref)                removing `math shift' on input line 9534.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 9489.
+(hyperref)                removing `math shift' on input line 9534.
 
 [132]
 File: all-twemojis.pdf Graphic file (type pdf)
@@ -2023,11 +2032,11 @@ File: all-twemojis.pdf Graphic file (type pdf)
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 9598.
+(hyperref)                removing `math shift' on input line 9643.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 9598.
+(hyperref)                removing `math shift' on input line 9643.
 
 [134]
 File: all-twemojis.pdf Graphic file (type pdf)
@@ -2046,11 +2055,11 @@ File: all-twemojis.pdf Graphic file (type pdf)
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 9798.
+(hyperref)                removing `math shift' on input line 9843.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 9798.
+(hyperref)                removing `math shift' on input line 9843.
 
 [136]
 File: all-twemojis.pdf Graphic file (type pdf)
@@ -2085,7 +2094,7 @@ Chapter 14.
 [139
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 10037--10038
+Underfull \hbox (badness 10000) in paragraph at lines 10082--10083
 
  []
 
@@ -2093,25 +2102,25 @@ Underfull \hbox (badness 10000) in paragraph at lines 10037--10038
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [140] [141]
-Underfull \hbox (badness 10000) in paragraph at lines 10258--10259
+Underfull \hbox (badness 10000) in paragraph at lines 10303--10304
 
  []
 
 [142]
-Underfull \hbox (badness 10000) in paragraph at lines 10356--10357
+Underfull \hbox (badness 10000) in paragraph at lines 10401--10402
 
  []
 
 [143] [144]
-Underfull \hbox (badness 10000) in paragraph at lines 10483--10484
+Underfull \hbox (badness 10000) in paragraph at lines 10528--10529
 
  []
 
 
-LaTeX Warning: Reference `finite set principal ultrafilter ' on page 145 undefined on input line 10491.
+LaTeX Warning: Reference `finite set principal ultrafilter ' on page 145 undefined on input line 10536.
 
 [145]
-Underfull \hbox (badness 10000) in paragraph at lines 10554--10555
+Underfull \hbox (badness 10000) in paragraph at lines 10599--10600
 
  []
 
@@ -2121,199 +2130,199 @@ Underfull \hbox (badness 10000) in paragraph at lines 10554--10555
 Chapter 15.
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10667.
+(hyperref)                removing `math shift' on input line 10712.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 10667.
+(hyperref)                removing `superscript' on input line 10712.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 10667.
+(hyperref)                removing `superscript' on input line 10712.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 10667.
+(hyperref)                removing `superscript' on input line 10712.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 10667.
+(hyperref)                removing `superscript' on input line 10712.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10667.
+(hyperref)                removing `math shift' on input line 10712.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10670.
+(hyperref)                removing `math shift' on input line 10715.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 10670.
+(hyperref)                removing `superscript' on input line 10715.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\ast' on input line 10670.
+(hyperref)                removing `\ast' on input line 10715.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10670.
+(hyperref)                removing `math shift' on input line 10715.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10670.
+(hyperref)                removing `math shift' on input line 10715.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 10670.
+(hyperref)                removing `superscript' on input line 10715.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\ast' on input line 10670.
+(hyperref)                removing `\ast' on input line 10715.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10670.
+(hyperref)                removing `math shift' on input line 10715.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10670.
+(hyperref)                removing `math shift' on input line 10715.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 10670.
+(hyperref)                removing `superscript' on input line 10715.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\ast' on input line 10670.
+(hyperref)                removing `\ast' on input line 10715.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10670.
+(hyperref)                removing `math shift' on input line 10715.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10670.
+(hyperref)                removing `math shift' on input line 10715.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 10670.
+(hyperref)                removing `superscript' on input line 10715.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\ast' on input line 10670.
+(hyperref)                removing `\ast' on input line 10715.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10670.
+(hyperref)                removing `math shift' on input line 10715.
 
 [149] [150] [151] [152] [153] [154] [155]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 11387.
+(hyperref)                removing `math shift' on input line 11432.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 11387.
+(hyperref)                removing `superscript' on input line 11432.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\ast' on input line 11387.
+(hyperref)                removing `\ast' on input line 11432.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `subscript' on input line 11387.
+(hyperref)                removing `subscript' on input line 11432.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 11387.
+(hyperref)                removing `math shift' on input line 11432.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 11387.
+(hyperref)                removing `math shift' on input line 11432.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 11387.
+(hyperref)                removing `superscript' on input line 11432.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\ast' on input line 11387.
+(hyperref)                removing `\ast' on input line 11432.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `subscript' on input line 11387.
+(hyperref)                removing `subscript' on input line 11432.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 11387.
+(hyperref)                removing `math shift' on input line 11432.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 11387.
+(hyperref)                removing `math shift' on input line 11432.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 11387.
+(hyperref)                removing `superscript' on input line 11432.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\ast' on input line 11387.
+(hyperref)                removing `\ast' on input line 11432.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `subscript' on input line 11387.
+(hyperref)                removing `subscript' on input line 11432.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 11387.
+(hyperref)                removing `math shift' on input line 11432.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 11387.
+(hyperref)                removing `math shift' on input line 11432.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 11387.
+(hyperref)                removing `superscript' on input line 11432.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\ast' on input line 11387.
+(hyperref)                removing `\ast' on input line 11432.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `subscript' on input line 11387.
+(hyperref)                removing `subscript' on input line 11432.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 11387.
+(hyperref)                removing `math shift' on input line 11432.
 
 [156]
 Chapter 16.
 [157
 
 ]
-Overfull \hbox (2.1609pt too wide) in paragraph at lines 11515--11519
+Overfull \hbox (2.1609pt too wide) in paragraph at lines 11560--11564
 [][]\TU/lmr/bx/n/10 Theorem 16.1.3 \TU/lmr/m/n/10 (Limit Laws)\TU/lmr/bx/n/10 . []\TU/lmr/m/it/10 Suppose $[][] \OML/cmm/m/it/10 f\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 x\OT1/cmr/m/n/10 ) = \OML/cmm/m/it/10 L$ \TU/lmr/m/it/10 and $[][] \OML/cmm/m/it/10 g\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 x\OT1/cmr/m/n/10 ) = \OML/cmm/m/it/10 M$\TU/lmr/m/it/10 . Then $[][]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 f\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 x\OT1/cmr/m/n/10 ) +
  []
 
 [158] [159] [160]
-Overfull \hbox (12.42899pt too wide) in paragraph at lines 11802--11806
+Overfull \hbox (12.42899pt too wide) in paragraph at lines 11847--11851
 [][]\TU/lmr/bx/n/10 Theorem 16.1.13 \TU/lmr/m/n/10 (Infinitesimal Characterization of Infinite Limits at Infinity)\TU/lmr/bx/n/10 . []\TU/lmr/m/it/10 We have $[][] \OML/cmm/m/it/10 f\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 x\OT1/cmr/m/n/10 ) =
  []
 
 
-Overfull \hbox (3.12102pt too wide) in paragraph at lines 11802--11806
+Overfull \hbox (3.12102pt too wide) in paragraph at lines 11847--11851
 \OT1/cmr/m/n/10 +\OMS/cmsy/m/n/10 1$ \TU/lmr/m/it/10 if and only if $[][]\OML/cmm/m/it/10 f\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 H\OT1/cmr/m/n/10 )$ \TU/lmr/m/it/10 is positive infinite for every positive infinite $\OML/cmm/m/it/10 H \OMS/cmsy/m/n/10 2 [][]\OML/cmm/m/it/10 A$\TU/lmr/m/it/10 . Similarly, $[][] \OML/cmm/m/it/10 f\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 x\OT1/cmr/m/n/10 ) =
  []
 
 [161] [162] [163]
-Overfull \hbox (9.19043pt too wide) in paragraph at lines 12089--12092
+Overfull \hbox (9.19043pt too wide) in paragraph at lines 12134--12137
 []\TU/lmr/m/n/10 Main reason we choose “$\OML/cmm/m/it/10 x$\TU/lmr/m/n/10 ” in definition because it’s “Main variable”. you can prove $\OMS/cmsy/m/n/10 8\OML/cmm/m/it/10 x \OMS/cmsy/m/n/10 2 [][]\U/msb/m/n/10 R[] \OML/cmm/m/it/10 d[]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 x\OT1/cmr/m/n/10 ) =
  []
 
 
-Overfull \hbox (16.20433pt too wide) in paragraph at lines 12141--12144
+Overfull \hbox (16.20433pt too wide) in paragraph at lines 12186--12189
 []\TU/lmr/m/n/10 Main reason we choose “$\OML/cmm/m/it/10 x$\TU/lmr/m/n/10 ” in definition because it’s “Main variable”. you can prove $\OMS/cmsy/m/n/10 8\OML/cmm/m/it/10 x \OMS/cmsy/m/n/10 2 [][]\U/msb/m/n/10 R[] \OML/cmm/m/it/10 @[]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 x\OT1/cmr/m/n/10 ) =
  []
 
@@ -2330,7 +2339,7 @@ Chapter 19.
 [193
 
 ] [194]
-Overfull \hbox (4.44348pt too wide) detected at line 14781
+Overfull \hbox (4.44348pt too wide) detected at line 14826
 [][]
  []
 
@@ -2347,12 +2356,12 @@ Package rerunfilecheck Info: File `Logic.out' has not changed.
 (rerunfilecheck)             Checksum: 4B8382CC440773724D1E8025EAB1FE6A;16811.
  ) 
 Here is how much of TeX's memory you used:
- 37878 strings out of 402987
- 866432 string characters out of 5449145
- 1428054 words of memory out of 5000000
- 66128 multiletter control sequences out of 15000+600000
- 646981 words of font info for 146 fonts, out of 8000000 for 9000
+ 37888 strings out of 402987
+ 866604 string characters out of 5449145
+ 1428333 words of memory out of 5000000
+ 66138 multiletter control sequences out of 15000+600000
+ 647217 words of font info for 147 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  84i,27n,104p,630b,714s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on Logic.xdv (202 pages, 2008080 bytes).
+Output written on Logic.xdv (202 pages, 2012856 bytes).
