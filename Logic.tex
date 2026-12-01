@@ -3381,8 +3381,22 @@ say ``$ X $ is relation''. if it is confusing so forget it.\twemoji{1f600}
         \item $R[A\cup B]=R[A]\cup R[B]$.
         \item $R[A\cap B]\subseteq R[A]\cap R[B]$.
         \item $R[A]-R[B]\subseteq R[A-B]$.
-        \item $R^{-1}[A]-R^{-1}[B]
-                  \subseteq R^{-1}[A-B]$.
+        
+        
+        \item $R\left[\bigcup_{i\in I}A_i\right]
+                  =\bigcup_{i\in I}R[A_i]$.
+
+        \item $R\left[\bigcap_{i\in I}A_i\right]
+                  \subseteq\bigcap_{i\in I}R[A_i]$.
+
+        \item $R^{-1}\left[\bigcup_{i\in I}B_i\right]
+                  =\bigcup_{i\in I}R^{-1}[B_i]$.
+
+        \item $R^{-1}\left[\bigcap_{i\in I}B_i\right]
+                  \subseteq\bigcap_{i\in I}R^{-1}[B_i]$.
+
+
+        \item $R^{-1}[A]-R^{-1}[B] /  \subseteq R^{-1}[A-B]$.
         \item $ A \subseteq Dom(R) / \therefore A \subseteq  R^{-1}[R[A]]$.
         \item $f:A\to B , g:B\to C  / \therefore g\circ f:A\to C$.
         \item $f:A\xrightarrow{inj}B , g:B\xrightarrow{inj}C / \therefore g\circ f:A\xrightarrow{inj}C$.
@@ -3436,19 +3450,6 @@ say ``$ X $ is relation''. if it is confusing so forget it.\twemoji{1f600}
         \item $f\upharpoonright A=f\upharpoonright B \therefore / \therefore f\upharpoonright(A\cap Dom(f))=f\upharpoonright(B\cap Dom(f))$.
         \item $f\upharpoonright A\subseteq f$.
         \item $f\upharpoonright A=f \therefore / \therefore Dom(f)\subseteq A$.
-
-
-        \item $R\left[\bigcup_{i\in I}A_i\right]
-                  =\bigcup_{i\in I}R[A_i]$.
-
-        \item $R\left[\bigcap_{i\in I}A_i\right]
-                  \subseteq\bigcap_{i\in I}R[A_i]$.
-
-        \item $R^{-1}\left[\bigcup_{i\in I}B_i\right]
-                  =\bigcup_{i\in I}R^{-1}[B_i]$.
-
-        \item $R^{-1}\left[\bigcap_{i\in I}B_i\right]
-                  \subseteq\bigcap_{i\in I}R^{-1}[B_i]$.
 
 
 
@@ -3874,13 +3875,13 @@ bijection and ``$Hom(k,\mathfrak{M},\mathfrak{M})$''. we call ``$k$''
 \end{definition}
 
 \begin{definition}[(partial) Strict order relation]
-    assume  a structure ``$\mathfrak{A} := (A , <  ) $''(``$< $'' is a relation).
-    we say ``$<  $''
+    assume  a structure ``$\mathfrak{A} := (A , \prec   ) $''(``$\prec  $'' is a relation).
+    we say ``$\prec   $''
     is a ``(partial) Strict order relation'' in  ``$\mathfrak{A}$'' if it's  irreflexive, and transitive.
     \[ (irreflexive) :  \forall x \in A \quad x \nprec  x \]
-    \[ (transitive) :  \forall x,y,z \in A \quad x < y \land y < z \to x < z  \]
+    \[ (transitive) :  \forall x,y,z \in A \quad x \prec  y \land y \prec  z \to x \prec  z  \]
     by two conditions bellow we can proof asymmetric too.
-    \[ (asymmetric) :   \forall x,y \in A \quad x < y \to y \nprec x \]
+    \[ (asymmetric) :   \forall x,y \in A \quad x \prec  y \to y \nprec x \]
 
 \end{definition}
 
@@ -3891,7 +3892,7 @@ now we will show you relation between ``(partial) Order relation'' and
 
     \setlength{\itemsep}{0pt} % No extra space between items
     if ``$\preceq $'' is a ``(partial) Order relation'' in ``$\mathfrak{A}$''
-    define ``$a < b : a \preceq b \land a \not= b $'' prove that ``$< $''
+    define ``$a \prec  b : a \preceq b \land a \not= b $'' prove that ``$\prec  $''
     is ``(partial) Strict order relation''.
 
 \end{theorem}
@@ -3900,7 +3901,7 @@ now we will show you relation between ``(partial) Order relation'' and
     \open
     \have  {2} { x \in A }    \by{$acp$}{}
     \open
-    \have  {2} { x < x }     \by{$acp$}{}
+    \have  {2} { x \prec  x }     \by{$acp$}{}
     \have  {2} { x \not= x }     \by{$\land E , 2 $}{}
     \have  {2} { x = x }     \by{$= I$}{}
     \have  {2} { \bot  }           \by{$\bot I , 3 , 4$}{}
@@ -3914,8 +3915,8 @@ now we will show you relation between ``(partial) Order relation'' and
     \open
     \have  {2} { x,y,z \in A }      \by{$acp$}{}
     \open
-    \have  {2} { x < y }       \by{$acp$}{}
-    \have  {2} { y < z }        \by{$acp$}{}
+    \have  {2} { x \prec  y }       \by{$acp$}{}
+    \have  {2} { y \prec  z }        \by{$acp$}{}
     \have  {2} { x \preceq y }   \by{$ \land E, 2$}{}
     \have  {2} { y \preceq z }    \by{$\land E , 3$}{}
     \have  {2} { x \preceq z } \by{$trans , 4 , 5$}{}
@@ -3928,18 +3929,18 @@ now we will show you relation between ``(partial) Order relation'' and
     \have  {2} { \bot  }       \by{$\bot I , 7 , 11$}{}
     \close
     \have  {2} { x \not= z }       \by{$\neg I $}{}
-    \have  {2} { x < z }        \by{$\land I , 6 , 13$}{}
+    \have  {2} { x \prec  z }        \by{$\land I , 6 , 13$}{}
     \close
-    \have  {2} { x < y \land y < z \to x < z }        \by{$\to I$}{}
+    \have  {2} { x \prec  y \land y \prec  z \to x \prec  z }        \by{$\to I$}{}
     \close
-    \have  {2} {\forall x,y,z \in A \quad x < y \land y < z \to x < z }   \by{$\to I, \forall I $}{}
+    \have  {2} {\forall x,y,z \in A \quad x \prec  y \land y \prec  z \to x \prec  z }   \by{$\to I, \forall I $}{}
 
 \end{fitchproof}
 
 \begin{theorem}.
 
-    if ``$< $'' is a ``(partial) Strict Order relation'' in ``$\mathfrak{A}$''
-    define ``$a \preceq b : a < b \lor a = b $'' prove that ``$\preceq $'' is
+    if ``$\prec  $'' is a ``(partial) Strict Order relation'' in ``$\mathfrak{A}$''
+    define ``$a \preceq b : a \prec  b \lor a = b $'' prove that ``$\preceq $'' is
     ``(partial) order relation''.
 
 \end{theorem}
@@ -3959,16 +3960,16 @@ now we will show you relation between ``(partial) Order relation'' and
     \open
     \have  {2} { x \preceq y \land y \preceq x }     \by{$acp$}{}
     \open
-    \have  {2} { x < y \land y < x }     \by{$acp$}{}
+    \have  {2} { x \prec  y \land y \prec  x }     \by{$acp$}{}
     \have  {2} { \bot  }                          \by{$asym , 3$}{}
     \have  {2} { x = y  }                       \by{$\bot I, 4$}{}
     \close
     \open
-    \have  {2} { x < y \land y = x }         \by{$acp$}{}
+    \have  {2} { x \prec  y \land y = x }         \by{$acp$}{}
     \have  {2} { x = y  }                         \by{$\land E, 6$}{}
     \close
     \open
-    \have  {2} { x = y \land y < x }          \by{$acp$}{}
+    \have  {2} { x = y \land y \prec  x }          \by{$acp$}{}
     \have  {2} { x = y  }                        \by{$\land E, 8$}{}
     \close
     \open
@@ -3988,18 +3989,18 @@ now we will show you relation between ``(partial) Order relation'' and
     \open
     \have  {2} { x \preceq y \land y \preceq z }      \by{$acp$}{}
     \open
-    \have  {2} { x < y \land y < z }          \by{$acp$}{}
-    \have  {2} { x < z }                           \by{$trans , 3$}{}
+    \have  {2} { x \prec  y \land y \prec  z }          \by{$acp$}{}
+    \have  {2} { x \prec  z }                           \by{$trans , 3$}{}
     \have  {2} { x \preceq z }                         \by{$\lor I , 4$}{}
     \close
     \open
-    \have  {2} { x < y \land y = z }        \by{$acp$}{}
-    \have  {2} { x < z }                     \by{$= E , 6$}{}
+    \have  {2} { x \prec  y \land y = z }        \by{$acp$}{}
+    \have  {2} { x \prec  z }                     \by{$= E , 6$}{}
     \have  {2} { x \preceq z }                   \by{$\lor I , 7$}{}
     \close
     \open
-    \have  {2} { x = y \land y < z }             \by{$acp$}{}
-    \have  {2} { x < z }                           \by{$= E , 9$}{}
+    \have  {2} { x = y \land y \prec  z }             \by{$acp$}{}
+    \have  {2} { x \prec  z }                           \by{$= E , 9$}{}
     \have  {2} { x \preceq z }                           \by{$\lor I , 10$}{}
     \close
     \open
@@ -4009,9 +4010,9 @@ now we will show you relation between ``(partial) Order relation'' and
     \close
     \have  {2} {x \preceq z  }                   \by{$\lor E , 2$}{}
     \close
-    \have  {2} { x \preceq y \land y < z \to x \preceq z }           \by{$\to I$}{}
+    \have  {2} { x \preceq y \land y \prec  z \to x \preceq z }           \by{$\to I$}{}
     \close
-    \have  {2} {\forall x,y,z \in A \quad x \preceq y \land y < z \to x \preceq z } \by{$\to I, \forall I $}{}
+    \have  {2} {\forall x,y,z \in A \quad x \preceq y \land y \prec  z \to x \preceq z } \by{$\to I, \forall I $}{}
 \end{fitchproof}
 
 
@@ -4026,11 +4027,11 @@ now we will show you relation between ``(partial) Order relation'' and
 \end{definition}
 
 \begin{definition}[(Total-Linear) Strict order relation]
-    assume  a structure ``$\mathfrak{A} := (A , <  ) $''(``$< $'' is a Strict order relation).
-    we say ``$<  $''
+    assume  a structure ``$\mathfrak{A} := (A , \prec   ) $''(``$\prec  $'' is a Strict order relation).
+    we say ``$\prec   $''
     is a ``(Total-Linear) Strict order relation'' in  ``$\mathfrak{A}$'' if every two elements are comparable.
 
-    \[ (trichotomy) :   \forall x,y \in A \quad x < y \lor x=y \lor y < x \]
+    \[ (trichotomy) :   \forall x,y \in A \quad x \prec  y \lor x=y \lor y \prec  x \]
 
 \end{definition}
 
@@ -4038,10 +4039,10 @@ now we will show you relation between ``(partial) Order relation'' and
     \begin{enumerate}
         \setlength{\itemsep}{0pt} % No extra space between items
         \item       if ``$\preceq $'' is a ``(Total-Linear) Order relation'' in ``$\mathfrak{A}$''
-              define ``$a < b : a \preceq b \land a \not= b $'' prove that ``$< $''
+              define ``$a \prec  b : a \preceq b \land a \not= b $'' prove that ``$\prec  $''
               is ``(Total-Linear) Strict order relation''.
-        \item       if ``$< $'' is a ``(Total-Linear) Strict Order relation'' in
-              ``$\mathfrak{A}$'' define ``$a \preceq b : a < b \lor a = b $'' prove that
+        \item       if ``$\prec  $'' is a ``(Total-Linear) Strict Order relation'' in
+              ``$\mathfrak{A}$'' define ``$a \preceq b : a \prec  b \lor a = b $'' prove that
               ``$\preceq $'' is ``(Total-Linear) order relation''.
     \end{enumerate}
 
@@ -4055,7 +4056,7 @@ now we will show you relation between ``(partial) Order relation'' and
     \have{3} {x = y \lor x \not= y} \by{LEM}{}
     \open
     \have{3} {x = y} \by{acp}{}
-    \have{4} {x < y \lor x = y \lor y < x} \by{$\lor I$ 2}{}
+    \have{4} {x \prec  y \lor x = y \lor y \prec  x} \by{$\lor I$ 2}{}
     \close
     \open
     \have{6} {x \neq y} \by{acp}{}
@@ -4063,22 +4064,22 @@ now we will show you relation between ``(partial) Order relation'' and
     \open
     \have{7} {x \preceq y} \by{acp}{}
     \have{8} {x \preceq y \land x \neq y} \by{$\land I$ 7, 6}{}
-    \have{9} {x < y} \by{def $<$ 8}{}
-    \have{10} {x < y \lor x = y \lor y < x} \by{$\lor I$ 9}{}
+    \have{9} {x \prec  y} \by{def $\prec $ 8}{}
+    \have{10} {x \prec  y \lor x = y \lor y \prec  x} \by{$\lor I$ 9}{}
     \close
     \open
     \have{12} {y \preceq x} \by{acp}{}
     \have{14} {y \preceq x \land y \neq x} \by{$\land I$ 12, 13}{}
-    \have{15} {y < x} \by{def $<$ 12}{}
-    \have{16} {x < y \lor x = y \lor y < x} \by{$\lor I$ 15}{}
+    \have{15} {y \prec  x} \by{def $\prec $ 12}{}
+    \have{16} {x \prec  y \lor x = y \lor y \prec  x} \by{$\lor I$ 15}{}
     \close
 
-    \have{18} {x < y \lor x = y \lor y < x} \by{$\lor E$ 6}{}
+    \have{18} {x \prec  y \lor x = y \lor y \prec  x} \by{$\lor E$ 6}{}
     \close
-    \have{21} {x < y \lor x = y \lor y < x} \by{$\lor E$ 2}{}
+    \have{21} {x \prec  y \lor x = y \lor y \prec  x} \by{$\lor E$ 2}{}
     \close
 
-    \have{22} {\forall x, y \in A \quad x < y \lor x = y \lor y < x} \by{$\to I, \forall I $}{}
+    \have{22} {\forall x, y \in A \quad x \prec  y \lor x = y \lor y \prec  x} \by{$\to I, \forall I $}{}
 
 \end{fitchproof}
 
@@ -4087,17 +4088,17 @@ now we will show you relation between ``(partial) Order relation'' and
 
     \open
     \have{1} {x, y \in A} \by{acp}{}
-    \have{2} {x < y \lor x = y \lor y < x} \by{comparablity of $<$}{}
+    \have{2} {x \prec  y \lor x = y \lor y \prec  x} \by{comparablity of $\prec $}{}
 
     \open
-    \have{3} {x < y \lor x = y} \by{acp }{}
+    \have{3} {x \prec  y \lor x = y} \by{acp }{}
     \have{4} {x \preceq y} \by{def $\preceq$ 3}{}
     \have{5} {x \preceq y \lor y \preceq x} \by{$\lor I$ 4}{}
     \close
 
     \open
-    \have{6} {y < x} \by{acp }{}
-    \have{7} {y < x \lor y = x} \by{$\lor I$ 6}{}
+    \have{6} {y \prec  x} \by{acp }{}
+    \have{7} {y \prec  x \lor y = x} \by{$\lor I$ 6}{}
     \have{8} {y \preceq x} \by{def $\preceq$ 7}{}
     \have{9} {x \preceq y \lor y \preceq x} \by{$\lor I$ 8}{}
     \close
@@ -4129,7 +4130,7 @@ now we will show you relation between ``(partial) Order relation'' and
     defined by
     \[
         [x]_{\sim}\leq [y]_{\sim}
-        : x\lesssim y.
+        :  \forall x' \in [x]_{\sim}  \  \forall y' \in [y]_{\sim}  \quad  x' \lesssim  y'.
     \]
     In particular, $(A/{\sim},\leq)$ is a partially ordered structure.
     \\
@@ -5193,7 +5194,7 @@ notice that now ``$\phi(x)$'' is a proposition. so ``$\{ x \mid \forall Y \Big(
     [Order in Natural numbers($\mathbb{N}$)]
 
     \[
-        < := \{ (x,y) \in \mathbb{N} \times \mathbb{N}  \mid x \in y \}
+        <  := \{ (x,y) \in \mathbb{N} \times \mathbb{N}  \mid x \in y \}
     \]
 \end{definition}
 
@@ -6286,7 +6287,7 @@ denote every $[(a_i)_{i \in \mathbb{N}}]$ with $[a_i]_{i \in \mathbb{N}}$.
     \have {14} {\forall \varepsilon \in \mathbb{Q}^+ \quad \exists N \quad \forall n > N \quad | b_n - c_n | < \varepsilon}      \by{$def. \sim $}{}
 
     \open
-    \have {14} { \frac{\varepsilon }{ 2} > 0 \land \frac{\varepsilon }{ 2} \in \mathbb{Q}  }      \by{acp}{}
+    \have {14} { \varepsilon  \in \mathbb{Q}^+  }      \by{acp}{}
     \have {14} {  \exists N \quad \forall n > N \quad | b_n - c_n | < \frac{\varepsilon}{2} }      \by{$def. \sim $}{}
     \have {14} {  \exists N \quad \forall n > N \quad | a_n - b_n | < \frac{\varepsilon}{2} }      \by{$def. \sim $}{}
     \open
@@ -6766,7 +6767,7 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
     \textbf{Claim 0:}
     \[
         \forall n\in\mathbb N,\quad
-        A_{s(n)}\subseteq B_n\subseteq A_n
+        A_{n + 1}\subseteq B_n\subseteq A_n
     \]
 
 
@@ -6774,35 +6775,36 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
 
     \begin{fitchproof}[arrayenv=tabular]
 
-        \have {1} {A_1\subseteq B_0\subseteq A_0}
-        \by{Assumption}{}
+        \have {1} {A_1\subseteq B_0\subseteq A_0} \by{Assumption}{}
 
         \open
         \have {2} {n\in\mathbb N}
-        \have {3} {A_{s(n)}\subseteq B_n}
+        \open
+        \have {3} {A_{ n + 1 } \subseteq B_n}
         \have {4} {B_n\subseteq A_n}
 
-        \have {5} {f[A_{s(n)}]\subseteq f[B_n]}
+        \have {5} {f[A_{ n + 1 }]\subseteq f[B_n]}
         \by{$Image$ preserves inclusion}{3}
 
         \have {6} {f[B_n]\subseteq f[A_n]}
         \by{$Image$ preserves inclusion}{4}
 
-        \have {7} {A_{s(s(n))}\subseteq B_{s(n)}}
+        \have {7} {A_{ n + 2 }\subseteq B_{ n + 1 }}
         \by{Definition}{5}
 
-        \have {8} {B_{s(n)}\subseteq A_{s(n)}}
+        \have {8} {B_{ n + 1 }\subseteq A_{ n + 1 }}
         \by{Definition}{6}
 
         \have {9} {
-            A_{s(s(n))}\subseteq B_{s(n)}
-            \subseteq A_{s(n)}
+            A_{ n + 2 }\subseteq B_{ n + 1 }
+            \subseteq A_{ n + 1 }
         } \by{$\subseteq$ transitivity}{7,8}
+        \close
         \close
 
         \have {10} {
             \forall n\in\mathbb N,\quad
-            A_{s(n)}\subseteq B_n\subseteq A_n
+            A_{ n + 1 }\subseteq B_n\subseteq A_n
         } \by{Induction}{1,2-9}
 
     \end{fitchproof}
@@ -6839,65 +6841,23 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
     \end{fitchproof}
 
 
-    % \textbf{Claim 2:}
-
-    % \[
-    %     \forall n\in\mathbb N,\quad f[C_n]=C_{s(n)}.
-    % \]
-
-    % Since $f$ is injective, we have
-    % \[
-    %     f[A_n - B_n]=f[A_n] - f[B_n].
-    % \]
-    % Therefore,
-    % \[
-    % \begin{aligned}
-    %     f[C_n]
-    %     &=f[A_n - B_n]\\
-    %     &=f[A_n] - f[B_n]\\
-    %     &=A_{s(n)} - B_{s(n)}\\
-    %     &=C_{s(n)}.
-    % \end{aligned}
-    % \]
 
 
     \textbf{Claim 2:}
     \[
-        \forall n\in\mathbb N,\quad f[C_n]=C_{s(n)}.
+        \forall n\in\mathbb N,\quad f[C_n]=C_{ n + 1 }.
     \]
 
     \begin{fitchproof}[arrayenv=tabular]
         \have {1} {C_n=A_n-B_n} \by{Definition}{}
         \have {2} {f[A_n-B_n]=f[A_n]-f[B_n]} \by{Injectivity of $f$}{}
-        \have {3} {f[A_n]=A_{s(n)}\land f[B_n]=B_{s(n)}} \by{Definition}{}
-        \have {4} {f[C_n]=A_{s(n)}-B_{s(n)}} \by{}{1,2,3}
-        \have {5} {f[C_n]=C_{s(n)}} \by{Definition}{4}
+        \have {3} {f[A_n]=A_{ n + 1 }\land f[B_n]=B_{ n + 1 }} \by{Definition}{}
+        \have {4} {f[C_n]=A_{ n + 1 }-B_{ n + 1 }} \by{}{1,2,3}
+        \have {5} {f[C_n]=C_{ n + 1 }} \by{Definition}{4}
     \end{fitchproof}
 
 
 
-    % \textbf{Claim 3:}
-    % \[
-    %     f[C]=C - C_0.
-    % \]
-
-    %     By definition of $C$ and Claim 2, we have
-    %     \[
-    %     \begin{aligned}
-    %         f[C]
-    %         &=f\left[\bigcup_{n\in\mathbb N}C_n\right]\\
-    %         &=\bigcup_{n\in\mathbb N}f[C_n]\\
-    %         &=\bigcup_{n\in\mathbb N}C_{s(n)}\\
-    %         &=\bigcup_{n\geq 1}C_n.
-    %     \end{aligned}
-    %     \]
-    %     By Claim 1, the sets $C_n$ are pairwise disjoint. Hence
-    %     \[
-    %         \bigcup_{n\geq 1}C_n
-    %         =\left(\bigcup_{n\in\mathbb N}C_n\right) - C_0
-    %         =C - C_0.
-    %     \]
-    %     Therefore, $f[C]=C - C_0$.
 
     \textbf{Claim 3:}
     \[
@@ -6908,8 +6868,8 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
     \begin{fitchproof}[arrayenv=tabular]
         \have {1} {C=\bigcup_{n\in\mathbb N}C_n} \by{Definition}{}
         \have {2} {f[C]=\bigcup_{n\in\mathbb N}f[C_n]} \by{Image of a union}{1}
-        \have {3} {f[C_n]=C_{s(n)}} \by{Claim 2}{}
-        \have {4} {f[C]=\bigcup_{n\in\mathbb N}C_{s(n)}} \by{}{2,3}
+        \have {3} {f[C_n]=C_{ n + 1 }} \by{Claim 2}{}
+        \have {4} {f[C]=\bigcup_{n\in\mathbb N}C_{ n + 1 }} \by{}{2,3}
         \have {5} {f[C]=\bigcup_{n\geq 1}C_n} \by{Definition of $s(n)$}{4}
         \have {6} {\bigcup_{n\geq 1}C_n=C-C_0} \by{Claim 1}{1}
         \have {7} {f[C]=C-C_0} \by{}{5,6}
@@ -6920,18 +6880,6 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
     \[
         A - C_0=B.
     \]
-
-    % By definition,
-    % \[
-    %     C_0=A_0 - B_0=A - B.
-    % \]
-    % Therefore,
-    % \[
-    %     A - C_0
-    %     =A -(A - B)
-    %     =B,
-    % \]
-    % since $B\subseteq A$.
 
 
 
@@ -6945,24 +6893,6 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
 
 
 
-
-    % \textbf{Claim 5:}
-    % \[
-    %     h[A]=B,
-    % \]
-
-
-    %     Since $A=C\cup D$ and $C\cap D=\emptyset$, we have
-    %     \[
-    %     \begin{aligned}
-    %         h[A]
-    %         &=f[C]\cup D\\
-    %         &=(C - C_0)\cup(A - C)\\
-    %         &=A - C_0\\
-    %         &=B.
-    %     \end{aligned}
-    %     \]
-    %     The second equality follows from Claim 3, and the last equality follows from Claim 4.
 
     \textbf{Claim 5:}
     \[
@@ -6981,52 +6911,29 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
     \end{fitchproof}
 
 
-    % \textbf{Claim 6:}
-    % \[
-    %     h \text{ is injective}.
-    % \]
-
-    %     Let $x,y\in A$ and suppose that $h(x)=h(y)$.
-    %     We consider the following cases.
-
-    %     If $x,y\in C$, then $f(x)=f(y)$.
-    %     Since $f$ is injective, $x=y$.
-
-    %     If $x,y\in D$, then $h(x)=x$ and $h(y)=y$.
-    %     Hence $x=y$.
-
-    %     Suppose that $x\in C$ and $y\in D$. Then
-    %     \[
-    %         h(x)=f(x)\in f[C]=C - C_0\subseteq C,
-    %     \]
-    %     whereas $h(y)=y\in D$. Since $C\cap D=\emptyset$,
-    %     we obtain $h(x)\neq h(y)$, a contradiction.
-
-    %     The case $x\in D$ and $y\in C$ is symmetric.
-    %     Therefore, $x=y$, and $h$ is injective.
 
     \textbf{Claim 6:}
     \[
         h \text{ is injective}.
     \]
 
-    \begin{proof}
+
         \begin{fitchproof}[arrayenv=tabular]
             \open
             \have {1} {x,y\in A}
+            \open
             \have {2} {h(x)=h(y)}
             \have {3} {x\in C\lor x\in D} \by{Definition of $D$}{1}
             \have {4} {y\in C\lor y\in D} \by{Definition of $D$}{1}
+            \open
             \have {5} {x\in C}
-
+            
             \have {6} {y\in C}
             \have {7} {f(x)=f(y)} \by{Definition of $h$}{2,5,6}
             \have {8} {x=y} \by{Injectivity of $f$}{7}
-
-            \have {9} {y\in D}
-            \have {10} {h(x)\in C,\quad h(y)\in D} \by{Definition of $h$ and Claim 3}{5,9}
-            \have {11} {\bot} \by{$C\cap D=\emptyset$ and 2}{10}
-            \close
+            \close    
+            
+            \open
             \have {12} {x\in D}
 
             \have {13} {y\in C}
@@ -7038,22 +6945,20 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
             \close
             \close
             \close
-            \have {18} {\forall x,y\in A,\ h(x)=h(y)\to x=y}
-            \by{Cases}{3-17}
+            \have {18} {\forall x,y\in A,\ h(x)=h(y)\to x=y} \by{Cases}{3-17}
         \end{fitchproof}
-    \end{proof}
+
 
     \textbf{Claim 7:}
     \[
-        h:A\to B \text{ is a bijection}.
+        h:A \xrightarrow[surj]{inj} B .
     \]
 
 
     \begin{fitchproof}[arrayenv=tabular]
         \have {1} {h[A]=B} \by{Claim 5}{}
-        \have {2} {h \text{ is surjective}} \by{Definition of surjectivity}{1}
         \have {3} {h \text{ is injective}} \by{Claim 6}{}
-        \have {4} {h:A\to B \text{ is a bijection}} \by{Definition of bijection}{2,3}
+        \have {4} {h:A \xrightarrow[surj]{inj} B } \by{Definition of bijection}{2,3}
     \end{fitchproof}
 
 \end{proof}
@@ -9536,6 +9441,7 @@ we denote ``Multiplication'' with ``$z \cdot y$'' and ``$z y$'' too.
 \end{lemma}
 
 \chapter{Filters and Ultrafilters }
+
 \section{Filters}
 
 Filters are mathematical objects used to formalize the idea of ``large
@@ -10302,9 +10208,9 @@ We now apply ultrapower  construction to the standard number systems.
 The algebraic operations are defined componentwise. For example, if
 $[a],[b]\in{}^\ast\mathbb{R}$, then
 \[
-    [a]+[b]=[(a_i+b_i)_{i\in \mathbb{N} }],
+    [a]+[b]=[ a_i + b_i ]_{i\in \mathbb{N} },
     \qquad
-    [a]\cdot[b]=[(a_ib_i)_{i\in \mathbb{N} }].
+    [a]\cdot[b]=[ a_i b_i ]_{i\in \mathbb{N} }.
 \]
 Similarly, the order relation is defined by
 $
@@ -10324,7 +10230,7 @@ $
     \[
         \iota \mid \mathbb{R}\to{}^\ast\mathbb{R},
         \qquad
-        \iota(r)=[(r,r,r,\dots)].
+        \iota(r)=[r,r,r,\dots].
     \]
     Suppose $\iota(r)=\iota(s)$. Then
     \[
