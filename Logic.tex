@@ -5983,11 +5983,14 @@ we call ``$\mathfrak{N}$'' a model of ``Peano arithmetic''.
 
     \begin{fitchproof}[arrayenv=tabular]
 
+        \open
+        \have {14} {  x   \in N }   \by{$acp $}{}
+
         \have {14} {  x  \cdot  0 = 0  }                 \by{Ax. 5}{}
         \have {14} {  x  \cdot  0  = 0 \cdot  x }                 \by{ Lemma }{}
 
         \open
-        \have {14} { x , y   \in N }   \by{$acp $}{}
+        \have {14} {  y   \in N }   \by{$acp $}{}
         \open
         \have {14} { x   y = y  x }     \by{$acp $}{}
         \have {14} { x  \cdot S(y) = x y + x =  y x + x   = S(y) \cdot x }        \by{IH}{}

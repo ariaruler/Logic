@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.8.18)  2 DEC 2026 11:47
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.8.18)  2 DEC 2026 12:34
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1784,11 +1784,11 @@ File: all-twemojis.pdf Graphic file (type pdf)
 Chapter 8.
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6040.
+(hyperref)                removing `math shift' on input line 6043.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6040.
+(hyperref)                removing `math shift' on input line 6043.
 
 [81]
 File: all-twemojis.pdf Graphic file (type pdf)
@@ -1800,11 +1800,11 @@ File: all-twemojis.pdf Graphic file (type pdf)
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6127.
+(hyperref)                removing `math shift' on input line 6130.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6127.
+(hyperref)                removing `math shift' on input line 6130.
 
 [82]
 File: all-twemojis.pdf Graphic file (type pdf)
@@ -1816,11 +1816,11 @@ File: all-twemojis.pdf Graphic file (type pdf)
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6222.
+(hyperref)                removing `math shift' on input line 6225.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6222.
+(hyperref)                removing `math shift' on input line 6225.
 
 [83]
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -1835,11 +1835,11 @@ File: all-twemojis.pdf Graphic file (type pdf)
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6403.
+(hyperref)                removing `math shift' on input line 6406.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 6403.
+(hyperref)                removing `math shift' on input line 6406.
 
 [86] [87] [88]
 Chapter 9.
@@ -1849,7 +1849,7 @@ Underfull \vbox (badness 1107) has occurred while \output is active []
  [89
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 6660--6661
+Underfull \hbox (badness 10000) in paragraph at lines 6663--6664
 
  []
 
@@ -1857,7 +1857,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 6660--6661
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Underfull \hbox (badness 10000) in paragraph at lines 6981--6982
+Underfull \hbox (badness 10000) in paragraph at lines 6984--6985
 
  []
 
@@ -1868,7 +1868,7 @@ File: all-twemojis.pdf Graphic file (type pdf)
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [94]
-Underfull \hbox (badness 10000) in paragraph at lines 7082--7084
+Underfull \hbox (badness 10000) in paragraph at lines 7085--7087
 
  []
 
@@ -1876,7 +1876,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 7082--7084
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Underfull \hbox (badness 10000) in paragraph at lines 7095--7096
+Underfull \hbox (badness 10000) in paragraph at lines 7098--7099
 
  []
 
@@ -1893,7 +1893,7 @@ Underfull \vbox (badness 2368) has occurred while \output is active []
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
  [101] [102] [103]
-Underfull \hbox (badness 10000) in paragraph at lines 7753--7754
+Underfull \hbox (badness 10000) in paragraph at lines 7756--7757
 
  []
 
@@ -1912,14 +1912,14 @@ Chapter 10.
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Underfull \hbox (badness 10000) in paragraph at lines 7925--7927
+Underfull \hbox (badness 10000) in paragraph at lines 7928--7930
 
  []
 
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
 
-Underfull \hbox (badness 10000) in paragraph at lines 7936--7938
+Underfull \hbox (badness 10000) in paragraph at lines 7939--7941
 
  []
 
@@ -1932,10 +1932,10 @@ File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
  [109] [110] [111] [112] [113] [114] [115]
 
-Package fitch Warning: Undefined line reference: T on input line 8647.
+Package fitch Warning: Undefined line reference: T on input line 8650.
 
 
-Package fitch Warning: Undefined line reference: F on input line 8685.
+Package fitch Warning: Undefined line reference: F on input line 8688.
 
 [116] [117]
 File: all-twemojis.pdf Graphic file (type pdf)
@@ -1963,24 +1963,24 @@ Chapter 12.
 Chapter 13.
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 8890.
+(hyperref)                removing `math shift' on input line 8893.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 8890.
+(hyperref)                removing `math shift' on input line 8893.
 
 
-Overfull \hbox (34.7848pt too wide) in paragraph at lines 8890--8890
+Overfull \hbox (34.7848pt too wide) in paragraph at lines 8893--8893
 \TU/lmr/bx/n/24.88 numbers($\U/msb/m/n/24.88 Z\OT1/cmr/m/n/24.88 (\OML/cmm/m/it/24.88 Ord\OT1/cmr/m/n/24.88 )\OML/cmm/m/it/24.88 ; \U/msb/m/n/24.88 Q\OT1/cmr/m/n/24.88 (\OML/cmm/m/it/24.88 Ord\OT1/cmr/m/n/24.88 )\OML/cmm/m/it/24.88 ; \U/msb/m/n/24.88 R\OT1/cmr/m/n/24.88 (\OML/cmm/m/it/24.88 Ord\OT1/cmr/m/n/24.88 )\OML/cmm/m/it/24.88 ; \U/msb/m/n/24.88 C\OT1/cmr/m/n/24.88 (\OML/cmm/m/it/24.88 Ord\OT1/cmr/m/n/24.88 )$\TU/lmr/bx/n/24.88 )  
  []
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 8892.
+(hyperref)                removing `math shift' on input line 8895.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 8892.
+(hyperref)                removing `math shift' on input line 8895.
 
 File: all-twemojis.pdf Graphic file (type pdf)
 <use all-twemojis.pdf, page 1969>
@@ -1998,11 +1998,11 @@ File: all-twemojis.pdf Graphic file (type pdf)
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 8989.
+(hyperref)                removing `math shift' on input line 8992.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 8989.
+(hyperref)                removing `math shift' on input line 8992.
 
 [126]
 File: all-twemojis.pdf Graphic file (type pdf)
@@ -2021,11 +2021,11 @@ File: all-twemojis.pdf Graphic file (type pdf)
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 9098.
+(hyperref)                removing `math shift' on input line 9101.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 9098.
+(hyperref)                removing `math shift' on input line 9101.
 
 [128]
 File: all-twemojis.pdf Graphic file (type pdf)
@@ -2044,11 +2044,11 @@ File: all-twemojis.pdf Graphic file (type pdf)
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 9298.
+(hyperref)                removing `math shift' on input line 9301.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 9298.
+(hyperref)                removing `math shift' on input line 9301.
 
 [130]
 File: all-twemojis.pdf Graphic file (type pdf)
@@ -2083,7 +2083,7 @@ Chapter 14.
 [133
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 9538--9539
+Underfull \hbox (badness 10000) in paragraph at lines 9541--9542
 
  []
 
@@ -2091,25 +2091,25 @@ Underfull \hbox (badness 10000) in paragraph at lines 9538--9539
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [134] [135]
-Underfull \hbox (badness 10000) in paragraph at lines 9759--9760
+Underfull \hbox (badness 10000) in paragraph at lines 9762--9763
 
  []
 
 [136]
-Underfull \hbox (badness 10000) in paragraph at lines 9857--9858
+Underfull \hbox (badness 10000) in paragraph at lines 9860--9861
 
  []
 
 [137] [138]
-Underfull \hbox (badness 10000) in paragraph at lines 9984--9985
+Underfull \hbox (badness 10000) in paragraph at lines 9987--9988
 
  []
 
 
-LaTeX Warning: Reference `finite set principal ultrafilter ' on page 139 undefined on input line 9992.
+LaTeX Warning: Reference `finite set principal ultrafilter ' on page 139 undefined on input line 9995.
 
 [139]
-Underfull \hbox (badness 10000) in paragraph at lines 10055--10056
+Underfull \hbox (badness 10000) in paragraph at lines 10058--10059
 
  []
 
@@ -2119,30 +2119,6 @@ Underfull \hbox (badness 10000) in paragraph at lines 10055--10056
 Chapter 15.
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10168.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 10168.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 10168.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 10168.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 10168.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10168.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 10171.
 
 
@@ -2151,15 +2127,7 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\ast' on input line 10171.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10171.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10171.
+(hyperref)                removing `superscript' on input line 10171.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
@@ -2167,151 +2135,183 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\ast' on input line 10171.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10171.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10171.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `superscript' on input line 10171.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\ast' on input line 10171.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 10171.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10171.
+(hyperref)                removing `math shift' on input line 10174.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 10171.
+(hyperref)                removing `superscript' on input line 10174.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\ast' on input line 10171.
+(hyperref)                removing `\ast' on input line 10174.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10171.
+(hyperref)                removing `math shift' on input line 10174.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 10174.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `superscript' on input line 10174.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\ast' on input line 10174.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 10174.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 10174.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `superscript' on input line 10174.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\ast' on input line 10174.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 10174.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 10174.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `superscript' on input line 10174.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\ast' on input line 10174.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 10174.
 
 [143] [144] [145] [146] [147] [148] [149]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10886.
+(hyperref)                removing `math shift' on input line 10889.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 10886.
+(hyperref)                removing `superscript' on input line 10889.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\ast' on input line 10886.
+(hyperref)                removing `\ast' on input line 10889.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `subscript' on input line 10886.
+(hyperref)                removing `subscript' on input line 10889.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10886.
+(hyperref)                removing `math shift' on input line 10889.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10886.
+(hyperref)                removing `math shift' on input line 10889.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 10886.
+(hyperref)                removing `superscript' on input line 10889.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\ast' on input line 10886.
+(hyperref)                removing `\ast' on input line 10889.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `subscript' on input line 10886.
+(hyperref)                removing `subscript' on input line 10889.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10886.
+(hyperref)                removing `math shift' on input line 10889.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10886.
+(hyperref)                removing `math shift' on input line 10889.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 10886.
+(hyperref)                removing `superscript' on input line 10889.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\ast' on input line 10886.
+(hyperref)                removing `\ast' on input line 10889.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `subscript' on input line 10886.
+(hyperref)                removing `subscript' on input line 10889.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10886.
+(hyperref)                removing `math shift' on input line 10889.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10886.
+(hyperref)                removing `math shift' on input line 10889.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 10886.
+(hyperref)                removing `superscript' on input line 10889.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\ast' on input line 10886.
+(hyperref)                removing `\ast' on input line 10889.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `subscript' on input line 10886.
+(hyperref)                removing `subscript' on input line 10889.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 10886.
+(hyperref)                removing `math shift' on input line 10889.
 
 [150]
 Chapter 16.
 [151
 
 ]
-Overfull \hbox (2.1609pt too wide) in paragraph at lines 11014--11018
+Overfull \hbox (2.1609pt too wide) in paragraph at lines 11017--11021
 [][]\TU/lmr/bx/n/10 Theorem 16.1.3 \TU/lmr/m/n/10 (Limit Laws)\TU/lmr/bx/n/10 . []\TU/lmr/m/it/10 Suppose $[][] \OML/cmm/m/it/10 f\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 x\OT1/cmr/m/n/10 ) = \OML/cmm/m/it/10 L$ \TU/lmr/m/it/10 and $[][] \OML/cmm/m/it/10 g\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 x\OT1/cmr/m/n/10 ) = \OML/cmm/m/it/10 M$\TU/lmr/m/it/10 . Then $[][]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 f\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 x\OT1/cmr/m/n/10 ) +
  []
 
 [152] [153] [154]
-Overfull \hbox (12.42899pt too wide) in paragraph at lines 11301--11305
+Overfull \hbox (12.42899pt too wide) in paragraph at lines 11304--11308
 [][]\TU/lmr/bx/n/10 Theorem 16.1.13 \TU/lmr/m/n/10 (Infinitesimal Characterization of Infinite Limits at Infinity)\TU/lmr/bx/n/10 . []\TU/lmr/m/it/10 We have $[][] \OML/cmm/m/it/10 f\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 x\OT1/cmr/m/n/10 ) =
  []
 
 
-Overfull \hbox (3.12102pt too wide) in paragraph at lines 11301--11305
+Overfull \hbox (3.12102pt too wide) in paragraph at lines 11304--11308
 \OT1/cmr/m/n/10 +\OMS/cmsy/m/n/10 1$ \TU/lmr/m/it/10 if and only if $[][]\OML/cmm/m/it/10 f\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 H\OT1/cmr/m/n/10 )$ \TU/lmr/m/it/10 is positive infinite for every positive infinite $\OML/cmm/m/it/10 H \OMS/cmsy/m/n/10 2 [][]\OML/cmm/m/it/10 A$\TU/lmr/m/it/10 . Similarly, $[][] \OML/cmm/m/it/10 f\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 x\OT1/cmr/m/n/10 ) =
  []
 
 [155] [156] [157]
-Overfull \hbox (9.19043pt too wide) in paragraph at lines 11588--11591
+Overfull \hbox (9.19043pt too wide) in paragraph at lines 11591--11594
 []\TU/lmr/m/n/10 Main reason we choose “$\OML/cmm/m/it/10 x$\TU/lmr/m/n/10 ” in definition because it’s “Main variable”. you can prove $\OMS/cmsy/m/n/10 8\OML/cmm/m/it/10 x \OMS/cmsy/m/n/10 2 [][]\U/msb/m/n/10 R[] \OML/cmm/m/it/10 d[]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 x\OT1/cmr/m/n/10 ) =
  []
 
 
-Overfull \hbox (16.20433pt too wide) in paragraph at lines 11640--11643
+Overfull \hbox (16.20433pt too wide) in paragraph at lines 11643--11646
 []\TU/lmr/m/n/10 Main reason we choose “$\OML/cmm/m/it/10 x$\TU/lmr/m/n/10 ” in definition because it’s “Main variable”. you can prove $\OMS/cmsy/m/n/10 8\OML/cmm/m/it/10 x \OMS/cmsy/m/n/10 2 [][]\U/msb/m/n/10 R[] \OML/cmm/m/it/10 @[]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 x\OT1/cmr/m/n/10 ) =
  []
 
@@ -2328,7 +2328,7 @@ Chapter 19.
 [187
 
 ] [188]
-Overfull \hbox (4.44348pt too wide) detected at line 14280
+Overfull \hbox (4.44348pt too wide) detected at line 14283
 [][]
  []
 
@@ -2353,4 +2353,4 @@ Here is how much of TeX's memory you used:
  1348 hyphenation exceptions out of 8191
  84i,27n,104p,630b,714s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on Logic.xdv (196 pages, 1970924 bytes).
+Output written on Logic.xdv (196 pages, 1971100 bytes).
