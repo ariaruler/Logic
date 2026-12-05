@@ -6821,23 +6821,23 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
 
 
 
-        \begin{fitchproof}[arrayenv=tabular]
-    \open
-        \have {1} {i\in\mathbb N}
-        \have {12} {  i<0 \to A_0 \subseteq B_i} 
+    \begin{fitchproof}[arrayenv=tabular]
         \open
-            \have {3} {j\in\mathbb N}
-            \open
-                \have {4} {i<j}
-                \have {5} {A_j\subseteq B_i} \by{Induction hypothesis}{}
-                \have {6} {A_{j+1}\subseteq A_j} \by{Claim 0}{}
-                \have {7} {A_{j+1}\subseteq B_i} \by{$\subseteq$ transitivity}{5,6}
-            \close
+        \have {1} {i\in\mathbb N}
+        \have {12} {  i<0 \to A_0 \subseteq B_i}
+        \open
+        \have {3} {j\in\mathbb N}
+        \open
+        \have {4} {i<j}
+        \have {5} {A_j\subseteq B_i} \by{Induction hypothesis}{}
+        \have {6} {A_{j+1}\subseteq A_j} \by{Claim 0}{}
+        \have {7} {A_{j+1}\subseteq B_i} \by{$\subseteq$ transitivity}{5,6}
         \close
-    \close
-    \have {8} {\forall i,j\in\mathbb N,\ i<j\to A_j\subseteq B_i}
+        \close
+        \close
+        \have {8} {\forall i,j\in\mathbb N,\ i<j\to A_j\subseteq B_i}
         \by{Induction}{1-7}
-\end{fitchproof}
+    \end{fitchproof}
 
 
 
@@ -6900,7 +6900,7 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
         \have {2} {f[C]=\bigcup_{n\in\mathbb N}f[C_n]} \by{Image of a union}{1}
         \have {3} {f[C_n]=C_{ n + 1 }} \by{Claim 2}{}
         \have {4} {f[C]=\bigcup_{n\in\mathbb N}C_{ n + 1 }} \by{}{2,3}
-        \have {5} {f[C]=\bigcup_{n\geq 1}C_n} \by{Definition of $s(n)$}{4}
+        \have {5} {f[C]=\bigcup_{n\geq 1}C_n} \by{Definition of $ n + 1 $}{4}
         \have {6} {\bigcup_{n\geq 1}C_n=C-C_0} \by{Claim 1}{1}
         \have {7} {f[C]=C-C_0} \by{}{5,6}
     \end{fitchproof}
@@ -6955,7 +6955,7 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
         \have {2} {h(x)=h(y)}
         \have {3} {x\in C\lor x\in D} \by{Definition of $D$}{1}
         \have {4} {y\in C\lor y\in D} \by{Definition of $D$}{1}
-        
+
         \open
         \have {5} {x\in C}
         \have {6} {y\in C}
@@ -7053,61 +7053,67 @@ $[A]_{\cong}$ we denote it by $[A]$.
     if a set is not finite we call it \textbf{``Infinite''} $(Infinite(A))$.
 \end{definition}
 
-\begin{lemma} $ / \therefore \forall  n \in \mathbb{N} \quad  X \subset n \to X \ncong n   $
 
-    \begin{fitchproof}[arrayenv=tabular]
 
-        \have {14} { \forall X \quad X \subset 0 \to X \ncong 0  }          \by{ vacuous truth}{}
-        \open
-        \have {14} { \forall X \quad X \subset n \to X \ncong n }
-        \open
-        \have {14} {  X \subset s(n) }
-        \open
-        \have {14} {  X \cong s(n) }
-        \have {14} {  \exists f \quad f : s(n)  \xrightarrow[surj]{inj}  X  }
-        \open
-        \have {14} {  f : s(n)  \xrightarrow[surj]{inj}  X  }
-        \open
-        \have {14} {  n \notin  X  }
-        \have {14} {   X \subset n \cup \{ n \} }
-        \have {14} {  X \subseteq n }
-        \have {14} {  X - \{ f(n) \} \subset n }
-        \have {14} { X - \{ f(n) \} \subset n \to X - \{ f(n) \} \ncong n }
-        \have {14} {  X - \{ f(n) \} \ncong n }
-        \have {14} {   f \upharpoonright n : n  \xrightarrow[surj]{inj}  X - \{ f(n) \} }
-        \have {14} {  X - \{ f(n) \} \cong n }
-        \have {14} {   \bot }
-        \close
-        % \have {14} {  X \cong f[X] }
-        % \have {14} {  X \cong B }
-        \open
-        \have {14} {  n \in  X  }
-        \have {14} {  n \in  Dom(f)  }
-        \have {14} {  n \in  Range(f)  }
-        \open
-        \have {14} {  (k,n) \in  f  }
-        \have {14} {  (n,m) \in  f  }
-        \have {14} {  g := f \cup \{ (k,m) \} - \{ (k,n) , (n,m) \}  }
-        \have {14} {  g : n  \xrightarrow[surj]{inj}  X - \{ n \}  }
-        \have {14} {   X \subset n \cup \{ n \} }
-        \have {14} {   X - \{ n \} \subset n  }
-        \have {14} {   X - \{ n \} \subset n \to  X - \{ n \} \ncong n  }
-        \have {14} {   X - \{ n \} \ncong n  }
-        \have {14} {   X - \{ n \} \cong n  }
-        \have {14} {  \bot  }
-        \close
-        \close
-        \close
-        \have {14} {  \bot  }
-        \close
-        \have {14} {  X \ncong s(n) }
-        \close
-        \have {14} { \forall X \quad  X \subset s(n) \to X \ncong s(n) }
-        \close
 
-    \end{fitchproof}
 
+\begin{lemma}
+     $ / \therefore \forall  n \in \mathbb{N} \quad X \subset n \to X \ncong n $
 \end{lemma}
+
+\begin{proof} $ $ \\
+
+\begin{fitchproof}[arrayenv=tabular]
+
+    \have {14} { \forall X \quad X \subset 0 \to X \ncong 0  } \by{Vacuous truth}{}
+    \open
+    \have {14} {  n \in \mathbb{N} } \by{acp}{}
+    \open
+    \have {14} { \forall X \quad X \subset n \to X \ncong n } \by{Induction hypothesis}{}
+    \open
+    \have {14} {  X \subset  n + 1  } \by{acp}{}
+    \open
+    \have {14} {  X \cong  n + 1  } \by{acp}{}
+    \open
+    \have {14} {  f :  n + 1   \xrightarrow[surj]{inj}  X  } \by{Definition of bijection}{}
+    \open
+    \have {14} {  n \notin  X  } \by{Definition of $n+1$}{}
+    \have {14} {   X \subset n \cup \{ n \} } \by{Definition of $n+1$}{}
+    \have {14} {  X \subseteq n } \by{Set inclusion}{}
+    \have {14} {  X - \{ f(n) \} \subset n } \by{Subset of a subset}{}
+    \have {14} {  X - \{ f(n) \} \ncong n } \by{Induction hypothesis}{}
+    \have {14} {   f \upharpoonright n : n  \xrightarrow[surj]{inj}  X - \{ f(n) \} } \by{Restriction of a bijection}{}
+    \have {14} {  X - \{ f(n) \} \cong n } \by{Definition of bijection}{}
+    \have {14} {   \bot } \by{$\bot I$}{}
+    \close
+
+    \open
+    \have {14} {  n \in  X  } \by{acp}{}
+    \have {14} {  n \in  Dom(f)  } \by{Definition of $f$}{}
+    \have {14} {  n \in  Range(f)  } \by{Surjectivity of $f$}{}
+    \open
+    \have {14} {  (k,n) \in  f  } \by{Definition of range}{}
+    \open
+    \have {14} {  (n,m) \in  f  } \by{Definition of function}{}
+    \have {14} {  g := f \cup \{ (k,m) \} - \{ (k,n) , (n,m) \}  } \by{Definition of $g$}{}
+    \have {14} {  g : n  \xrightarrow[surj]{inj}  X - \{ n \}  } \by{Construction of $g$}{}
+    \have {14} {   X \subset n \cup \{ n \} } \by{Definition of $n+1$}{}
+    \have {14} {   X - \{ n \} \subset n  } \by{Set difference}{}
+    \have {14} {   X - \{ n \} \ncong n  } \by{Induction hypothesis}{}
+    \have {14} {   X - \{ n \} \cong n  } \by{Definition of $g$}{}
+    \have {14} {  \bot  } \by{$\bot I$}{}
+    \close
+    \close
+    \close
+    \close
+
+    \close
+    \close
+    \close
+
+\end{fitchproof}
+\end{proof}
+
 
 \begin{corollary}.\\
     \begin{enumerate}
@@ -7132,10 +7138,10 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
         \open
         \have {14} {  X \cong n  \land Y \subseteq X \to \exists m \in \mathbb{N} \quad Y \cong m  }
         \open
-        \have {14} {  X \cong s(n)   }
-        \have {14} { \exists f \quad  f : s(n) \xrightarrow[surj]{inj}  X  }
+        \have {14} {  X \cong  n + 1    }
+        \have {14} { \exists f \quad  f :  n + 1  \xrightarrow[surj]{inj}  X  }
         \open
-        \have {14} {  f : s(n) \xrightarrow[surj]{inj}  X  }
+        \have {14} {  f :  n + 1  \xrightarrow[surj]{inj}  X  }
         \have {14} {   Y \subseteq X  }
         \have {14} {   g := f - \{ (n , f(n))  \} }
         \have {14} {  g : n \xrightarrow[surj]{inj}  X - \{ f(n) \}  }
@@ -7167,7 +7173,7 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
         \have {14} {   \exists m \in \mathbb{N} \quad Y \cong m  }
         \close
         \close
-        \have {14} {  X \cong s(n)  \land Y \subseteq X \to \exists m \in \mathbb{N} \quad Y \cong m  }
+        \have {14} {  X \cong  n + 1   \land Y \subseteq X \to \exists m \in \mathbb{N} \quad Y \cong m  }
         \close
         \have {14} { \forall n \in \mathbb{N} ( X \cong n  \land Y \subseteq X \to \exists m \in \mathbb{N} \quad Y \cong m ) }
         \have {14} { \exists n \in \mathbb{N} \quad X \cong n  \land Y \subseteq X \to \exists m \in \mathbb{N} \quad Y \cong m }
@@ -7198,10 +7204,10 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
     Define recursively a sequence $(k_n)_{n\in\mathbb N}$ in $\mathbb N$:
 
     \[
-        k_0 := \min\{k\in\mathbb N : f(k)\in B\},
+        k_0 := \min\{k\in\mathbb N \mid f(k)\in B\},
     \]
     \[
-        k_{n+1} := \min\{k\in\mathbb N : f(k)\in B \land f(k)\neq f(k_i)\ \forall i\le n\}.
+        k_{n+1} := \min\{k\in\mathbb N \mid f(k)\in B \land f(k)\neq f(k_i)\ \forall i\le n\}.
     \]
 
     Define
@@ -7359,12 +7365,12 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
         \open
         \have{2}{ \forall k < n \quad Countable(A_k) \to Countable(\bigcup_{i \in n} A_i)}
         \open
-        \have{2}{ \forall k < s(n) \quad Countable(A_k) }
+        \have{2}{ \forall k <  n + 1  \quad Countable(A_k) }
         \have{3}{Countable(A_{n} )}
-        \have{4}{Countable(\bigcup_{i \in s(n)} A_i) }
+        \have{4}{Countable(\bigcup_{i \in  n + 1 } A_i) }
         \close
         \close
-        \have{4}{Countable(\bigcup_{i \in s(n)} A_i) }
+        \have{4}{Countable(\bigcup_{i \in  n + 1 } A_i) }
 
     \end{fitchproof}
 
@@ -7462,12 +7468,12 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
         \open
         \have{2}{ \forall k < n \quad Countable(A_k) \to Countable(\prod_{i \in n} A_i)}
         \open
-        \have{2}{ \forall k < s(n) \quad Countable(A_k) }
+        \have{2}{ \forall k <  n + 1  \quad Countable(A_k) }
         \have{3}{Countable(A_{n} )}
-        \have{4}{Countable(\prod_{i \in s(n)} A_i) }
+        \have{4}{Countable(\prod_{i \in  n + 1 } A_i) }
         \close
         \close
-        \have{4}{Countable(\prod_{i \in s(n)} A_i) }
+        \have{4}{Countable(\prod_{i \in  n + 1 } A_i) }
 
     \end{fitchproof}
 
@@ -9397,7 +9403,7 @@ we denote ``Multiplication'' with ``$z \cdot y$'' and ``$z y$'' too.
     \begin{enumerate}
         \setlength{\itemsep}{0pt} % No extra space between items
         \item       $\forall x \in \mathbb{C} (Ord) \quad x ^ 0 = 1$
-        \item       $\forall x \in \mathbb{C} (Ord) \quad \forall n \in Ord \quad  x ^ {s(n)} = x ^ n \cdot x   $
+        \item       $\forall x \in \mathbb{C} (Ord) \quad \forall n \in Ord \quad  x ^ {s( n )} = x ^ n \cdot x   $
     \end{enumerate}
     Proof Is Left As An Exercise To The Reader.\twemoji{1f600}
 \end{theorem}
