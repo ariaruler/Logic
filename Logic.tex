@@ -6866,8 +6866,7 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
         \have {12} {\bot} \by{$\neg E$}{8,11}
         \close
         \close
-        \have {13} {C_i\cap C_j=\emptyset}
-        \by{$\neg I$}{3-12}
+        \have {13} {C_i\cap C_j=\emptyset} \by{$\emptyset = I$}{}
         \close
     \end{fitchproof}
 
@@ -6956,9 +6955,9 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
         \have {2} {h(x)=h(y)}
         \have {3} {x\in C\lor x\in D} \by{Definition of $D$}{1}
         \have {4} {y\in C\lor y\in D} \by{Definition of $D$}{1}
+        
         \open
         \have {5} {x\in C}
-
         \have {6} {y\in C}
         \have {7} {f(x)=f(y)} \by{Definition of $h$}{2,5,6}
         \have {8} {x=y} \by{Injectivity of $f$}{7}
@@ -6966,14 +6965,12 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
 
         \open
         \have {12} {x\in D}
-
         \have {13} {y\in C}
-        \have {14} {h(x)\in D,\quad h(y)\in C} \by{Definition of $h$ and Claim 3}{12,13}
+        \have {14} {h(x)\in D} \by{Definition of $h$ and Claim 3}{12,13}
+        \have {14} { h(y)\in C} \by{Definition of $h$ and Claim 3}{12,13}
         \have {15} {\bot} \by{$C\cap D=\emptyset$ and 2}{14}
-
-        \have {16} {y\in D}
-        \have {17} {x=y} \by{Definition of $h$ and 2}{12,16}
         \close
+
         \close
         \close
         \have {18} {\forall x,y\in A,\ h(x)=h(y)\to x=y} \by{Cases}{3-17}
@@ -7052,8 +7049,8 @@ $[A]_{\cong}$ we denote it by $[A]$.
 
 \section{Finite sets}
 
-\begin{definition} if there is a ``$n \in \mathbb{N}$'' s.t. $ A \cong n$ we call it \textbf{``Finite''}($Finite(A)$).
-    if a set is not finite we call it \textbf{``Infinite''}($Infinite(A)$).
+\begin{definition} if there is a ``$n \in \mathbb{N}$'' s.t. $ A \cong n$ we call it \textbf{``Finite''}$( Finite(A) )$.
+    if a set is not finite we call it \textbf{``Infinite''} $(Infinite(A))$.
 \end{definition}
 
 \begin{lemma} $ / \therefore \forall  n \in \mathbb{N} \quad  X \subset n \to X \ncong n   $
