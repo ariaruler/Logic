@@ -1,16 +1,16 @@
 # Fdb version 4
-["makeindex Logic.idx"] 1793033127.24943 "Logic.idx" "Logic.ind" "Logic" 1796202279.00471 0
-  "Logic.idx" 1796202272 0 d41d8cd98f00b204e9800998ecf8427e "xelatex"
+["makeindex Logic.idx"] 1793033127.24943 "Logic.idx" "Logic.ind" "Logic" 1796403013.00349 0
+  "Logic.idx" 1796403006 0 d41d8cd98f00b204e9800998ecf8427e "xelatex"
   (generated)
   "Logic.ilg"
   "Logic.ind"
   (rewritten before read)
-["xdvipdfmx"] 1796202278.49169 "Logic.xdv" "Logic.pdf" "Logic" 1796202279.0101 0
-  "Logic.xdv" 1796202278 1971100 3208439264b3bb9b618b39cfe17d6fa1 "xelatex"
+["xdvipdfmx"] 1796403012.37689 "Logic.xdv" "Logic.pdf" "Logic" 1796403013.00993 0
+  "Logic.xdv" 1796403012 1973404 3dad09cd786bd5d7d5154cd4a5fc3cd4 "xelatex"
   (generated)
   "Logic.pdf"
   (rewritten before read)
-["xelatex"] 1796202271.98925 "d:/pdf/Logic/Logic.tex" "Logic.xdv" "Logic" 1796202279.00482 0
+["xelatex"] 1796403005.76089 "d:/pdf/Logic/Logic.tex" "Logic.xdv" "Logic" 1796403013.00369 0
   "C:/Users/TS/AppData/Local/MiKTeX/fonts/tfm/public/stmaryrd/stmary10.tfm" 1788010964 848 f478e0761563bbc369eca609a1741348 ""
   "C:/Users/TS/AppData/Local/MiKTeX/fonts/tfm/public/stmaryrd/stmary5.tfm" 1788010967 848 e1bc58a31b9ed9c3729ffea165acfaac ""
   "C:/Users/TS/AppData/Local/MiKTeX/fonts/tfm/public/stmaryrd/stmary6.tfm" 1788010965 848 068dd119e13b75777e62821af7d4f2a6 ""
@@ -191,13 +191,13 @@
   "C:/Users/TS/AppData/Local/Programs/MiKTeX/tex/latex/twemojis/twemojis.sty" 1649148999 365308 f83b238af2ba6ee3863a4efa272f41c8 ""
   "C:/Users/TS/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "C:/Users/TS/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
-  "Logic.aux" 1796202278 14461 ce30deda4612fdb40b2875a37e2d7b94 "xelatex"
+  "Logic.aux" 1796403012 14510 23b4956a0c593e9698348940b0659dba "xelatex"
   "Logic.ind" 1793033127 0 d41d8cd98f00b204e9800998ecf8427e "makeindex Logic.idx"
-  "Logic.out" 1796202278 16811 4b8382cc440773724d1e8025eab1fe6a "xelatex"
-  "Logic.tex" 1796202271 487896 0bf845c93acfc90008068941696b4b8f ""
-  "Logic.toc" 1796202278 8474 7e6a5993eee564abdc55eb6cc8c31574 "xelatex"
+  "Logic.out" 1796403012 16811 4b8382cc440773724d1e8025eab1fe6a "xelatex"
+  "Logic.tex" 1796403005 488266 b45a2df9640089460ca6d06378f5312c ""
+  "Logic.toc" 1796403012 8474 c14892ea894cd4a63f48db28441a8e1e "xelatex"
   "R-Im-Dom (1).pdf" 1787101340 7419 c1582c39d92191940df593f07f25b211 ""
-  "d:/pdf/Logic/Logic.tex" 1796202271 487896 0bf845c93acfc90008068941696b4b8f ""
+  "d:/pdf/Logic/Logic.tex" 1796403005 488266 b45a2df9640089460ca6d06378f5312c ""
   "fitch.sty" 1787101340 10729 bb855575fc376ae11afeb3d4c92c18eb ""
   (generated)
   "Logic.aux"

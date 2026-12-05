@@ -3381,8 +3381,8 @@ say ``$ X $ is relation''. if it is confusing so forget it.\twemoji{1f600}
         \item $R[A\cup B]=R[A]\cup R[B]$.
         \item $R[A\cap B]\subseteq R[A]\cap R[B]$.
         \item $R[A]-R[B]\subseteq R[A-B]$.
-        
-        
+
+
         \item $R\left[\bigcup_{i\in I}A_i\right]
                   =\bigcup_{i\in I}R[A_i]$.
 
@@ -5847,88 +5847,90 @@ we call ``$\mathfrak{N}$'' a model of ``Peano arithmetic''.
     \begin{enumerate}
         \setlength{\itemsep}{0pt} % No extra space between items
         \item       $\forall x , y , z  \in N \quad (x + y )+ z  = x +( y + z )  $ (associative $+$)
-        \item       $\forall x  \in N \quad  x + 0 = x = 0 + x   $ (identity  $+$)
+        \item     $\forall x  \in N \quad  x + 0 = x = 0 + x   $ (identity  $+$)     \label{x  +  0  = 0 +  x }
         \item       $\forall x , y , z  \in N \quad x  +  z  =  y  +  z   \to x  =  y  $ (cancellative  $+$)
         \item       $\forall x , y  \in N \quad x + y  =  y + x $  (commutative(abelian)  $+$)
     \end{enumerate}
 
-    \begin{fitchproof}[arrayenv=tabular]
-
-        \open
-        \have {14} { x , y   \in N }   \by{$acp $}{}
-        \have {14} { (x +  y )+  0 = x +  y  = x +( y +  0 )}    \by{Ax. }{}
-
-        \open
-        \have {14} {  z  \in N }   \by{$acp $}{}
-        \open
-        \have {14} { (x +  y )+  z  = x +( y +  z )}                 \by{acp}{}
-        \have {14} { (x +  y )+  S(z) =  S \big((x +  y )+  z \big) =  S \big(x +  ( y +  z ) \big) = x +  S( y +  z ) = x +( y +  S(z) )}     \by{Ax. , IH}{}
-        \close
-        \close
-
-
-        \have {14} {\forall   z  \in N \quad (x +  y )+  z  = x +( y +  z )}     \by{Induntion axiom}{}
-        \close
-        \have {14} {\forall x , y , z  \in N \quad (x +  y )+  z  = x +( y +  z )}     \by{$ \to I , \forall I$}{}
-
-    \end{fitchproof}
-
-    \begin{fitchproof}[arrayenv=tabular]
-
-        \have {14} {  0 +  0  = 0 }                 \by{Ax. }{}
-
-        \open
-        \have {14} { x   \in N }   \by{$acp $}{}
-        \open
-        \have {14} {  0 +  x  = x }     \by{$acp $}{}
-        \have {14} {  0 +  S(x)  = S(0 +  x)  = S(x) }     \by{Ax. 3 }{}
-        \close
-
-        \close
-        \have {14} {\forall x  \in N \quad x  +  0 = 0 +  x  = x}      \by{Induntion axiom}{}
-
-    \end{fitchproof}
-
-    \begin{fitchproof}[arrayenv=tabular]
-
-        \have {14} {  S(y +  0) =  S(y)  = S(y) +  0 }                 \by{Ax. }{}
-
-        \open
-        \have {14} { x , y   \in N }   \by{$acp $}{}
-        \open
-        \have {14} {  S( y +   x ) = S(y) +  x }     \by{$acp $}{}
-        \have {14} {  S( y +  S(x)) = S(S(y +  x)) = S( S(y) +  x )    = S(y) +  S(x) }     \by{Ax. }{}
-        \close
-
-        \have {14} {\forall  y \in N \quad  S( y +   x ) = S(y) +  x}      \by{Induntion axiom}{}
-        \close
-        \have {14} {\forall x , y \in N \quad  S( y +   x ) = S(y) +  x }     \by{$ \to I , \forall I$}{}
-
-    \end{fitchproof}
-
-    \begin{fitchproof}[arrayenv=tabular]
-
-        \open
-        \have {14} { x   \in N }   \by{$acp $}{}
-        \have {14} {  x  +  0  = 0 +  x }                 \by{ Lemma 7.5.1.2}{}
-
-        \open
-        \have {14} { y   \in N }   \by{$acp $}{}
-        \open
-        \have {14} { x  +  y = y +  x }     \by{$acp $}{}
-        \have {14} { x  +  S(y) = S(x +  y) = S( y +  x ) = S(y) +  x }     \by{Ax. }{}
-        \close
-        \close
-
-        \have {14} {\forall y \in N \quad x  +  y = y +  x  }      \by{Induntion axiom}{}
-        \close
-        \have {14} {\forall x , y \in N \quad x  +  y = y +  x  }     \by{$ \to I , \forall I$}{}
-
-    \end{fitchproof}
-
-    Proof Is Left As An Exercise To The Reader.\twemoji{1f600}
-
 \end{lemma}
+
+\begin{fitchproof}[arrayenv=tabular]
+
+    \open
+    \have {14} { x , y   \in N }   \by{$acp $}{}
+    \have {14} { (x +  y )+  0 = x +  y  = x +( y +  0 )}    \by{Ax. }{}
+
+    \open
+    \have {14} {  z  \in N }   \by{$acp $}{}
+    \open
+    \have {14} { (x +  y )+  z  = x +( y +  z )}                 \by{acp}{}
+    \have {14} { (x +  y )+  S(z) =  S \big((x +  y )+  z \big) =  S \big(x +  ( y +  z ) \big) = x +  S( y +  z ) = x +( y +  S(z) )}     \by{Ax. , IH}{}
+    \close
+    \close
+
+
+    \have {14} {\forall   z  \in N \quad (x +  y )+  z  = x +( y +  z )}     \by{Induntion axiom}{}
+    \close
+    \have {14} {\forall x , y , z  \in N \quad (x +  y )+  z  = x +( y +  z )}     \by{$ \to I , \forall I$}{}
+
+\end{fitchproof}
+
+
+
+\begin{fitchproof}[arrayenv=tabular]
+
+    \have {14} {  0 +  0  = 0 }                 \by{Ax. }{}
+
+    \open
+    \have {14} { x   \in N }   \by{$acp $}{}
+    \open
+    \have {14} {  0 +  x  = x }     \by{$acp $}{}
+    \have {14} {  0 +  S(x)  = S(0 +  x)  = S(x) }     \by{Ax. 3 }{}
+    \close
+
+    \close
+    \have {14} {\forall x  \in N \quad x  +  0 = 0 +  x  = x}      \by{Induntion axiom}{}
+
+\end{fitchproof}
+
+\begin{fitchproof}[arrayenv=tabular]
+
+    \have {14} {  S(y +  0) =  S(y)  = S(y) +  0 }                 \by{Ax. }{}
+
+    \open
+    \have {14} { x , y   \in N }   \by{$acp $}{}
+    \open
+    \have {14} {  S( y +   x ) = S(y) +  x }     \by{$acp $}{}
+    \have {14} {  S( y +  S(x)) = S(S(y +  x)) = S( S(y) +  x )    = S(y) +  S(x) }     \by{Ax. }{}
+    \close
+
+    \have {14} {\forall  y \in N \quad  S( y +   x ) = S(y) +  x}      \by{Induntion axiom}{}
+    \close
+    \have {14} {\forall x , y \in N \quad  S( y +   x ) = S(y) +  x }     \by{$ \to I , \forall I$}{}
+
+\end{fitchproof}
+
+\begin{fitchproof}[arrayenv=tabular]
+
+    \open
+    \have {14} { x   \in N }   \by{$acp $}{}
+    \have {14} {  x  +  0  = 0 +  x }                 \by{ Lemma \ref{x  +  0  = 0 +  x }}{}
+
+    \open
+    \have {14} { y   \in N }   \by{$acp $}{}
+    \open
+    \have {14} { x  +  y = y +  x }     \by{$acp $}{}
+    \have {14} { x  +  S(y) = S(x +  y) = S( y +  x ) = S(y) +  x }     \by{Ax. }{}
+    \close
+    \close
+
+    \have {14} {\forall y \in N \quad x  +  y = y +  x  }      \by{Induntion axiom}{}
+    \close
+    \have {14} {\forall x , y \in N \quad x  +  y = y +  x  }     \by{$ \to I , \forall I$}{}
+
+\end{fitchproof}
+
+
 
 \begin{lemma}prove for ``$(N , +^{\mathfrak{N}} , \cdot^{\mathfrak{N}})$''
     \begin{enumerate}
@@ -6811,6 +6813,34 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
     \end{fitchproof}
 
 
+
+    \[
+        \forall i,j\in\mathbb N,\quad
+        i<j\to A_j\subseteq B_i.
+    \]
+
+
+
+        \begin{fitchproof}[arrayenv=tabular]
+    \open
+        \have {1} {i\in\mathbb N}
+        \have {12} {  i<0 \to A_0 \subseteq B_i} 
+        \open
+            \have {3} {j\in\mathbb N}
+            \open
+                \have {4} {i<j}
+                \have {5} {A_j\subseteq B_i} \by{Induction hypothesis}{}
+                \have {6} {A_{j+1}\subseteq A_j} \by{Claim 0}{}
+                \have {7} {A_{j+1}\subseteq B_i} \by{$\subseteq$ transitivity}{5,6}
+            \close
+        \close
+    \close
+    \have {8} {\forall i,j\in\mathbb N,\ i<j\to A_j\subseteq B_i}
+        \by{Induction}{1-7}
+\end{fitchproof}
+
+
+
     \textbf{Claim 1:}
     \[
         \forall i,j\in\mathbb N,\quad
@@ -6919,35 +6949,35 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
     \]
 
 
-        \begin{fitchproof}[arrayenv=tabular]
-            \open
-            \have {1} {x,y\in A}
-            \open
-            \have {2} {h(x)=h(y)}
-            \have {3} {x\in C\lor x\in D} \by{Definition of $D$}{1}
-            \have {4} {y\in C\lor y\in D} \by{Definition of $D$}{1}
-            \open
-            \have {5} {x\in C}
-            
-            \have {6} {y\in C}
-            \have {7} {f(x)=f(y)} \by{Definition of $h$}{2,5,6}
-            \have {8} {x=y} \by{Injectivity of $f$}{7}
-            \close    
-            
-            \open
-            \have {12} {x\in D}
+    \begin{fitchproof}[arrayenv=tabular]
+        \open
+        \have {1} {x,y\in A}
+        \open
+        \have {2} {h(x)=h(y)}
+        \have {3} {x\in C\lor x\in D} \by{Definition of $D$}{1}
+        \have {4} {y\in C\lor y\in D} \by{Definition of $D$}{1}
+        \open
+        \have {5} {x\in C}
 
-            \have {13} {y\in C}
-            \have {14} {h(x)\in D,\quad h(y)\in C} \by{Definition of $h$ and Claim 3}{12,13}
-            \have {15} {\bot} \by{$C\cap D=\emptyset$ and 2}{14}
+        \have {6} {y\in C}
+        \have {7} {f(x)=f(y)} \by{Definition of $h$}{2,5,6}
+        \have {8} {x=y} \by{Injectivity of $f$}{7}
+        \close
 
-            \have {16} {y\in D}
-            \have {17} {x=y} \by{Definition of $h$ and 2}{12,16}
-            \close
-            \close
-            \close
-            \have {18} {\forall x,y\in A,\ h(x)=h(y)\to x=y} \by{Cases}{3-17}
-        \end{fitchproof}
+        \open
+        \have {12} {x\in D}
+
+        \have {13} {y\in C}
+        \have {14} {h(x)\in D,\quad h(y)\in C} \by{Definition of $h$ and Claim 3}{12,13}
+        \have {15} {\bot} \by{$C\cap D=\emptyset$ and 2}{14}
+
+        \have {16} {y\in D}
+        \have {17} {x=y} \by{Definition of $h$ and 2}{12,16}
+        \close
+        \close
+        \close
+        \have {18} {\forall x,y\in A,\ h(x)=h(y)\to x=y} \by{Cases}{3-17}
+    \end{fitchproof}
 
 
     \textbf{Claim 7:}
