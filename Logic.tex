@@ -7182,6 +7182,122 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
     \end{fitchproof}
 \end{lemma}
 
+
+\begin{theorem}
+    If $X$ is finite and $Y\subseteq X$, then $Y$ is finite.
+    Moreover, $Y \lesssim X$.
+\end{theorem}
+
+\begin{proof}
+    Since $X$ is finite, there is a one-to-one sequence
+    $(x_0,\ldots,x_{n-1})$ whose range is $X$.
+    If $Y=\emptyset$, the result is immediate. Thus assume
+    $Y\neq\emptyset$.
+
+    We define a sequence of indices recursively:
+    \[
+        k_0=\min\{k\in n \mid x_k\in Y\},
+    \]
+    and
+    \[
+        k_{i+1}=
+        \min\{k\in n \mid k>k_i\text{ and }x_k\in Y\},
+    \]
+    whenever the set on the right is nonempty.
+    By the Recursion Theorem, this defines a finite sequence
+    $(k_0,\ldots,k_{m-1})$.
+
+    \textbf{Claim 1:}
+    \[
+        \forall i<m,\quad k_i\in n\land x_{k_i}\in Y.
+    \]
+    \begin{fitchproof}[arrayenv=tabular]
+        \open
+            \have {1} {i<m}
+            \have {2} {k_i\in n} \by{Definition of the recursion}{}
+            \have {3} {x_{k_i}\in Y} \by{Definition of $k_i$}{}
+            \have {4} {k_i\in n\land x_{k_i}\in Y} \by{$\land I$}{2,3}
+        \close
+        \have {5} {\forall i<m,\ k_i\in n\land x_{k_i}\in Y}
+            \by{$\forall I$}{1-4}
+    \end{fitchproof}
+
+    \textbf{Claim 2:}
+    \[
+        \forall i<m,\quad k_i\geq i.
+    \]
+    \begin{fitchproof}[arrayenv=tabular]
+        \have {1} {k_0\geq 0} \by{$k_0\in n$}{}
+        \open
+            \have {2} {i+1<m}
+            \have {3} {k_i\geq i} \by{Induction hypothesis}{}
+            \have {4} {k_{i+1}>k_i} \by{Definition of the recursion}{}
+            \have {5} {k_{i+1}\geq i+1} \by{}{2,3,4}
+        \close
+        \have {6} {\forall i<m,\ k_i\geq i} \by{Induction}{1,2-5}
+    \end{fitchproof}
+
+    \textbf{Claim 3:}
+    \[
+        Y=\{x_{k_i}:i<m\}.
+    \]
+    \begin{fitchproof}[arrayenv=tabular]
+        \open
+            \have {1} {i<m}
+            \have {2} {x_{k_i}\in Y} \by{Claim 1}{1}
+        \close
+        \have {3} {\{x_{k_i}:i<m\}\subseteq Y} \by{$\subseteq I$}{1-2}
+        \open
+            \have {4} {y\in Y}
+            \have {5} {\exists k\in n,\ y=x_k} \by{Range of $(x_0,\ldots,x_{n-1})$}{}
+            \have {6} {k_0\leq k} \by{Minimality of $k_0$}{}
+            \have {7} {k_i\leq k\text{ for some }i<m} \by{Recursion}{}
+            \have {8} {k_i=k\text{ for some }i<m} \by{Stopping condition}{}
+            \have {9} {y=x_{k_i}\text{ for some }i<m} \by{}{5,8}
+        \close
+        \have {10} {Y\subseteq\{x_{k_i}:i<m\}} \by{$\subseteq I$}{4-9}
+        \have {11} {Y=\{x_{k_i}:i<m\}} \by{}{3,10}
+    \end{fitchproof}
+
+    \textbf{Claim 4:}
+    \[
+        m\leq n.
+    \]
+
+    \begin{fitchproof}[arrayenv=tabular]
+        \have {1} {k_{m-1}\geq m-1} \by{Claim 2}{}
+        \have {2} {k_{m-1}<n} \by{Claim 1}{}
+        \have {3} {m-1<n} \by{}{1,2}
+        \have {4} {m\leq n} \by{Arithmetic}{3}
+    \end{fitchproof}
+
+    Now define $f:m\to Y$ by $f(i)=x_{k_i}$.
+
+    \textbf{Claim 5:}
+    \[
+        f:m\xrightarrow[surj]{inj}Y.
+    \]
+    \begin{fitchproof}[arrayenv=tabular]
+        \open
+        \have {1} {i,j\in m}
+        \open
+            \have {2} {f(i)=f(j)}
+            \have {3} {x_{k_i}=x_{k_j}} \by{Definition of $f$}{2}
+            \have {4} {k_i=k_j} \by{Injectivity of $(x_0,\ldots,x_{n-1})$}{3}
+            \have {5} {i=j} \by{Strict increase of $(k_i)$}{4}
+        \close
+        \close
+        \have {6} {f\text{ is injective}} \by{Definition of injection}{1-5}
+        \have {7} {f[m]=Y} \by{Claim 3}{}
+        \have {9} {f:m\xrightarrow[surj]{inj}Y} \by{}{6,8}
+    \end{fitchproof}
+
+    Hence $Y$ is finite, since $Y\cong m$.
+
+    Finally, since $Y\subseteq X$, the inclusion map
+    $i:Y\to X$ is injective. Therefore $Y\leq X$.
+\end{proof}
+
 \section{Countable sets}
 
 \begin{definition}
@@ -7198,44 +7314,43 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
 
     Then there exists a bijective enumeration
     \[
-        f:\mathbb N \xrightarrow[surj]{inj} A.
+        a:\mathbb N \xrightarrow[surj]{inj} A.
     \]
 
     Define recursively a sequence $(k_n)_{n\in\mathbb N}$ in $\mathbb N$:
 
     \[
-        k_0 := \min\{k\in\mathbb N \mid f(k)\in B\},
+        b_0 := a_{\min\{k\in\mathbb N \mid a_k \in B\}},
     \]
     \[
-        k_{n+1} := \min\{k\in\mathbb N \mid f(k)\in B \land f(k)\neq f(k_i)\ \forall i\le n\}.
+        b_{n+1} := a_{\min\{k\in\mathbb N \mid a_k \in B \land  \forall i\le n \ a_k \neq b_n \}}.
     \]
 
-    Define
-    \[
-        b_n := f(k_n).
-    \]
+
 
     \begin{fitchproof}[arrayenv=tabular]
 
-        \have{1}{b_n\in B}
+
 
         \open
-        \have{2}{x\in B}
-        \have{3}{\exists k\in\mathbb N\ f(k)=x}
-        \have{4}{\exists n\in\mathbb N\ b_n=x}
+        \have{2}{a_k \in B}
+        \open
+        \have{4}{ n\in\mathbb N \land b_n = a_k}
+        \close
+        \close
         \close
 
-        \have{5}{B\subseteq \{b_n:n\in\mathbb N\}}
+        \have{5}{B\subseteq \{b_n \mid n\in\mathbb N\}}
 
-        \have{6}{\{b_n:n\in\mathbb N\}\subseteq B}
+        \have{6}{\{b_n  \mid n\in\mathbb N\}\subseteq B}
 
-        \have{7}{B=\{b_n:n\in\mathbb N\}}
+        \have{7}{B=\{b_n \mid n\in\mathbb N\}}
 
         \have{8}{\forall m<n\ (b_m\neq b_n)}
 
         \have{9}{(b_n)_{n\in\mathbb N}\ \text{injective}}
 
-        \have{10}{\mathbb N\xrightarrow[surj]{inj} B}
+        \have{10}{b : \mathbb N\xrightarrow[surj]{inj} B}
 
         \have{11}{Countable(B)}
 
