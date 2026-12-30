@@ -4260,7 +4260,7 @@ now we will show you relation between ``(partial) Order relation'' and
 if the structure clear to us we don't write structure index ``$min(\_),
     Minimal(\_) , Lowerb(\_,\_)$''. and we don't mention it.
 
-\begin{theorem}
+\begin{definition}
     [Infimum and Supremum] assume  a structure ``$\mathfrak{A} := (A , \preceq  ) $''(``$\preceq $'' is a Order relation).
     and $\mathcal{B} := \{ B \subseteq A \mid HaveGreatest \{ b \in A \mid Lowerb_\mathfrak{A}(b,B) \} \}$ and
     $ \mathcal{C} := \{ C \subseteq A \mid HaveLeast \{ c \in A \mid Upperb_\mathfrak{A}(c,C) \}  \}$
@@ -4269,7 +4269,7 @@ if the structure clear to us we don't write structure index ``$min(\_),
     \[ inf_\mathfrak{A}(B) :=  max_\mathfrak{A}\{ b \in A \mid Lowerb_\mathfrak{A}(b,B) \}   \]
     \[ sup_\mathfrak{A}(B) :=  min_\mathfrak{A}\{ c \in A \mid Upperb_\mathfrak{A}(c,C) \}  \]
 
-\end{theorem}
+\end{definition}
 
 \begin{theorem}
     assume  a structure ``$\mathfrak{A} := (A , \preceq  ) $''(``$\preceq $'' is a Order relation).
@@ -4279,47 +4279,53 @@ if the structure clear to us we don't write structure index ``$min(\_),
         \item       $ min_\mathfrak{A}(B) = b /
                   \therefore inf_\mathfrak{A}(B) = b $.
 
-              \begin{fitchproof}[arrayenv=tabular]
-
-                  \have{1} {min_{\mathfrak{A}}(B) = b}                               \by{$ass$}{}
-                  \have{3} {b \in B}                                                     \by{def $min_{\mathfrak{A}}$ 1}{}
-                  \have{4} {\forall y \in B \quad b \preceq y}                                      \by{def $min_{\mathfrak{A}}$ 1}{}
-                  \have{5} {Lowerb_{\mathfrak{A}}(b, B)}                                        \by{def $Lowerb_{\mathfrak{A}}$ 4}{}
-                  \have{6} {b \in \{x \in A \mid Lowerb_{\mathfrak{A}}(x, B)\}}                        \by{Def 5}{}
-
-                  \open
-                  \have{7} {z \in \{x \in A \mid Lowerb_{\mathfrak{A}}(x, B)\}}                   \by{acp}{}
-                  \have{8} {Lowerb_{\mathfrak{A}}(z, B)}                                         \by{def 7}{}
-                  \have{9} {\forall y \in B \quad z \preceq y}                                 \by{def $Lowerb_{\mathfrak{A}}$ 8}{}
-                  \have{10} {z \preceq b}                                    \by{$\forall E$ 9}{}
-                  \close
-
-                  \have{11} {\forall z \in \{x \in A \mid Lowerb_{\mathfrak{A}}(x, B)\} \quad z \preceq b}             \by{$\forall I$ }{}
-                  \have{13} {max_{\mathfrak{A}}(\{x \in A \mid Lowerb_{\mathfrak{A}}(x, B)\}) = b}                     \by{def $max_{\mathfrak{A}}$ 5 , 10}{}
-                  \have{14} {inf_{\mathfrak{A}}(B) = b}                                                 \by{def $inf_{\mathfrak{A}}$ (13)}{}
-
-              \end{fitchproof}
-
         \item       $  inf_\mathfrak{A}(B) = b , b \in B /
                   \therefore  min_\mathfrak{A}(B) = b $.
-
-              \begin{fitchproof}[arrayenv=tabular]
-
-                  \have{2} {inf_{\mathfrak{A}}(B) = b}                                          \by{$ass$ }{}
-                  \have{3} {b \in B}                                                                       \by{$ass$ }{}
-                  \have{4} {max_{\mathfrak{A}}(\{x \in A \mid Lowerb_{\mathfrak{A}}(x, B)\}) = b}             \by{def $inf_{\mathfrak{A}}$ 2}{}
-                  \have{6} {b \in \{x \in A \mid Lowerb_{\mathfrak{A}}(x, B)\}}                          \by{def $max_{\mathfrak{A}}$ 4}{}
-                  \have{7} {Lowerb_{\mathfrak{A}}(b, B)}                                          \by{Def 6}{}
-                  \have{8} {\forall y \in B \quad b \preceq y}                            \by{def $Lowerb_{\mathfrak{A}}$ 7}{}
-                  \have{10} {min_{\mathfrak{A}}(B) = b}                                       \by{def $min_{\mathfrak{A}}$ 2 , 6}{}
-
-              \end{fitchproof}
 
     \end{enumerate}
 
     this theorem holds for ``$max , sup$'' too.
 \end{theorem}
 
+
+\begin{proof} $ $ \\
+
+    \begin{fitchproof}[arrayenv=tabular]
+
+        \have{1} {min_{\mathfrak{A}}(B) = b}                               \by{$ass$}{}
+        \have{3} {b \in B}                                                     \by{def $min_{\mathfrak{A}}$ 1}{}
+        \have{4} {\forall y \in B \quad b \preceq y}                                      \by{def $min_{\mathfrak{A}}$ 1}{}
+        \have{5} {Lowerb_{\mathfrak{A}}(b, B)}                                        \by{def $Lowerb_{\mathfrak{A}}$ 4}{}
+        \have{6} {b \in \{x \in A \mid Lowerb_{\mathfrak{A}}(x, B)\}}                        \by{Def 5}{}
+
+        \open
+        \have{7} {z \in \{x \in A \mid Lowerb_{\mathfrak{A}}(x, B)\}}                   \by{acp}{}
+        \have{8} {Lowerb_{\mathfrak{A}}(z, B)}                                         \by{def 7}{}
+        \have{9} {\forall y \in B \quad z \preceq y}                                 \by{def $Lowerb_{\mathfrak{A}}$ 8}{}
+        \have{10} {z \preceq b}                                    \by{$\forall E$ 9}{}
+        \close
+
+        \have{11} {\forall z \in \{x \in A \mid Lowerb_{\mathfrak{A}}(x, B)\} \quad z \preceq b}             \by{$\forall I$ }{}
+        \have{13} {max_{\mathfrak{A}}(\{x \in A \mid Lowerb_{\mathfrak{A}}(x, B)\}) = b}                     \by{def $max_{\mathfrak{A}}$ 5 , 10}{}
+        \have{14} {inf_{\mathfrak{A}}(B) = b}                                                 \by{def $inf_{\mathfrak{A}}$ (13)}{}
+
+    \end{fitchproof}
+
+    \begin{fitchproof}[arrayenv=tabular]
+
+        \have{2} {inf_{\mathfrak{A}}(B) = b}                                          \by{$ass$ }{}
+        \have{3} {b \in B}                                                                       \by{$ass$ }{}
+        \have{4} {max_{\mathfrak{A}}(\{x \in A \mid Lowerb_{\mathfrak{A}}(x, B)\}) = b}             \by{def $inf_{\mathfrak{A}}$ 2}{}
+        \have{6} {b \in \{x \in A \mid Lowerb_{\mathfrak{A}}(x, B)\}}                          \by{def $max_{\mathfrak{A}}$ 4}{}
+        \have{7} {Lowerb_{\mathfrak{A}}(b, B)}                                          \by{Def 6}{}
+        \have{8} {\forall y \in B \quad b \preceq y}                            \by{def $Lowerb_{\mathfrak{A}}$ 7}{}
+        \have{10} {min_{\mathfrak{A}}(B) = b}                                       \by{def $min_{\mathfrak{A}}$ 2 , 6}{}
+
+    \end{fitchproof}
+
+
+
+\end{proof}
 
 
 \begin{exercise}
@@ -4351,9 +4357,9 @@ if the structure clear to us we don't write structure index ``$min(\_),
                   / \therefore [a]_{\sim}=[b]_{\sim}$.
 
 
-        \item   ``$\sim$'' is a equivalence class in ``$(A,\sim)$''  $  / \therefore \ \sim_{A/\sim}=\sim$.
+        \item   ``$\sim$'' is a equivalence relation in ``$(A,\sim)$''  $  / \therefore \ \sim_{A/\sim}=\sim$.
 
-        \item ``$P$'' is a partition for ``$A$''  $ /  \therefore P=A/\sim_P$.
+        \item ``$P$'' is a partition for ``$A$''  $ /  \therefore P = A/\sim_P$.
 
         \item $Part(P,A)\land Part(Q,A)
                   \land \forall X\in P\ \exists Y\in Q\ (X = Y)
@@ -5106,8 +5112,11 @@ notice that now ``$\phi(x)$'' is a proposition. so ``$\{ x \mid \forall Y \Big(
 
 \begin{theorem}[Induction]
     $P(0) , \forall n \in \mathbb{N} \quad \Big( P(n) \to P(s(n)) \Big) /\therefore \forall n\in \mathbb{N} \quad P(n)$
-    \\
-    proof.
+
+\end{theorem}
+
+
+\begin{proof} $ $ \\
 
     \begin{fitchproof}[arrayenv=tabular]
         \have {1} { S := \{ x \in \mathbb{N} \mid P(x) \}  }              \by{$ def $}{}
@@ -5134,7 +5143,10 @@ notice that now ``$\phi(x)$'' is a proposition. so ``$\{ x \mid \forall Y \Big(
         \close
 
     \end{fitchproof}
-\end{theorem}
+
+
+
+\end{proof}
 
 \begin{definition}
     A set ``$T$'' is  \textbf{Transitive} if $u \in v \in T$ implies $ u \in T$.
@@ -5148,10 +5160,13 @@ notice that now ``$\phi(x)$'' is a proposition. so ``$\{ x \mid \forall Y \Big(
     \begin{enumerate}
         \setlength{\itemsep}{0pt} % No extra space between items
         \item       $\forall n \in \mathbb{N} \quad  Transitive(n)  $
-        \item       $Transitive( \mathbb{N})$  \twemoji{1f600}
+        \item       $Transitive( \mathbb{N})$  
     \end{enumerate}
+\end{lemma}
 
-    proof.
+
+\begin{proof} $ $ \\
+
     \begin{fitchproof}[arrayenv=tabular]
 
         \have  {2} { \forall v \quad  v \notin 0    }                           \by{$def \emptyset $}{}
@@ -5185,8 +5200,8 @@ notice that now ``$\phi(x)$'' is a proposition. so ``$\{ x \mid \forall Y \Big(
         \have  {2} {\forall n \in \mathbb{N} \quad  Transitive(n) }                                   \by{ Induction theorem }{}
 
     \end{fitchproof}
-    Proof Is Left As An Exercise To The Reader.
-\end{lemma}
+
+\end{proof}
 
 \begin{definition}
     [Order in Natural numbers($\mathbb{N}$)]
@@ -5200,13 +5215,15 @@ notice that now ``$\phi(x)$'' is a proposition. so ``$\{ x \mid \forall Y \Big(
     [Order of Natural numbers($\mathbb{N}$)] prove
     \begin{enumerate}
         \setlength{\itemsep}{0pt} % No extra space between items
-        \item        $ (\mathbb{N} , <  )  $ is linearly ordered. \twemoji{1f600}
+        \item        $ (\mathbb{N} , <  )  $ is linearly ordered. 
         \item        $ \forall n \in \mathbb{N} \quad (n , <  )  $ is Well ordered.
         \item        $ (\mathbb{N} , <  )  $ is Well ordered.
         \item       $ \Big( \forall x \in \mathbb{N} \quad   \exists y \in \mathbb{N} \quad  x < y \Big)  $ (doesn't have right endpoint)
     \end{enumerate}
 
-    proof.
+\end{theorem}
+
+\begin{proof} $ $ \\
 
     \begin{fitchproof}[arrayenv=tabular]
 
@@ -5244,8 +5261,11 @@ notice that now ``$\phi(x)$'' is a proposition. so ``$\{ x \mid \forall Y \Big(
 
     \end{fitchproof}
 
-    Proof Is Left As An Exercise To The Reader.
-\end{theorem}
+
+\end{proof}
+
+
+
 
 \begin{theorem}[Induction ,second version]
     $ \Big( \forall  k < n \quad  P(k) \Big) \to P(n)  /\therefore \forall n\in \mathbb{N} \quad P(n)$
@@ -5851,7 +5871,6 @@ we call ``$\mathfrak{N}$'' a model of ``Peano arithmetic''.
         \item       $\forall x , y , z  \in N \quad x  +  z  =  y  +  z   \to x  =  y  $ (cancellative  $+$)
         \item       $\forall x , y  \in N \quad x + y  =  y + x $  (commutative(abelian)  $+$)
     \end{enumerate}
-
 \end{lemma}
 
 \begin{fitchproof}[arrayenv=tabular]
@@ -6204,7 +6223,6 @@ we denote ``Multiplication'' with ``$x \cdot y$'' and ``$x y$'' too.
         \item       $\forall x ,y  \in \mathbb{Q} \quad x   y  = y   x $  (commutative(abelian)  $\times$)
         \item       $\forall x ,y ,z  \in \mathbb{Q} \quad \Big(x   (y  + z ) = x   y  +  x   z  \Big)
                   \land     \Big((x  + y )  z  = x   z  +  y   z  \Big)  $ (distributive $\times$)
-              % \item       $\forall x ,y   \in \mathbb{Q} \quad   x y = 0   \to  x = 0  \lor  y = 0 $ (zero divisor free $\times$)
     \end{enumerate}
     Proof Is Left As An Exercise To The Reader.\twemoji{1f600}
 \end{lemma}
@@ -6384,7 +6402,6 @@ we denote ``Multiplication'' with ``$x \cdot y$'' and ``$x y$'' too.
         \item       $\forall x ,y  \in \mathbb{R} \quad x   y  = y   x $  (commutative(abelian)  $\times$)
         \item       $\forall x ,y ,z  \in \mathbb{R} \quad \Big(x   (y  + z ) = x   y  +  x   z  \Big)
                   \land     \Big((x  + y )  z  = x   z  +  y   z  \Big)  $  (distributive $\times$)
-              % \item       $\forall x ,y   \in \mathbb{R} \quad   x y = 0   \to  x = 0  \lor  y = 0 $ (zero divisor free $\times$)
     \end{enumerate}
     Proof Is Left As An Exercise To The Reader.\twemoji{1f600}
 \end{lemma}
@@ -6719,8 +6736,8 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
     \[
         h(x):=
         \begin{cases}
-            f(x) & \text{if }x\in C, \\
-            x    & \text{if }x\in D.
+            f(x) &        x\in C, \\
+            x    &       x\in D.
         \end{cases}
     \]
 
@@ -6828,10 +6845,15 @@ we talked about ``Isomorphism'' before now assume two Structures $\mathfrak{A}
         \open
         \have {3} {j\in\mathbb N}
         \open
-        \have {4} {i<j}
-        \have {5} {A_j\subseteq B_i} \by{Induction hypothesis}{}
-        \have {6} {A_{j+1}\subseteq A_j} \by{Claim 0}{}
-        \have {7} {A_{j+1}\subseteq B_i} \by{$\subseteq$ transitivity}{5,6}
+        \have {4} {i < j +1}
+        \open
+        \have {4} {i < j }
+        \have {7} {A_{j+1}\subseteq B_i} \by{claim 0}{5,6}
+        \close
+        \open
+        \have {4} {i = j }
+        \have {7} {A_{j+1}\subseteq B_i} \by{claim 0}{5,6}
+        \close
         \close
         \close
         \close
@@ -7058,60 +7080,60 @@ $[A]_{\cong}$ we denote it by $[A]$.
 
 
 \begin{lemma}
-     $ / \therefore \forall  n \in \mathbb{N} \quad X \subset n \to X \ncong n $
+    $ / \therefore \forall  n \in \mathbb{N} \quad X \subset n \to X \ncong n $
 \end{lemma}
 
 \begin{proof} $ $ \\
 
-\begin{fitchproof}[arrayenv=tabular]
+    \begin{fitchproof}[arrayenv=tabular]
 
-    \have {14} { \forall X \quad X \subset 0 \to X \ncong 0  } \by{Vacuous truth}{}
-    \open
-    \have {14} {  n \in \mathbb{N} } \by{acp}{}
-    \open
-    \have {14} { \forall X \quad X \subset n \to X \ncong n } \by{Induction hypothesis}{}
-    \open
-    \have {14} {  X \subset  n + 1  } \by{acp}{}
-    \open
-    \have {14} {  X \cong  n + 1  } \by{acp}{}
-    \open
-    \have {14} {  f :  n + 1   \xrightarrow[surj]{inj}  X  } \by{Definition of bijection}{}
-    \open
-    \have {14} {  n \notin  X  } \by{Definition of $n+1$}{}
-    \have {14} {   X \subset n \cup \{ n \} } \by{Definition of $n+1$}{}
-    \have {14} {  X \subseteq n } \by{Set inclusion}{}
-    \have {14} {  X - \{ f(n) \} \subset n } \by{Subset of a subset}{}
-    \have {14} {  X - \{ f(n) \} \ncong n } \by{Induction hypothesis}{}
-    \have {14} {   f \upharpoonright n : n  \xrightarrow[surj]{inj}  X - \{ f(n) \} } \by{Restriction of a bijection}{}
-    \have {14} {  X - \{ f(n) \} \cong n } \by{Definition of bijection}{}
-    \have {14} {   \bot } \by{$\bot I$}{}
-    \close
+        \have {14} { \forall X \quad X \subset 0 \to X \ncong 0  } \by{Vacuous truth}{}
+        \open
+        \have {14} {  n \in \mathbb{N} } \by{acp}{}
+        \open
+        \have {14} { \forall X \quad X \subset n \to X \ncong n } \by{Induction hypothesis}{}
+        \open
+        \have {14} {  X \subset  n + 1  } \by{acp}{}
+        \open
+        \have {14} {  X \cong  n + 1  } \by{acp}{}
+        \open
+        \have {14} {  f :  n + 1   \xrightarrow[surj]{inj}  X  } \by{Definition of bijection}{}
+        \open
+        \have {14} {  n \notin  X  } \by{Definition of $n+1$}{}
+        \have {14} {   X \subset n \cup \{ n \} } \by{Definition of $n+1$}{}
+        \have {14} {  X \subseteq n } \by{Set inclusion}{}
+        \have {14} {  X - \{ f(n) \} \subset n } \by{Subset of a subset}{}
+        \have {14} {  X - \{ f(n) \} \ncong n } \by{Induction hypothesis}{}
+        \have {14} {   f \upharpoonright n : n  \xrightarrow[surj]{inj}  X - \{ f(n) \} } \by{Restriction of a bijection}{}
+        \have {14} {  X - \{ f(n) \} \cong n } \by{Definition of bijection}{}
+        \have {14} {   \bot } \by{$\bot I$}{}
+        \close
 
-    \open
-    \have {14} {  n \in  X  } \by{acp}{}
-    \have {14} {  n \in  Dom(f)  } \by{Definition of $f$}{}
-    \have {14} {  n \in  Range(f)  } \by{Surjectivity of $f$}{}
-    \open
-    \have {14} {  (k,n) \in  f  } \by{Definition of range}{}
-    \open
-    \have {14} {  (n,m) \in  f  } \by{Definition of function}{}
-    \have {14} {  g := f \cup \{ (k,m) \} - \{ (k,n) , (n,m) \}  } \by{Definition of $g$}{}
-    \have {14} {  g : n  \xrightarrow[surj]{inj}  X - \{ n \}  } \by{Construction of $g$}{}
-    \have {14} {   X \subset n \cup \{ n \} } \by{Definition of $n+1$}{}
-    \have {14} {   X - \{ n \} \subset n  } \by{Set difference}{}
-    \have {14} {   X - \{ n \} \ncong n  } \by{Induction hypothesis}{}
-    \have {14} {   X - \{ n \} \cong n  } \by{Definition of $g$}{}
-    \have {14} {  \bot  } \by{$\bot I$}{}
-    \close
-    \close
-    \close
-    \close
+        \open
+        \have {14} {  n \in  X  } \by{acp}{}
+        \have {14} {  n \in  Dom(f)  } \by{Definition of $f$}{}
+        \have {14} {  n \in  Range(f)  } \by{Surjectivity of $f$}{}
+        \open
+        \have {14} {  (k,n) \in  f  } \by{Definition of range}{}
+        \open
+        \have {14} {  (n,m) \in  f  } \by{Definition of function}{}
+        \have {14} {  g := f \cup \{ (k,m) \} - \{ (k,n) , (n,m) \}  } \by{Definition of $g$}{}
+        \have {14} {  g : n  \xrightarrow[surj]{inj}  X - \{ n \}  } \by{Construction of $g$}{}
+        \have {14} {   X \subset n \cup \{ n \} } \by{Definition of $n+1$}{}
+        \have {14} {   X - \{ n \} \subset n  } \by{Set difference}{}
+        \have {14} {   X - \{ n \} \ncong n  } \by{Induction hypothesis}{}
+        \have {14} {   X - \{ n \} \cong n  } \by{Definition of $g$}{}
+        \have {14} {  \bot  } \by{$\bot I$}{}
+        \close
+        \close
+        \close
+        \close
 
-    \close
-    \close
-    \close
+        \close
+        \close
+        \close
 
-\end{fitchproof}
+    \end{fitchproof}
 \end{proof}
 
 
@@ -7128,59 +7150,7 @@ $[A]_{\cong}$ we denote it by $[A]$.
 
 corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
 
-\begin{lemma} $ Finite(X) , Y \subseteq X / \therefore  Finite(Y)    $\\
-    \begin{fitchproof}[arrayenv=tabular]
 
-        % \have {14} { \forall X \quad X \subset 0 \to X \ncong 0  }          \by{ vacuous truth}{}
-        % \open
-        % \have {14} { \forall X \quad X \subset n \to X \ncong n }
-        \have {14} {  X \cong 0  \land Y \subseteq X \to \exists m \in \mathbb{N} \quad Y \cong m  }
-        \open
-        \have {14} {  X \cong n  \land Y \subseteq X \to \exists m \in \mathbb{N} \quad Y \cong m  }
-        \open
-        \have {14} {  X \cong  n + 1    }
-        \have {14} { \exists f \quad  f :  n + 1  \xrightarrow[surj]{inj}  X  }
-        \open
-        \have {14} {  f :  n + 1  \xrightarrow[surj]{inj}  X  }
-        \have {14} {   Y \subseteq X  }
-        \have {14} {   g := f - \{ (n , f(n))  \} }
-        \have {14} {  g : n \xrightarrow[surj]{inj}  X - \{ f(n) \}  }
-        \have {14} {    X - \{ f(n) \} \cong n  }
-        \have {14} {   Y - \{ f(n) \}  \subseteq X  - \{ f(n) \}  }
-        \have {14} {  X  - \{ f(n) \} \cong n  \land Y - \{ f(n) \} \subseteq X - \{ f(n) \} \to \exists m \in \mathbb{N} \quad Y - \{ f(n) \} \cong m  }
-        \have {14} {  \exists m \in \mathbb{N} \quad Y - \{ f(n) \} \cong m  }
-        \open
-        \have {14} {   Y - \{ f(n) \} \cong m  }
-        \open
-        \have {14} { h :    m \xrightarrow[surj]{inj} Y - \{ f(n) \}  }
-        \open
-        \have {14} {    f(n) \in Y  }
-        \have {14} {     Y = (Y - \{ f(n) \}) \cup \{ f(n) \}   }
-        \have {14} {     h' := h \cup \{ (m,f(n)) \}    }
-        \have {14} {     h' : s(m) \xrightarrow[surj]{inj} Y   }
-        \have {14} {      s(m) \cong Y   }
-        \have {14} {   \exists m \in \mathbb{N} \quad Y \cong m  }
-        \close
-        \open
-        \have {14} {   f(n) \notin Y  }
-        \have {14} {     Y = Y - \{ f(n) \}   }
-        \have {14} {     h : m \xrightarrow[surj]{inj} Y   }
-        \have {14} {      m \cong Y   }
-        \have {14} {   \exists m \in \mathbb{N} \quad Y \cong m  }
-        \close
-        \close
-        \close
-        \have {14} {   \exists m \in \mathbb{N} \quad Y \cong m  }
-        \close
-        \close
-        \have {14} {  X \cong  n + 1   \land Y \subseteq X \to \exists m \in \mathbb{N} \quad Y \cong m  }
-        \close
-        \have {14} { \forall n \in \mathbb{N} ( X \cong n  \land Y \subseteq X \to \exists m \in \mathbb{N} \quad Y \cong m ) }
-        \have {14} { \exists n \in \mathbb{N} \quad X \cong n  \land Y \subseteq X \to \exists m \in \mathbb{N} \quad Y \cong m }
-        \have {14} { Finite(X) \land Y \subseteq X \to Finite(Y) }
-
-    \end{fitchproof}
-\end{lemma}
 
 
 \begin{theorem}
@@ -7213,13 +7183,13 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
     \]
     \begin{fitchproof}[arrayenv=tabular]
         \open
-            \have {1} {i<m}
-            \have {2} {k_i\in n} \by{Definition of the recursion}{}
-            \have {3} {x_{k_i}\in Y} \by{Definition of $k_i$}{}
-            \have {4} {k_i\in n\land x_{k_i}\in Y} \by{$\land I$}{2,3}
+        \have {1} {i<m}
+        \have {2} {k_i\in n} \by{Definition of the recursion}{}
+        \have {3} {x_{k_i}\in Y} \by{Definition of $k_i$}{}
+        \have {4} {k_i\in n\land x_{k_i}\in Y} \by{$\land I$}{2,3}
         \close
         \have {5} {\forall i<m,\ k_i\in n\land x_{k_i}\in Y}
-            \by{$\forall I$}{1-4}
+        \by{$\forall I$}{1-4}
     \end{fitchproof}
 
     \textbf{Claim 2:}
@@ -7229,10 +7199,10 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
     \begin{fitchproof}[arrayenv=tabular]
         \have {1} {k_0\geq 0} \by{$k_0\in n$}{}
         \open
-            \have {2} {i+1<m}
-            \have {3} {k_i\geq i} \by{Induction hypothesis}{}
-            \have {4} {k_{i+1}>k_i} \by{Definition of the recursion}{}
-            \have {5} {k_{i+1}\geq i+1} \by{}{2,3,4}
+        \have {2} {i+1<m}
+        \have {3} {k_i\geq i} \by{Induction hypothesis}{}
+        \have {4} {k_{i+1}>k_i} \by{Definition of the recursion}{}
+        \have {5} {k_{i+1}\geq i+1} \by{}{2,3,4}
         \close
         \have {6} {\forall i<m,\ k_i\geq i} \by{Induction}{1,2-5}
     \end{fitchproof}
@@ -7243,17 +7213,17 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
     \]
     \begin{fitchproof}[arrayenv=tabular]
         \open
-            \have {1} {i<m}
-            \have {2} {x_{k_i}\in Y} \by{Claim 1}{1}
+        \have {1} {i<m}
+        \have {2} {x_{k_i}\in Y} \by{Claim 1}{1}
         \close
         \have {3} {\{x_{k_i}:i<m\}\subseteq Y} \by{$\subseteq I$}{1-2}
         \open
-            \have {4} {y\in Y}
-            \have {5} {\exists k\in n,\ y=x_k} \by{Range of $(x_0,\ldots,x_{n-1})$}{}
-            \have {6} {k_0\leq k} \by{Minimality of $k_0$}{}
-            \have {7} {k_i\leq k\text{ for some }i<m} \by{Recursion}{}
-            \have {8} {k_i=k\text{ for some }i<m} \by{Stopping condition}{}
-            \have {9} {y=x_{k_i}\text{ for some }i<m} \by{}{5,8}
+        \have {4} {y\in Y}
+        \have {5} {\exists k\in n,\ y=x_k} \by{Range of $(x_0,\ldots,x_{n-1})$}{}
+        \have {6} {k_0\leq k} \by{Minimality of $k_0$}{}
+        \have {7} {k_i\leq k\text{ for some }i<m} \by{Recursion}{}
+        \have {8} {k_i=k\text{ for some }i<m} \by{Stopping condition}{}
+        \have {9} {y=x_{k_i}\text{ for some }i<m} \by{}{5,8}
         \close
         \have {10} {Y\subseteq\{x_{k_i}:i<m\}} \by{$\subseteq I$}{4-9}
         \have {11} {Y=\{x_{k_i}:i<m\}} \by{}{3,10}
@@ -7281,10 +7251,10 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
         \open
         \have {1} {i,j\in m}
         \open
-            \have {2} {f(i)=f(j)}
-            \have {3} {x_{k_i}=x_{k_j}} \by{Definition of $f$}{2}
-            \have {4} {k_i=k_j} \by{Injectivity of $(x_0,\ldots,x_{n-1})$}{3}
-            \have {5} {i=j} \by{Strict increase of $(k_i)$}{4}
+        \have {2} {f(i)=f(j)}
+        \have {3} {x_{k_i}=x_{k_j}} \by{Definition of $f$}{2}
+        \have {4} {k_i=k_j} \by{Injectivity of $(x_0,\ldots,x_{n-1})$}{3}
+        \have {5} {i=j} \by{Strict increase of $(k_i)$}{4}
         \close
         \close
         \have {6} {f\text{ is injective}} \by{Definition of injection}{1-5}
@@ -7334,54 +7304,54 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
     The Recursion Theorem therefore gives the sequence $(b_n)$.
 
     \textbf{ Claim 0:}
-\[
-    \forall k\in\mathbb N,\quad
-    a_k\in B\to \exists n\in\mathbb N,\ b_n=a_k.
-\]
+    \[
+        \forall k\in\mathbb N,\quad
+        a_k\in B\to \exists n\in\mathbb N,\ b_n=a_k.
+    \]
 
     By induction on $k$.
     \begin{fitchproof}[arrayenv=tabular]
         \have {1} {a_0\in B\to \exists n\in\mathbb N,\ b_n=a_0}
-            \by{Definition of $k_0$}{}
+        \by{Definition of $k_0$}{}
         \open
-            \have {2} {k\in\mathbb N}
-            \open
-                \have {3} {a_k\in B\to\exists n\in\mathbb N,\ b_n=a_k}
-                    \by{Induction hypothesis}{}
-                \open
-                    \have {4} {a_{k+1}\in B}
-                    \open
-                        \have {5} {a_{k+1}=b_i\text{ for some }i\leq k}
-                        \have {6} {\exists n\in\mathbb N,\ b_n=a_{k+1}}
-                            \by{5}{}
-                    \close
-                    \open
-                        \have {7} {a_{k+1}\neq b_i\text{ for every }i\leq k}
-                        \have {8} {k_{k+1}\leq k+1}
-                            \by{Minimality of $k_{k+1}$}{}
-                        \have {9} {k_{k+1}=k+1}
-                            \by{Definition of $k_{k+1}$ and 7}{}
-                        \have {10} {b_{k+1}=a_{k+1}}
-                            \by{Definition of $b_{k+1}$}{9}
-                        \have {11} {\exists n\in\mathbb N,\ b_n=a_{k+1}}
-                            \by{$\exists I$}{10}
-                    \close
-                \close
-            \close
+        \have {2} {k\in\mathbb N}
+        \open
+        \have {3} {a_k\in B\to\exists n\in\mathbb N,\ b_n=a_k}
+        \by{Induction hypothesis}{}
+        \open
+        \have {4} {a_{k+1}\in B}
+        \open
+        \have {5} {a_{k+1}=b_i\text{ for some }i\leq k}
+        \have {6} {\exists n\in\mathbb N,\ b_n=a_{k+1}}
+        \by{5}{}
         \close
-        \have {12} {\forall k\in\mathbb N,\ 
+        \open
+        \have {7} {a_{k+1}\neq b_i\text{ for every }i\leq k}
+        \have {8} {k_{k+1}\leq k+1}
+        \by{Minimality of $k_{k+1}$}{}
+        \have {9} {k_{k+1}=k+1}
+        \by{Definition of $k_{k+1}$ and 7}{}
+        \have {10} {b_{k+1}=a_{k+1}}
+        \by{Definition of $b_{k+1}$}{9}
+        \have {11} {\exists n\in\mathbb N,\ b_n=a_{k+1}}
+        \by{$\exists I$}{10}
+        \close
+        \close
+        \close
+        \close
+        \have {12} {\forall k\in\mathbb N,\
             a_k\in B\to\exists n\in\mathbb N,\ b_n=a_k}
-            \by{Induction}{1,2-11}
+        \by{Induction}{1,2-11}
     \end{fitchproof}
 
 
     \textbf{Claim 1:} The sequence $(b_n)$ is contained in $B$.
     \begin{fitchproof}[arrayenv=tabular]
         \open
-            \have {1} {n\in\mathbb N}
-            \have {2} {b_n=a_{k_n}} \by{Definition of $(b_n)$}{}
-            \have {3} {a_{k_n}\in B} \by{Definition of $k_n$}{}
-            \have {4} {b_n\in B} \by{}{2,3}
+        \have {1} {n\in\mathbb N}
+        \have {2} {b_n=a_{k_n}} \by{Definition of $(b_n)$}{}
+        \have {3} {a_{k_n}\in B} \by{Definition of $k_n$}{}
+        \have {4} {b_n\in B} \by{}{2,3}
         \close
         \have {5} {\forall n\in\mathbb N,\ b_n\in B} \by{$\forall I$}{1-4}
     \end{fitchproof}
@@ -7391,35 +7361,35 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
         \open
         \have {1} {i,j\in\mathbb N}
         \open
-            \have {2} {i<j}
-            \have {3} {b_j\neq b_i} \by{Definition of $k_j$}{}
+        \have {2} {i<j}
+        \have {3} {b_j\neq b_i} \by{Definition of $k_j$}{}
         \close
         \close
         \have {4} {\forall i,j\in\mathbb N,\ i<j\to b_i\neq b_j}
-            \by{$\forall I$}{1-3}
+        \by{$\forall I$}{1-3}
         \have {5} { (b_n)\text{ is injective} } \by{Definition}{4}
     \end{fitchproof}
 
-\textbf{Claim 3:}
+    \textbf{Claim 3:}
 
-\begin{fitchproof}[arrayenv=tabular]
-    \open
+    \begin{fitchproof}[arrayenv=tabular]
+        \open
         \have {1} {x\in B}
         \have {2} {\exists k\in\mathbb N,\ x=a_k}
-            \by{Range of $(a_n)$ is $A$}{1}
+        \by{Range of $(a_n)$ is $A$}{1}
         \open
-            \have {3} {k\in\mathbb N}
-            \have {4} {x=a_k}
-            \have {5} {a_k\in B} \by{}{1,4}
-            \have {6} {\exists n\in\mathbb N,\ b_n=a_k} \by{ Claim 0}{3,5}
-            \have {7} {\exists n\in\mathbb N,\ b_n=x} \by{}{4,6}
+        \have {3} {k\in\mathbb N}
+        \have {4} {x=a_k}
+        \have {5} {a_k\in B} \by{}{1,4}
+        \have {6} {\exists n\in\mathbb N,\ b_n=a_k} \by{ Claim 0}{3,5}
+        \have {7} {\exists n\in\mathbb N,\ b_n=x} \by{}{4,6}
         \close
         \have {8} {\exists n\in\mathbb N,\ b_n=x}
-            \by{$\exists E$}{2,3-7}
-    \close
-    \have {9} {B\subseteq\{b_n\mid n\in\mathbb N\}}
+        \by{$\exists E$}{2,3-7}
+        \close
+        \have {9} {B\subseteq\{b_n\mid n\in\mathbb N\}}
         \by{$\subseteq I$}{1-8}
-\end{fitchproof}
+    \end{fitchproof}
 
     By Claim 1,
     \[
@@ -7498,7 +7468,7 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
 
 \begin{proof}
 
-    Let $A=\{a_n:n\in\mathbb N\}$ and $B=\{b_n:n\in\mathbb N\}$.
+    Let $A=\{a_n \mid n\in\mathbb N\}$ and $B=\{b_n \mid n\in\mathbb N\}$.
 
     Define a sequence $(c_n)_{n\in\mathbb N}$ by
     \[
@@ -7530,7 +7500,7 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
         \have{9}{\{c_n:n\in\mathbb N\}=A\cup B}
 
         \have{9}{c :  \mathbb{N} \xrightarrow[surj]{}  A\cup B}
-        \have{10}{AtMostCountable(A\cup B)}
+        \have{10}{At \ Most \ Countable(A\cup B)}
 
         \have{10}{Infinite(A)}
         \have{10}{ A \lesssim  A\cup B}
@@ -7551,17 +7521,25 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
 
     \begin{fitchproof}[arrayenv=tabular]
 
-        \have{1}{Countable (A_1  )}
+        \have{1}{ ( A_0 \ is \ countable )  \to  Countable (\bigcup_{i \leq 0} A_i  )}
 
         \open
-        \have{2}{ \forall k < n \quad Countable(A_k) \to Countable(\bigcup_{i \in n} A_i)}
+        \have{2}{    n \in \mathbb{N} }
         \open
-        \have{2}{ \forall k <  n + 1  \quad Countable(A_k) }
-        \have{3}{Countable(A_{n} )}
-        \have{4}{Countable(\bigcup_{i \in  n + 1 } A_i) }
+        \have{2}{    ( A_0,\dots,A_n \ is \ countable )  \to    Countable( \bigcup_{i \leq  n } A_i) }
+
+        \open
+        \have{4}{ ( A_0,\dots,A_{n+1} \ is \ countable )   }
+        \have{4}{ ( A_0,\dots,A_n \ is \ countable )   }
+        \have{4}{ Countable( \bigcup_{i \leq  n } A_i)   }
+        \have{4}{ Countable( \bigcup_{i \leq  n } A_i \cup A_{n + 1} )   }
+        
+        \have{4}{  Countable(\bigcup_{i \leq  n + 1 } A_i) }
+        \close
+        \have{4}{ ( A_0,\dots,A_{n+1} \ is \ countable )  \to Countable(\bigcup_{i \leq  n + 1 } A_i) }
         \close
         \close
-        \have{4}{Countable(\bigcup_{i \in  n + 1 } A_i) }
+
 
     \end{fitchproof}
 
@@ -7617,7 +7595,7 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
         \close
 
         \open
-        \have{7}{n < m =k \land n' = k' > m' }
+        \have{7}{n < m = k \land n' = k' > m' }
         \have{5}{m = n'}
         \have{8}{f(m,n) > f(m,m)}
         \have{8}{f(n',n') > f(m',n')}
@@ -7629,7 +7607,7 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
 
         \have{10}{(m_1,n_1)=(m_2,n_2)}
 
-        \have{11}{$f$ is injective}
+        \have{11}{$f$ \ is \ injective}
 
         \open
         \have{12}{(m,n)\in\mathbb N\times\mathbb N}
@@ -7648,23 +7626,31 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
     Finite Cartesian product of countable sets is countable, and $A^n$ is countable for any countable $A$ and $n>0$.
 \end{corollary}
 
-\begin{proof}
+\begin{proof} $ $ \\
 
-    Let $A_1,\dots,A_n$ be countable.
+
 
     \begin{fitchproof}[arrayenv=tabular]
 
-        \have{1}{Countable (A_1  )}
+        \have{1}{ ( A_0 \ is \ countable )  \to  Countable (\prod_{i \leq 0} A_i  )}
 
         \open
-        \have{2}{ \forall k < n \quad Countable(A_k) \to Countable(\prod_{i \in n} A_i)}
+        \have{2}{    n \in \mathbb{N} }
         \open
-        \have{2}{ \forall k <  n + 1  \quad Countable(A_k) }
-        \have{3}{Countable(A_{n} )}
-        \have{4}{Countable(\prod_{i \in  n + 1 } A_i) }
+        \have{2}{    ( A_0,\dots,A_n \ is \ countable )  \to    Countable( \prod_{i \leq  n } A_i) }
+
+        \open
+        \have{4}{ ( A_0,\dots,A_{n+1} \ is \ countable )   }
+        \have{4}{ ( A_0,\dots,A_n \ is \ countable )   }
+        \have{4}{ Countable( \prod_{i \leq  n } A_i)   }
+        \have{4}{ Countable( \prod_{i \leq  n } A_i \times A_{n + 1} )   }
+        
+        \have{4}{  Countable(\prod_{i \leq  n + 1 } A_i) }
+        \close
+        \have{4}{ ( A_0,\dots,A_{n+1} \ is \ countable )  \to Countable(\prod_{i \leq  n + 1 } A_i) }
         \close
         \close
-        \have{4}{Countable(\prod_{i \in  n + 1 } A_i) }
+
 
     \end{fitchproof}
 
@@ -7804,12 +7790,12 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
 
     Let $A$ be countable and define
     \[
-        \mathcal{F}(A):=\{F\subseteq A : F \text{ finite}\}.
+        \mathcal{F}(A):=\{F\subseteq A \mid F \text{ finite}\}.
     \]
 
     For each $n\in\mathbb N$ define
     \[
-        \mathcal{F}_n(A):=\{F\subseteq A : |F|=n\}.
+        \mathcal{F}_n(A):=\{F\subseteq A \mid |F|=n\}.
     \]
 
     \begin{fitchproof}[arrayenv=tabular]
@@ -7910,7 +7896,7 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
 
         \open
         \have{2}{C\in A/ \sim }
-        \have{3}{\exists a\in A\quad C=[a]_E}
+        \have{3}{\exists a\in A\quad C=[a]_\sim}
         \have{4}{F(a)=C}
         \close
 
@@ -8049,17 +8035,15 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
 
 \end{proof}
 
-\begin{lemma} $/ \therefore  2^\mathbb{N} \cong \mathcal{P}(\mathbb{N})$ \\
-    Proof Is Left As An Exercise To The Reader.\twemoji{1f600}
-\end{lemma}
 
-\begin{theorem}
+
+\begin{lemma}
 
     \[
         \mathcal P(\mathbb N) \cong 2^{\mathbb N}
     \]
 
-\end{theorem}
+\end{lemma}
 
 \begin{proof}
 
@@ -8104,7 +8088,7 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
         \open
         \have{6}{f\in 2^{\mathbb N}}
 
-        \have{7}{S:=\{n\in\mathbb N:f(n)=1\}}
+        \have{7}{S:=\{n\in\mathbb N \mid f(n)=1 \}}
 
         \have{8}{\chi_{(S)} =f}
 
@@ -8129,6 +8113,77 @@ corollary (4) let us use ``$<$'' instead of ``$<_{inj}$''
 \begin{theorem} $/ \therefore \forall X \quad X \in V_0 \to 2^X \cong \mathcal{P}(X)$ \\
     Proof Is Left As An Exercise To The Reader.\twemoji{1f600}
 \end{theorem}
+
+
+\begin{lemma}[Disjoint unions]
+    \label{Disjoint unions}
+    Let $A,B,A',B'$ be sets such that
+    \[
+        A\cap B=A'\cap B'=\varnothing.
+    \]
+    If $A\cong A'$ and $B\cong B'$, then
+    \[
+        A\cup B\cong A'\cup B'.
+    \]
+\end{lemma}
+
+\begin{proof}
+    Let $f$ be a bijection from $A$ to $A'$ and let $g$ be
+    a bijection from $B$ to $B'$.
+
+    Define $h$ on $A\cup B$ by
+    \[
+        h(x)=
+        \begin{cases}
+            f(x), & x\in A,\\
+            g(x), & x\in B.
+        \end{cases}
+    \]
+    Since $A\cap B=\varnothing$ and $A'\cap B'=\varnothing$,
+    $h$ is a bijection from $A\cup B$ to $A'\cup B'$.
+    Hence $A\cup B\cong A'\cup B'$.
+\end{proof}
+
+\begin{lemma}[Cartesian products]
+    \label{Cartesian products}
+    If $A\cong A'$ and $B\cong B'$, then
+    \[
+        A\times B\cong A'\times B'.
+    \]
+\end{lemma}
+
+\begin{proof}
+    Let $f$ be a bijection from $A$ to $A'$ and let $g$ be
+    a bijection from $B$ to $B'$.
+
+    The function
+    \[
+        h(a,b)=(f(a),g(b))
+    \]
+    is a bijection from $A\times B$ to $A'\times B'$.
+    Hence $A\times B\cong A'\times B'$.
+\end{proof}
+
+\begin{lemma}[Function sets]
+        \label{Function sets}
+    If $A\cong A'$ and $B\cong B'$, then
+    \[
+        B^A\cong (B')^{A'}.
+    \]
+\end{lemma}
+
+\begin{proof}
+
+    Let $f$ be a bijection from $A$ to $A'$ and let $g$ be
+    a bijection from $B$ to $B'$.
+
+    Define $\Phi$ by
+    \[
+        \Phi(h)=g\circ h\circ f^{-1}.
+    \]
+    Then $\Phi$ is a bijection from $B^A$ to $(B')^{A'}$.
+    Hence $B^A\cong (B')^{A'}$.
+\end{proof}
 
 \chapter{Ordinals }
 
@@ -9112,7 +9167,671 @@ arithmetic. so properties are true for them.
 
 \chapter{Cardinals }
 
-\chapter{Axiom of choice}
+\section{Cardinality }
+
+Let $\mathrm{WO}$ denote the class of all well-orderable sets.
+
+\begin{definition}[Cardinality]
+    We define the class function
+    \[
+        | \cdot |:\mathrm{WO}\longrightarrow\mathrm{Ord}
+    \]
+    by
+    \[
+        |A|:=\min\{\alpha\in\mathrm{Ord}\mid A\cong\alpha\}.
+    \]
+    We call $|A|$ the \emph{cardinality} of $A$.
+\end{definition}
+
+\begin{theorem}
+    For every well-orderable set $A$, there exists a unique least
+    ordinal $\kappa$ such that $A\cong\kappa$.
+\end{theorem}
+
+\begin{proof}
+    Since $A$ is well-orderable, there exists an ordinal $\alpha$
+    such that $A\cong\alpha$.
+
+    Consider the set
+    \[
+        S=\{\beta\in\alpha+1\mid A\cong\beta\}.
+    \]
+    Since $\alpha\in S$, the set $S$ is nonempty. As every nonempty
+    set of ordinals has a least element, there exists
+    $\kappa=\min S$.
+
+    Thus $A\cong\kappa$. Moreover, if $\beta<\kappa$, then
+    $\beta\notin S$, and hence $A\not\cong\beta$.
+
+    Therefore, $\kappa$ is the unique least ordinal equipotent to
+    $A$.
+\end{proof}
+
+\begin{definition}[Cardinal]
+    An ordinal $\kappa$ is called a \emph{cardinal} if
+    \[
+        \forall\alpha<\kappa,\quad \alpha\not\cong\kappa.
+    \]
+    Cardinals are also called \emph{initial ordinals}.
+\end{definition}
+
+
+
+
+\begin{theorem}
+    Let $A$ and $B$ be well-orderable sets. Then
+    \[
+        |A|=|B|\iff A\cong B.
+    \]
+\end{theorem}
+
+\begin{proof}
+    $(\Rightarrow)$ Suppose $|A|=|B|$. By definition of cardinality,
+    \[
+        A\cong |A|,\qquad B\cong |B|.
+    \]
+    Since $|A|=|B|$, it follows that $A\cong B$.
+
+    $(\Leftarrow)$ Suppose $A\cong B$. Since
+    \[
+        A\cong |A|,\qquad B\cong |B|,
+    \]
+    by transitivity of equipotence, we obtain
+    \[
+        |A|\cong |B|.
+    \]
+    But $|A|$ and $|B|$ are cardinals. Since two equipotent
+    cardinals are equal, we conclude that $|A|=|B|$.
+\end{proof}
+
+\begin{theorem}
+    Let $A$ and $B$ be well-orderable sets. Then
+    \[
+        |A|\leq |B|
+        \iff A\lesssim B.
+    \]
+\end{theorem}
+
+\begin{proof}
+    $(\Rightarrow)$ Suppose $|A|\leq |B|$. Since
+    \[
+        A\cong |A|,\qquad B\cong |B|,
+    \]
+    and the inclusion map from $|A|$ into $|B|$ is injective,
+    we obtain an injection from $A$ into $B$. Hence
+    \[
+        A\lesssim B.
+    \]
+
+    $(\Leftarrow)$ Suppose $A\lesssim B$.
+    Then there exists an injection $f$ from $A$ into $B$.
+    Since $A\cong |A|$ and $B\cong |B|$, this gives
+    \[
+        |A|\lesssim |B|.
+    \]
+    For ordinals, an injection from one ordinal into another
+    implies that the first ordinal is less than or equal to
+    the second. Therefore,
+    \[
+        |A|\leq |B|.
+    \]
+\end{proof}
+
+\begin{corollary}
+    Let $A$ and $B$ be well-orderable sets. Then
+    \[
+        |A|<|B|
+        \iff A  <  B
+    \]
+\end{corollary}
+
+
+\begin{definition}[Cardinal addition]
+    Let $A$ and $B$ be disjoint well-orderable sets. We define
+    \[
+        |A|+|B|:=|A\cup B|.
+    \]
+    Well-definedness of $+$ follows from \ref{Disjoint unions}.
+\end{definition}
+
+\begin{definition}[Cardinal multiplication]
+    For well-orderable sets $A$ and $B$, we define
+    \[
+        |A|\cdot|B|:=|A\times B|.
+    \]
+    Well-definedness of $\times$ follows from \ref{Cartesian products}.
+\end{definition}
+
+\begin{definition}[Cardinal exponentiation]
+    For well-orderable sets $A$ and $B$, we define
+    \[
+        |A|^{|B|}:=|A^B|.
+    \]
+    Well-definedness of $(\cdot)^{(\cdot)}$ follows from \ref{Function sets}.
+\end{definition}
+
+
+\section{Laws of Cardinal Arithmetic}
+
+\begin{theorem}[Basic laws]
+    For any cardinals $\kappa,\lambda,\mu$, we have
+    \begin{enumerate}
+        \item $\kappa+\lambda=\lambda+\kappa$.
+        \item $(\kappa+\lambda)+\mu=\kappa+(\lambda+\mu)$.
+        \item $\kappa\cdot\lambda=\lambda\cdot\kappa$.
+        \item $(\kappa\cdot\lambda)\cdot\mu
+        =\kappa\cdot(\lambda\cdot\mu)$.
+        \item $\kappa\cdot(\lambda+\mu)
+        =\kappa\cdot\lambda+\kappa\cdot\mu$.
+        \item $\kappa^0=1$.
+        \item $\kappa^1=\kappa$.
+        \item $1^\kappa=1$.
+        \item $\kappa^{\lambda+\mu}
+        =\kappa^\lambda\cdot\kappa^\mu$.
+        \item $(\kappa^\lambda)^\mu
+        =\kappa^{\lambda\cdot\mu}$.
+        \item $(\kappa\cdot\lambda)^\mu
+        =\kappa^\mu\cdot\lambda^\mu$.
+    \end{enumerate}
+\end{theorem}
+
+
+\begin{proof}
+    Let $\kappa=|K|$, $\lambda=|L|$, and $\mu=|M|$.
+
+    \begin{enumerate}
+        \item[(1)]
+        We may assume that $K$ and $L$ are disjoint. Since
+        \[
+            K\cup L=L\cup K,
+        \]
+        we have
+        \[
+            \kappa+\lambda
+            =|K\cup L|
+            =|L\cup K|
+            =\lambda+\kappa.
+        \]
+
+        \item[(2)]
+        Choose $K,L,M$ pairwise disjoint. Since
+        \[
+            (K\cup L)\cup M=K\cup(L\cup M),
+        \]
+        we obtain
+        \[
+            (\kappa+\lambda)+\mu
+            =|(K\cup L)\cup M|
+            =|K\cup(L\cup M)|
+            =\kappa+(\lambda+\mu).
+        \]
+
+        \item[(3)]
+        The function sending each $(k,l)\in K\times L$
+        to $(l,k)\in L\times K$ is a bijection. Hence
+        \[
+            \kappa\cdot\lambda
+            =|K\times L|
+            =|L\times K|
+            =\lambda\cdot\kappa.
+        \]
+
+        \item[(4)]
+        The function sending each $((k,l),m)\in
+        (K\times L)\times M$ to $(k,(l,m))\in
+        K\times(L\times M)$ is a bijection. Therefore
+        \[
+            (\kappa\cdot\lambda)\cdot\mu
+            =|(K\times L)\times M|
+            =|K\times(L\times M)|
+            =\kappa\cdot(\lambda\cdot\mu).
+        \]
+
+        \item[(5)]
+        Assume that $L$ and $M$ are disjoint. The identity
+        correspondence between the elements of
+        $K\times(L\cup M)$ and
+        $(K\times L)\cup(K\times M)$ is a bijection.
+        Thus
+        \[
+            \begin{aligned}
+                \kappa\cdot(\lambda+\mu)
+                &=|K\times(L\cup M)|\\
+                &=|(K\times L)\cup(K\times M)|\\
+                &=\kappa\cdot\lambda+\kappa\cdot\mu.
+            \end{aligned}
+        \]
+
+        \item[(6)]
+        There is exactly one function from the empty set
+        into $K$, namely the empty function. Hence
+        \[
+            \kappa^0=|K^\varnothing|=1.
+        \]
+
+        \item[(7)]
+        Let $L=\{a\}$. The function sending each $k\in K$
+        to the constant function $f\in K^L$ with
+        $f(a)=k$ is a bijection. Consequently,
+        \[
+            \kappa^1=|K^{\{a\}}|=|K|=\kappa.
+        \]
+
+        \item[(8)]
+        There is exactly one function from $K$ into a
+        singleton set. Therefore
+        \[
+            1^\kappa=|\{\varnothing\}^K|=1.
+        \]
+
+        \item[(9)]
+    Assume that $L$ and $M$ are disjoint. We construct a bijection
+    \[
+        F\colon K^L\times K^M\longrightarrow K^{L\cup M}.
+    \]
+    For each $(f,g)\in K^L\times K^M$, define
+    \[
+        F(f,g)=f\cup g.
+    \]
+    Since $L$ and $M$ are disjoint, $f\cup g$ is a function
+    from $L\cup M$ to $K$. Moreover, every
+    $h\in K^{L\cup M}$ is the image of
+    $(h|_L,h|_M)$. Thus, $F$ is onto. It is also one-to-one,
+    since $f$ and $g$ can be recovered by restricting
+    $f\cup g$ to $L$ and $M$, respectively. Hence,
+    \[
+        K^{L\cup M}=K^L\cdot K^M.
+    \]
+
+        \item[(10)]
+    We construct a bijection
+    \[
+        F\colon K^{L\times M}\longrightarrow (K^L)^M.
+    \]
+    For each $f\in K^{L\times M}$, define $F(f)=g$, where
+    $g\in (K^L)^M$ is given by
+    \[
+        g(m)(l)=f(l,m)
+        \qquad
+        \text{for all } l\in L,\ m\in M.
+    \]
+    This correspondence is one-to-one and onto, since
+    $f$ can be recovered from $g$ by setting
+    \[
+        f(l,m)=g(m)(l).
+    \]
+    Therefore,
+    \[
+        K^{L\times M}=(K^L)^M.
+    \]
+
+
+        \item[(11)]
+    We construct a bijection
+    \[
+        F\colon K^M\times L^M\longrightarrow (K\times L)^M.
+    \]
+    For each $(f_1,f_2)\in K^M\times L^M$, define
+    $F(f_1,f_2)=g$, where
+    \[
+        g(m)=(f_1(m),f_2(m))
+        \qquad\text{for all }m\in M.
+    \]
+    This correspondence is one-to-one and onto, since
+    $f_1$ and $f_2$ can be recovered from $g$ by taking
+    its first and second coordinates, respectively.
+    Consequently,
+    \[
+        (K\times L)^M=K^M\cdot L^M.
+    \]
+    \end{enumerate}
+\end{proof}
+
+
+
+
+\section{Aleph and Beth Numbers}
+
+\begin{definition}[The first infinite cardinal]
+    We define
+    \[
+        \aleph_0:=|\mathbb{N}|.
+    \]
+    Thus, $\aleph_0$ is the cardinality of the set of natural
+    numbers.
+\end{definition}
+
+\begin{definition}[Aleph numbers]
+    We define the aleph numbers by transfinite recursion.
+
+    \begin{enumerate}
+        \item $\aleph_0:=|\mathbb{N}|$.
+
+        \item If $\aleph_\alpha$ is defined, then
+        \[
+            \aleph_{\alpha+1}
+            :=\min\{\kappa\in\mathrm{Card}
+            \mid \aleph_\alpha<\kappa\}.
+        \]
+
+        \item If $\lambda$ is a nonzero limit ordinal, then
+        \[
+            \aleph_\lambda
+            :=\bigcup_{\alpha<\lambda}\aleph_\alpha.
+        \]
+    \end{enumerate}
+\end{definition}
+
+\begin{definition}
+    We define
+    \[
+        \aleph_1:=\min\{\kappa\in\mathrm{Card}
+        \mid \aleph_0<\kappa\}.
+    \]
+    Thus, $\aleph_1$ is the least uncountable cardinal.
+\end{definition}
+
+\begin{definition}[The continuum]
+    We define the cardinality of the continuum by
+    \[
+        \mathfrak{c}:=|\mathbb{R}|.
+    \]
+    Since $|\mathbb{R}|=|\mathcal{P}(\mathbb{N})|$, we have
+    \[
+        \mathfrak{c}=2^{\aleph_0}.
+    \]
+\end{definition}
+
+\begin{definition}[Beth numbers]
+    We define the beth numbers by transfinite recursion.
+
+    \begin{enumerate}
+        \item $\beth_0:=\aleph_0$.
+
+        \item If $\beth_\alpha$ is defined, then
+        \[
+            \beth_{\alpha+1}:=2^{\beth_\alpha}.
+        \]
+
+        \item If $\lambda$ is a nonzero limit ordinal, then
+        \[
+            \beth_\lambda:=\bigcup_{\alpha<\lambda}\beth_\alpha.
+        \]
+    \end{enumerate}
+\end{definition}
+
+
+
+
+
+
+
+
+
+
+\begin{example}[The Continuum Hypothesis]
+    The Continuum Hypothesis (CH) asserts that
+    \[
+        2^{\aleph_0}=\aleph_1.
+    \]
+    Recall that $2^{\aleph_0}=|\mathbb{R}|$ is the cardinality
+    of the continuum, and $\aleph_1$ is the least uncountable
+    cardinal. Thus, CH states that there is no cardinal strictly
+    between $\aleph_0$ and $2^{\aleph_0}$.
+
+    The question is whether CH can be proved from the axioms of ZFC.
+    The answer is negative, assuming that ZFC is consistent.
+    More precisely, neither CH nor its negation can be proved
+    from ZFC.
+
+    This independence result follows from two fundamental
+    results.
+
+    \begin{enumerate}
+        \item \textbf{Gödel (1940).}
+        Gödel showed that if ZFC is consistent, then ZFC together
+        with CH is also consistent. Consequently, ZFC cannot
+        disprove CH.
+
+        \item \textbf{Cohen (1963).}
+        Cohen developed the method of forcing and showed that if
+        ZFC is consistent, then ZFC together with the negation
+        of CH is also consistent. Consequently, ZFC cannot
+        prove CH.
+    \end{enumerate}
+
+    Therefore, CH is independent of ZFC.
+
+    Since $\aleph_1$ is the least uncountable cardinal, Cantor's
+    theorem gives
+    \[
+        2^{\aleph_0}>\aleph_0.
+    \]
+    Hence exactly one of the following holds:
+    \[
+        2^{\aleph_0}=\aleph_1
+        \qquad\text{or}\qquad
+        2^{\aleph_0}>\aleph_1.
+    \]
+
+    The second possibility is the negation of CH.
+
+    A natural generalization of CH is the
+    \emph{Generalized Continuum Hypothesis (GCH)}, which asserts
+    that
+    \[
+        2^\kappa=\kappa^+
+    \]
+    for every infinite cardinal $\kappa$, where $\kappa^+$
+    denotes the least cardinal strictly greater than $\kappa$.
+    Thus, CH is the special case of GCH when
+    $\kappa=\aleph_0$.
+\end{example}
+
+\begin{exercise} $ $ \\
+
+
+
+\begin{enumerate}
+
+
+
+
+    \item Prove that for every infinite cardinal $\kappa$,
+    \[
+        \kappa^n=\kappa
+    \]
+    for every positive natural number $n$.
+
+    \item Prove that
+    \[
+        \aleph_0^{\aleph_0}=2^{\aleph_0}.
+    \]
+
+    \item Prove that
+    \[
+        2^\kappa>\kappa
+    \]
+    for every cardinal $\kappa$.
+
+    \item Show that
+    \[
+       \aleph_\alpha \leq \beth_\alpha
+    \]
+    for every ordinal $\alpha$.
+
+
+    \item Calculate the following cardinal expressions. Simplify your
+    answers as much as possible.
+    \begin{enumerate}
+
+        \item
+        \[
+            2^{\aleph_1+\beth_2}
+            \cdot 2^{\beth_1+\aleph_0}
+            + \left(2^{\aleph_0}\right)^{\beth_1}.
+        \]
+
+        \item
+        \[
+            \left(2^{\beth_1}\right)^{\aleph_1}
+            + \left(\beth_2^{\aleph_0}\right)^{\aleph_1}
+            + 2^{\aleph_1\cdot\beth_2}.
+        \]
+
+        \item
+        \[
+            \left(2^{\aleph_0}\cdot 2^{\aleph_1}\right)^{\beth_1}
+            + \left(2^{\beth_2}\right)^{\aleph_0}
+            + \beth_3^{\aleph_1}.
+        \]
+
+
+
+
+                    \item
+        \[
+        \left(
+            2^{2^{\aleph_1}}
+            \cdot
+            2^{2^{\beth_2}}
+        \right)^{
+            \beth_3^{\beth_4^{\aleph_2}}
+        }
+        \cdot
+        \left(
+            2^{2^{\aleph_3}}
+            \right)^{
+            \beth_2^{\beth_5^{\aleph_1}}
+        }.
+        \]
+
+        \item
+        \[
+        \left(
+            \left(2^{2^{\beth_1}}\right)^{
+                \beth_2^{\beth_3}}
+        \right)^{
+            \aleph_4^{\beth_5}}
+        \cdot
+        \left(
+            \left(2^{2^{\aleph_2}}\right)^{
+                \beth_3^{\beth_4}}
+        \right)^{
+            \aleph_5^{\beth_2}}.
+        \]
+
+        \item
+        \[
+        \left(
+            2^{2^{\beth_2^{\aleph_1}}}
+            \right)^{
+            \beth_3^{\beth_4^{\aleph_5}}
+        }
+        \cdot
+        \left(
+            2^{2^{\beth_3^{\aleph_2}}}
+            \right)^{
+            \beth_4^{\beth_5^{\aleph_6}}
+        }
+        \cdot
+        \left(
+            2^{2^{\aleph_7}}
+            \right)^{
+            \beth_5^{\beth_6}}.
+            \]
+        \end{enumerate}
+
+    \item Assume the Generalized Continuum Hypothesis (GCH).
+    Calculate the following expressions.
+    \begin{enumerate}
+        \item
+        \[
+            2^{\aleph_1}\cdot 2^{\beth_2}
+            + 2^{\aleph_0}\cdot 2^{\aleph_1}.
+        \]
+
+        \item
+        \[
+            \left(2^{\aleph_2}\right)^{\aleph_1}
+            + \beth_3^{\aleph_0}
+            + \aleph_3^{\aleph_2}.
+        \]
+
+
+
+        \item
+        \[
+            \left(2^{\aleph_1}\right)^{\beth_2}
+            + \left(\beth_3^{\aleph_1}\right)^{\aleph_2}
+            + 2^{\aleph_2\cdot\beth_1}.
+            \]
+        \end{enumerate}
+
+            \begin{enumerate}
+        \item
+        \[
+        \left(2^{2^{\aleph_1}}\right)^{
+            \beth_2^{\beth_3}}
+        \cdot
+        \left(2^{2^{\aleph_3}}\right)^{
+            \beth_4^{\aleph_5}}.
+        \]
+
+        \item
+        \[
+        \left(
+            2^{2^{\beth_2^{\beth_3}}}
+        \right)^{
+            \aleph_4^{\beth_5}}
+        \cdot
+        \left(
+            2^{2^{\aleph_6^{\beth_2}}}
+        \right)^{
+            \beth_3^{\aleph_5}}.
+        \]
+
+        \item
+        \[
+        \left(
+            2^{2^{2^{\aleph_2}}}
+        \right)^{
+            \beth_3^{\beth_4^{\aleph_5}}
+        }
+        \cdot
+        \left(
+            2^{2^{\beth_5}}
+        \right)^{
+            \aleph_6^{\beth_4^{\aleph_3}}}.
+            \]
+        \end{enumerate}
+
+
+\end{enumerate}
+
+
+\end{exercise}
+
+
+
+\chapter{Axiom of Choice}
+
+The Axiom of Choice asserts that every family of nonempty sets
+admits a choice function. Unlike the usual set-forming principles,
+it does not specify how such a function is constructed; it merely
+asserts its existence.
+
+The Axiom of Choice is independent of the axioms of Zermelo--Fraenkel
+set theory (ZF), assuming ZF is consistent. Gödel proved in 1938
+that AC is consistent with ZF, while Cohen proved in 1963 that
+its negation is also consistent with ZF.
+
+In this chapter, we examine several equivalent formulations of
+the Axiom of Choice and some of its consequences in set theory
+and mathematics. We mark theorems whose proofs depend on AC,
+as well as exercises requiring its use, with an asterisk.
+In subsequent chapters, we use AC without explicitly indicating
+each occurrence.
 
 \chapter{fantacy numbers($ \mathbb{Z} (Ord) , \mathbb{Q} (Ord) ,\mathbb{R} (Ord) ,\mathbb{C} (Ord)$) }
 
