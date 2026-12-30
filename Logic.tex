@@ -5914,16 +5914,17 @@ we call ``$\mathfrak{N}$'' a model of ``Peano arithmetic''.
 
 \begin{fitchproof}[arrayenv=tabular]
 
+    \open
+    \have {14} {  y   \in N }   \by{$acp $}{}
     \have {14} {  S(y +  0) =  S(y)  = S(y) +  0 }                 \by{Ax. }{}
 
     \open
-    \have {14} { x , y   \in N }   \by{$acp $}{}
+    \have {14} { x    \in N }   \by{$acp $}{}
     \open
     \have {14} {  S( y +   x ) = S(y) +  x }     \by{$acp $}{}
     \have {14} {  S( y +  S(x)) = S(S(y +  x)) = S( S(y) +  x )    = S(y) +  S(x) }     \by{Ax. }{}
     \close
-
-    \have {14} {\forall  y \in N \quad  S( y +   x ) = S(y) +  x}      \by{Induntion axiom}{}
+    \close
     \close
     \have {14} {\forall x , y \in N \quad  S( y +   x ) = S(y) +  x }     \by{$ \to I , \forall I$}{}
 
